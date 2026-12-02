@@ -1,0 +1,31 @@
+# Grabaciones y paquetes personales: se conservan localmente, nunca en GitHub.
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.m4a
+archivo-videos/
+grabaciones/
+z-chat-*.txt
+z-transcripcion-*.txt
+z-asistente/procesamiento-temporal/
+z-asistente/archivos-temporales/
+
+# Exportaciones de chats y datos privados.
+chat.txt
+chat.md
+*WhatsApp*.txt
+*WhatsApp*.zip
+
+# Archivos temporales y entornos locales.
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Secretos y configuración privada.
+.env
+.env.*
+!.env.example
