@@ -1,0 +1,4117 @@
+WEBVTT
+
+1
+00:00:01.900 --> 00:00:06.700
+ahora sí está grabando gracias por avisarme bien lo que estamos
+
+2
+00:00:06.700 --> 00:00:11.220
+empezamos a grabar nos perdimos unos tres minutos que estábamos grabando lo que
+
+3
+00:00:11.220 --> 00:00:16.700
+estábamos viendo ahorita es el programa de graficación de como se llama de para
+
+4
+00:00:16.700 --> 00:00:24.700
+graficar distancia de maja la novis y graficar como se dice bueno
+
+5
+00:00:24.700 --> 00:00:28.580
+bueno es ver así que estras de maja la novis y graficar la distancia mínima
+
+6
+00:00:28.580 --> 00:00:32.180
+entre dos distribuciones lo que está comentando aquí es que tenemos aquí dos
+
+7
+00:00:32.180 --> 00:00:37.340
+distribuciones una que es la varianza inex es de la mitad de la varianza y por
+
+8
+00:00:37.340 --> 00:00:42.840
+lo que la varianza de x es la mitad de la varianza de y aquí la varianza de
+
+9
+00:00:42.840 --> 00:00:47.020
+x es uno la varianza de y es dos aquí tenemos otra distribución donde la
+
+10
+00:00:47.020 --> 00:00:52.460
+varianza inex es el dos y la varianza en y es uno se encuentran a la misma
+
+11
+00:00:52.460 --> 00:00:57.180
+distancia y en los colores de fondo que era lo que está explicando antes de que me
+
+12
+00:00:57.180 --> 00:01:01.260
+avisara que lo da grabando los colores de fondo, un suegra, gracias los colores de
+
+13
+00:01:01.260 --> 00:01:06.900
+fondo indican la distancia mínima entre esas dos cosas, cada punto de aquí es
+
+14
+00:01:06.900 --> 00:01:11.900
+aqua distancia que te lejos se encuentra de estas dos o sea cuál es el valor de
+
+15
+00:01:11.900 --> 00:01:17.340
+la distancia de este punto a estas dos entonces cuando la con esa distancia es
+
+16
+00:01:17.340 --> 00:01:21.060
+mínima podemos decir que es la diferencia de las de las distancia lo que estamos
+
+17
+00:01:21.060 --> 00:01:24.700
+graficando aquí es la diferencia de la distancia de este punto los este punto
+
+18
+00:01:24.700 --> 00:01:29.340
+tienen colorcia que tenemos aquí, es decir, han sacodificado a una distancia y lo que
+
+19
+00:01:29.340 --> 00:01:33.520
+nos muestra es la diferencia de la distancia de este punto a este menos la
+
+20
+00:01:33.520 --> 00:01:37.980
+distancia de este punto a la otra distribución, es cuando esa distancia tiene un valor
+
+21
+00:01:37.980 --> 00:01:42.140
+mínimo que es cuando se va a lo más oscuro, solamente mientras más oscuro sea el valor
+
+22
+00:01:42.140 --> 00:01:48.140
+más, es un valor más pequeño, esta curva que tenemos aquí es una si correspondería
+
+23
+00:01:48.140 --> 00:01:54.500
+una hipervola, aquí solo se le da a decir que una puntito pero es quemente eso
+
+24
+00:01:54.500 --> 00:02:00.100
+que está aquí es la la la frontera entre esos dos son los las partes del espacio
+
+25
+00:02:00.100 --> 00:02:06.740
+donde ambas son equidistantes, podemos llamar esta asunción otra vez con los
+
+26
+00:02:06.740 --> 00:02:10.980
+se quedó en la grabación y no lo vimos vamos a explicar otra vez los parámetros
+
+27
+00:02:10.980 --> 00:02:15.780
+cuando mandamos esa función es simplemente cero y cero son las coordenadas del
+
+28
+00:02:15.780 --> 00:02:21.660
+centro del promedio de una distribución, esta es la variance nx, eso es la variance nx y
+
+29
+00:02:21.660 --> 00:02:29.340
+este es el valor de la correlación vamos a ponerle aquí cero punto 7 por ejemplo y
+
+30
+00:02:29.340 --> 00:02:40.100
+vamos a poner aquí que tengamos una que esté en la posición que les gusta 200, 125 que
+
+31
+00:02:40.100 --> 00:02:50.340
+tenga una variance nx de 5, no es 5 es muy grande de 2.1 y aquí te tenga de cero punto
+
+32
+00:02:50.340 --> 00:03:01.820
+0.85 y tengamos una correlación de menos 3.25, entonces aquí estamos criticando
+
+33
+00:03:01.820 --> 00:03:08.520
+12 distribuciones con 5 valores por no definir una Gaussian en ¿cómo se dice? En 2
+
+34
+00:03:08.520 --> 00:03:12.480
+dimensiones los dos primeras valores son del promedio del centroide, o sea del promedio
+
+35
+00:03:12.480 --> 00:03:17.520
+de la distribución, esta es la variance nx, variance nx y la correlación entre ambas y en
+
+36
+00:03:17.520 --> 00:03:26.800
+ese caso son los otros 5 valores, centroide nx, centroide de la otra distribución, 2.1,
+
+37
+00:03:26.800 --> 00:03:32.980
+2.1 y ser 0.75 son las varianzas en x y nx y ese factor de correlación, este lo
+
+38
+00:03:32.980 --> 00:03:38.060
+gráfica nos queda algo como aquí esta es una gráfica un poco más bonita, tenemos las
+
+39
+00:03:38.060 --> 00:03:44.820
+como se dice las cérbolas que les comentaba que tienen los puntos que son equidistantes
+
+40
+00:03:44.820 --> 00:03:50.940
+y en este caso bueno que se grafica todos los puntos que están embríante que muestren
+
+41
+00:03:50.940 --> 00:04:01.140
+los puntos donde la distancia es igual en ambas para más distribución, ¿no? Entonces
+
+42
+00:04:01.140 --> 00:04:07.420
+más que nada a esto es una forma para demostrar cómo funcionaba esto de calcular las distancias
+
+43
+00:04:07.420 --> 00:04:11.320
+entre distribuciones, ¿no? Eso fue un punto importante, ya porque dijimos que cuando
+
+44
+00:04:11.320 --> 00:04:16.860
+se utiliza la mezcla de Gaussian no basta únicamente tomar la distancia de más
+
+45
+00:04:16.860 --> 00:04:21.180
+anobis sino que no creen considerar también cómo esa distribución afectaba y lo que nos
+
+46
+00:04:21.180 --> 00:04:30.820
+llevaba a hablar de la distancia que normalizada de más anobis. En sí el algoritmo de gmm de
+
+47
+00:04:30.820 --> 00:04:39.460
+mezcla de Gaussian ya tome en cuenta ese tipo de cosas y no tenemos que preocuparnos por
+
+48
+00:04:39.460 --> 00:04:44.260
+las matemáticas adentro de lo que está pasando, eso tiene explicación más es como si nosotros
+
+49
+00:04:44.260 --> 00:04:49.820
+quisieramos ser que a medios con este tipo de métricas podríamos usar los a medios
+
+50
+00:04:49.820 --> 00:04:55.860
+usamos de ese majano a novis y debiera ser en principio como equivalente al gm, ¿no?
+
+51
+00:04:55.860 --> 00:05:01.300
+No es la diferencia de que gm realmente no calcula clases sino que calcula las probabilidades,
+
+52
+00:05:01.300 --> 00:05:09.000
+no pretende ser la, no que seifica los datos en clases fíjidas, o sea pretende ser la clases
+
+53
+00:05:09.000 --> 00:05:15.420
+tres o la clases cuatro, sino que el gmm lo que hace es que nos dice cuál es cuál es la
+
+54
+00:05:15.420 --> 00:05:19.500
+probabilidad de que pretende ser una de esas clases. Rodrigo Jiménez levanta hermano adelante,
+
+55
+00:05:19.500 --> 00:05:25.820
+Rodrigo. Si quisiera preguntar si podemos interpretar esta gráfica ya que al ver las
+
+56
+00:05:25.820 --> 00:05:30.540
+dos superboloides de dos hojas me queda un poco la duda de qué sucede con la región
+
+57
+00:05:30.540 --> 00:05:36.060
+entre ellas, por ejemplo, si realmente significan los punsequisis tantes, se refiera a todas
+
+58
+00:05:36.060 --> 00:05:42.020
+las hojas o son algunas partes de ellas. No realmente la distancia mínima es donde están
+
+59
+00:05:42.020 --> 00:05:47.180
+los superboloides, lo que está ahí abajo puede ser una distancia que no sea exactamente
+
+60
+00:05:47.180 --> 00:05:53.820
+cero, es muy cercana a cero pero quizás la gráfica que no nos muestra la diferencia de color,
+
+61
+00:05:53.820 --> 00:05:59.500
+no realmente la posición, lo que es la distancia mínima es la parte blanca, la parte negra
+
+62
+00:05:59.500 --> 00:06:04.380
+es una parte que cercana a cero pero no es exactamente cero. Pero entonces la la
+
+63
+00:06:04.380 --> 00:06:09.180
+parte blanca son aquellas que tienen la misma distancia ambos en ambos centros o no.
+
+64
+00:06:09.180 --> 00:06:13.700
+Exactamente ambos ambos modelos, estas un modelo de la gauciano, estas otro modelo de
+
+65
+00:06:13.700 --> 00:06:17.780
+la gauciano, o sea es una distribución normal o triunf normal, y la línea blanca que son
+
+66
+00:06:17.780 --> 00:06:25.580
+las hyperbolas son los puntos que son equilizantes a más. Pero la función de la distancia de la
+
+67
+00:06:25.580 --> 00:06:29.540
+diferencia entre las distancias de ellos no debería ser continuo, no parece poco extraña
+
+68
+00:06:29.540 --> 00:06:37.300
+la gráfica. No, si es continuo, o sea bueno, es continuo, estas dos hyperbolas no se munijan
+
+69
+00:06:37.300 --> 00:06:43.260
+más, o sea, esta rama que tenemos aquí de la hyperbola y esta rama de la hyperbola convergen
+
+70
+00:06:43.260 --> 00:06:48.660
+a sí misma, a sí mismo, en infinito, realidad en finica. Pero el punto de estar en que
+
+71
+00:06:48.660 --> 00:06:52.700
+se funde en términos pues no va a ser una distancia que es exactamente igual, sino que
+
+72
+00:06:52.700 --> 00:06:59.140
+es una distancia similar pero no perfectamente igual. Yo tampoco lo puedo decir, podríamos
+
+73
+00:06:59.140 --> 00:07:01.980
+habría que ser una análisis de ver qué lo que está pasando aquí adentro.
+
+74
+00:07:01.980 --> 00:07:03.180
+No puedo extraño, ¿no?
+
+75
+00:07:03.180 --> 00:07:11.300
+Realmente déjame, tengo que el documento donde se genera esto y al hacer los cálculos,
+
+76
+00:07:11.300 --> 00:07:17.420
+o sea, de esos sí, esos obtienen de manera analítica, no sé, son a cuál es la distancia
+
+77
+00:07:17.420 --> 00:07:25.780
+normal, cuál sería la distancia que intersecta esas dos bolas, cuando esas dos cosas son iguales
+
+78
+00:07:25.780 --> 00:07:31.220
+y cada un y pervola. Entonces lo que está aquí adentro no forma parte de la hyperbola,
+
+79
+00:07:31.220 --> 00:07:36.740
+la hyperbola es una punto que está aquí y bueno, es una cosa que es curiosa, ¿no?
+
+80
+00:07:36.740 --> 00:07:40.940
+Los puntos que están aquí adentro de esto no deberían ser parte de, no son puntos que
+
+81
+00:07:40.940 --> 00:07:46.460
+se han equilistantes a eso, de nosotros son puntos cuya diferencia es pequeña porque son
+
+82
+00:07:46.460 --> 00:07:50.940
+colores azules, los cubros, pero también están aquí, son colores oscuros y esto que está
+
+83
+00:07:50.940 --> 00:07:55.900
+aquí son colores oscuros y es que se han equilistado, pero donde el único punto donde
+
+84
+00:07:55.900 --> 00:08:01.220
+la es equilistante es la línea de las pérgulas.
+
+85
+00:08:01.620 --> 00:08:08.180
+Sí, pregunto porque por ejemplo es claro que muy cercano a una de las elipses, pues esperamos
+
+86
+00:08:08.180 --> 00:08:12.500
+que de eso sean puntos cercanos a ese elipse y que la diferencia cada vez es más pequeña,
+
+87
+00:08:12.500 --> 00:08:19.220
+cuando se va cercando a las las las líneas esituticas y tiene sentido dentro de esas regiones,
+
+88
+00:08:19.220 --> 00:08:24.060
+pero después cuando pasamos a la región que voy a llamar una estrella de cuatro puntas, pues
+
+89
+00:08:24.060 --> 00:08:28.780
+esa región si no está sobre las líneas blancas, ni sea que es más cercana a una de las dos,
+
+90
+00:08:29.340 --> 00:08:34.420
+pero por sí metrían me parece raro, por otro lado fuera de la estrella por el lado puesto
+
+91
+00:08:34.420 --> 00:08:39.300
+las gráficas, también tenemos otras dos regiones así es, esas son un poco más claras,
+
+92
+00:08:39.300 --> 00:08:45.740
+pero la región de adentro me parece muy extraño, que pase de algo que va a reducirse a cero y luego
+
+93
+00:08:45.740 --> 00:08:52.060
+tenemos algo que probablemente no es cero, pero tendré de ver, entonces es más cercano
+
+94
+00:08:52.060 --> 00:08:57.580
+a las dos, pero por sí metrían raro. Sí, habría que, quizás luego podamos gráficar eso,
+
+95
+00:08:57.580 --> 00:09:02.060
+vamos a tratar a hacer algo de esto, este código que tenemos un código que yo hice, se los
+
+96
+00:09:02.060 --> 00:09:07.740
+está hecho en C, está hecho en C, en ellos se más más, se los puedo compartir si quieren revisarlo,
+
+97
+00:09:07.740 --> 00:09:13.780
+pero sí, el punto está en que la parte del medio es una parte en la que los valores no son
+
+98
+00:09:13.780 --> 00:09:17.940
+exactamente cero, lo valor que son, cuando son exactamente cero es sobre las hipergueras, ¿no?
+
+99
+00:09:18.940 --> 00:09:24.700
+Bueno, no hace estar esta rutina o esto que estamos viendo aquí es simplemente para demostrarles
+
+100
+00:09:24.700 --> 00:09:30.940
+cómo podemos gráficar este tipo de cosas. El otro ejemplo que les quiere comentar, antes de
+
+101
+00:09:30.940 --> 00:09:36.740
+pasar el tema de que vamos a ver hoy, es, si lo se ha comentado, cuando empezamos a ver que a medios
+
+102
+00:09:36.740 --> 00:09:42.620
+hay un algoritmo muy popular, muy famoso en círculos de edición computacional, que se llama el
+
+103
+00:09:42.620 --> 00:09:51.940
+algoritmo de slick y vamos a hablar un poquito acerca de ese algoritmo de slick. Cuando nosotros,
+
+104
+00:09:51.940 --> 00:10:00.420
+el algoritmo de slick es básicamente, nos sirve para descomponer un imagen en una cosa
+
+105
+00:10:00.420 --> 00:10:07.180
+que hacíamos superpixeles y esto más que nada es porque lo que hace slick es que hace una
+
+106
+00:10:07.180 --> 00:10:14.700
+definición de, hace una definición de la métrica que es diferente a la que nosotros tenemos,
+
+107
+00:10:14.700 --> 00:10:20.660
+cuando nosotros tenemos un imagen, vamos a empezar que hace un imagen, cada punto de este imagen es
+
+108
+00:10:20.660 --> 00:10:25.580
+un pixel y lo que él quiere hacer es que si es bueno, realmente cuando veamos un imagen natural,
+
+109
+00:10:25.580 --> 00:10:31.020
+que produce procede de una cosa normal, no imagine menta así, no imagine el mundo real,
+
+110
+00:10:31.740 --> 00:10:37.660
+la suerte es que la suerte es muy probable, que es muy probable que sea similar a pixel que está
+
+111
+00:10:37.660 --> 00:10:43.980
+nada, cuando no sensibilidades es cuando indica que cambia la, cambia la como se dice,
+
+112
+00:10:45.180 --> 00:10:49.580
+cambia la naturaleza o la sustancia del, cuando la naturaleza de lo que está pasando en el
+
+113
+00:10:49.580 --> 00:10:53.060
+imagen y esto es información que es útil, solamente la cosa es que queremos resultar en el
+
+114
+00:10:53.060 --> 00:10:58.300
+imagen, pero es verdad que muchos pixels son superfluos en el sentido de que son muy similares
+
+115
+00:10:59.020 --> 00:11:03.900
+a pixels separados, entonces ese algoritmo de superpixeles, lo que trata de hacer es que trata de
+
+116
+00:11:03.900 --> 00:11:09.800
+que empara que ellos pixels que son similares para crear unos superpixeles, una área de
+
+117
+00:11:09.800 --> 00:11:15.540
+decir, toda esta región tiene el vídeo valor y es más o menos similar, el algoritmo como funciona es
+
+118
+00:11:15.540 --> 00:11:20.220
+hasta lo siguiente, solo el algoritmo de camélios y dice bueno, yo voy a definir que tengo una imagen y
+
+119
+00:11:20.220 --> 00:11:30.340
+cada 10 pixels yo voy a definir un centroide, entonces tengo un centroide y cada 10 pixels lo
+
+120
+00:11:30.340 --> 00:11:34.580
+vamos a pensar, o cada cierto número de pixels yo defino un centroide, si esto no fueron
+
+121
+00:11:34.580 --> 00:11:41.340
+imagen de 100 por 200 pues tendríamos aproximadamente a mano, 110 por 210 para que no es fácil hacer el
+
+122
+00:11:41.340 --> 00:11:48.900
+cómodo, tendríamos algo así como 2 mil centroides que tendríamos en su vio salimagen,
+
+123
+00:11:50.500 --> 00:11:56.740
+entonces es una algoritmo de camélios con 2 mil centroides y ya que definimos los núcleos de
+
+124
+00:11:56.740 --> 00:12:01.620
+manera artificial con una repícula redor de la imagen, lo que hace el algoritmo es que trata de
+
+125
+00:12:01.620 --> 00:12:07.940
+construir el algoritmo de camélios en cada uno de estos puntos, pero tiene una reexección,
+
+126
+00:12:07.940 --> 00:12:13.300
+es verse y girme a que no voy a vos comparar la distancia de este pixel con todos los pixels
+
+127
+00:12:13.300 --> 00:12:18.980
+están aquí, sino que lo va a comparar únicamente con aquellos pixels que están cerca de mí,
+
+128
+00:12:18.980 --> 00:12:25.060
+entonces como que hay una batalla por ver quién ha ganado más pixels entre núcleos
+
+129
+00:12:25.060 --> 00:12:30.980
+allá sentes pero la distancia no se va a más allá de esto y la próxima es más interesante de
+
+130
+00:12:30.980 --> 00:12:37.060
+aquí esos son imágenes a color, entonces os trabajo con imágenes a color y entonces cada pixel que
+
+131
+00:12:37.060 --> 00:12:44.380
+tenemos en esta imagen lo que edificamos con 5 valores, por un lado tenemos las coordenadas x y
+
+132
+00:12:44.380 --> 00:12:51.220
+y el pixel y 3 valores que codifican el color, en este caso se utiliza un modelo de color, lo que
+
+133
+00:12:51.220 --> 00:12:56.780
+utiliza los autores es el modelo de color que se le conoce como si el app, entonces tenemos una
+
+134
+00:12:56.780 --> 00:13:02.620
+parte que comproente de luminosidad y una componente A y una componente B, es una forma diferente de
+
+135
+00:13:02.620 --> 00:13:08.660
+modelar color agarra que solamente se han presentado siempre como es RGB, es este si el app, es otro modelo
+
+136
+00:13:08.660 --> 00:13:14.740
+de color, pero para si pensar que esos tres valores nos determinan un color inparticular, entonces
+
+137
+00:13:14.740 --> 00:13:20.900
+cada dato de nuestro que queremos ordenar es que tenemos un dato que es con 5 valores que es la
+
+138
+00:13:20.900 --> 00:13:27.260
+posición métrica digamos la posición en la imagen que tenemos y el color, esta es la posición
+
+139
+00:13:27.260 --> 00:13:38.380
+geometrica, estos dos y tenemos esto que es el color y lo que hace el algoritmo es calcula una
+
+140
+00:13:38.380 --> 00:13:47.620
+métrica donde decimos la distancia entre dos pixels o dos datos, o sea tenerle A, el P y el Q,
+
+141
+00:13:48.500 --> 00:14:00.780
+va a ser igual a la distancia euclidiana, la distancia euclidiana entre el P y el Q, en este caso
+
+142
+00:14:00.780 --> 00:14:08.260
+la distancia euclidiana es únicamente comparando las componentes exige, más una distancia de color
+
+143
+00:14:08.260 --> 00:14:22.900
+entre P y Q, pero eso multiplicado, esto multiplicado por un factor, oi no la agarre bien,
+
+144
+00:14:23.500 --> 00:14:39.460
+permitenme, ahora sí, vamos a pensar que es una gama, que es una gama multiplicada por una
+
+145
+00:14:39.460 --> 00:14:50.420
+función que es una diferencia de color entre P y Q, donde la distancia euclidiana entre P y Q,
+
+146
+00:14:50.420 --> 00:14:59.740
+pues es la que ya conocemos, es la raíz cuadrada de P.x menos Q, punto x, las componentes x
+
+147
+00:15:00.460 --> 00:15:11.270
+de la variable aquí al cuadrado, más Q, no, Q, punto, no más P, punto y, más P, punto y,
+
+148
+00:15:11.270 --> 00:15:22.170
+menos Q, punto y al cuadrado, y la distancia, la distancia de color también se reconecencia
+
+149
+00:15:22.170 --> 00:15:26.850
+de clidiana, pero considerando únicamente sus tres cosas, pero, entonces ese algoritmo son el
+
+150
+00:15:26.850 --> 00:15:34.050
+favorismo de camedios, pero restringido a que solo peren hacia la región, el método en cierto
+
+151
+00:15:34.050 --> 00:15:51.300
+modo se presenta aquí, click, punto pdf, ese es el artículo de un sepulico, se le conoce como
+
+152
+00:15:51.300 --> 00:15:58.740
+slick y básicamente lo que hacen es que partición a un imagen, el regiones como estamos mostrando aquí,
+
+153
+00:15:59.460 --> 00:16:05.140
+tenemos una serie de imágenes, esa es la distancia que los comentaba, tenemos la distancia de color,
+
+154
+00:16:05.140 --> 00:16:11.140
+que es como la distancia clidiana entre los componentes de color y tenemos la distancia de la distancia
+
+155
+00:16:11.140 --> 00:16:17.580
+geometrica, que es la distancia entre los componentes x y n, y aquí esto que hacen aquí es básicamente
+
+156
+00:16:17.580 --> 00:16:25.060
+lo dividen entre esta nc y ns, son factores de aproximación, pero básicamente lo que estamos haciendo
+
+157
+00:16:25.780 --> 00:16:32.660
+a hacer esto le estamos dando más peso a las componentes de color o a las componentes de forma,
+
+158
+00:16:32.660 --> 00:16:37.780
+no se lo vamos a ver en la práctica y, al final de cuentas lo que nosotros logramos,
+
+159
+00:16:37.780 --> 00:16:45.140
+es esto, tenemos una imagen, tenemos imágenes como hagas esto y vemos que nos puede servir útil para
+
+160
+00:16:45.140 --> 00:16:50.900
+segmentar por ejemplo, jeit, no tenemos a un perro, el fondo, se hace una segmentación, usando
+
+161
+00:16:50.900 --> 00:16:57.220
+slick y podemos separar los pixeles de color a los que pretendes el perro, tiene una manera muy fácil,
+
+162
+00:16:58.660 --> 00:17:03.060
+otro ejemplo que tiene son ejemplos de eso, tenemos imágenes que pueden ser muy complejas,
+
+163
+00:17:03.060 --> 00:17:07.860
+pero podemos partirla en grupos que están aquí, como esto hacen mostrando aquí,
+
+164
+00:17:09.300 --> 00:17:13.620
+un ejemplo con imágenes reales, podrían ser estos que tenemos aquí,
+
+165
+00:17:14.820 --> 00:17:20.100
+el primer valor es la separación entre pixeles, mientras menor sea el valor más pixeles van a ver,
+
+166
+00:17:21.300 --> 00:17:35.100
+y tenemos una imagen que se llama Jaguar 1, está imagen del Jaguar, tenemos una imagen de Jaguar que está muy bonita,
+
+167
+00:17:36.860 --> 00:17:40.460
+y lo que vamos a hacer es que la vamos a partitionar en pegasos,
+
+168
+00:17:45.230 --> 00:17:49.950
+lo partimos de separación entre pixeles va a ser de 10 y podemos decir que hay un factor de
+
+169
+00:17:49.950 --> 00:17:55.710
+vulneración para comparar los valores de distancia geométrica y distancia de color,
+
+170
+00:17:57.710 --> 00:18:03.150
+que es esto, por ejemplo, le ponemos 8, mientras más reales de este valor, más que eso va a tener la distancia geométrica,
+
+171
+00:18:03.150 --> 00:18:09.470
+que la distancia que la distancia se llama geométrica, que la distancia de color, perdón,
+
+172
+00:18:10.430 --> 00:18:16.830
+entonces le ponemos esto con 8, corro unas sereniteraciones y nos regresa a esta imagen del Jaguar,
+
+173
+00:18:16.830 --> 00:18:22.270
+se fijan no es exactamente igual a la imagen del Jaguar que habíamos visto antes,
+
+174
+00:18:22.990 --> 00:18:32.030
+si la comparamos este imagen del Jaguar y la otra, vemos que no son precisamente, no son exactamente iguales,
+
+175
+00:18:35.170 --> 00:18:39.170
+pero no son terriblemente diferentes, sin embargo si las hacemos un zoom en esta,
+
+176
+00:18:40.290 --> 00:18:47.730
+vemos que grupos de pixeles que están agrupados por su color, no se se canzan a ver aquí muy
+
+177
+00:18:47.730 --> 00:18:52.610
+realmente que en grupos de pixeles que están agrupados por su color, vamos a grabarlo,
+
+178
+00:18:52.610 --> 00:18:59.970
+este es la parte del analiz del Jaguar, vemos que esa es toda la región blanca, se hacemos en la imagen original,
+
+179
+00:18:59.970 --> 00:19:08.610
+esto, ahí esa imagen no puedo ser la más fácilmente grande, déjenme lo hago con él,
+
+180
+00:19:16.080 --> 00:19:21.680
+déjenme algo esto así, vamos a esto otra acá y aquí sí le puedo hacer zoom,
+
+181
+00:19:23.810 --> 00:19:27.970
+analiz del Jaguar, que vemos que la imagen original tiene una serie de valores,
+
+182
+00:19:27.970 --> 00:19:31.090
+que son más o menos similares y aquí nos permite agrupar esto,
+
+183
+00:19:31.090 --> 00:19:35.330
+cada una cosa que estamos viendo aquí es un grupo, es un resultado de improsas de la periceraje,
+
+184
+00:19:35.330 --> 00:19:40.130
+no supervisado donde reducimos el círculo de la información, ya no hay tanta variación,
+
+185
+00:19:40.130 --> 00:19:47.010
+la variación y los valores de los pixeles que tenemos aquí ya no es tan bien, ya es menor que la que
+
+186
+00:19:47.010 --> 00:19:56.560
+teníamos antes, si lo ven y podemos jugar con los parámetros de qué tan, qué tan, cómo se dice,
+
+187
+00:19:56.560 --> 00:20:02.240
+qué tan grande o qué tan pequeña es, el valor, si lo damos un valor cremético más grande a esto,
+
+188
+00:20:09.220 --> 00:20:11.860
+lo voy a correr con un parámetro un poquito más grande,
+
+189
+00:20:13.780 --> 00:20:16.820
+esto es como lo corrimos ahorita y obtuvimos esta imagen,
+
+190
+00:20:17.540 --> 00:20:25.460
+si lo corremos con un parámetro diferente le ponemos el crimen de ocho, le ponemos por ejemplo
+
+191
+00:20:25.460 --> 00:20:33.540
+40, lo que lo que va a pasar es que los pixeles van a parecer más cuadrados, se le dan la
+
+192
+00:20:33.540 --> 00:20:38.580
+preferencia a la cuestión semétrica que la que esté en el color y realmente nos queda un
+
+193
+00:20:38.580 --> 00:20:42.580
+imagen que sea un poco más gorda, pero a un tiempo sabemos que tenemos que tener unos pixeles
+
+194
+00:20:42.660 --> 00:20:48.740
+y los otros, los dos que representan, no son prácticamente cuadrados, pero hay algo que está aquí,
+
+195
+00:20:48.740 --> 00:20:55.460
+nos podemos controlar cómo funciona este algoritmo, sino que hubo que, a ti le podía poner de y me dibujaba
+
+196
+00:20:55.460 --> 00:21:02.020
+las fronteras, pero creo que no lo está haciendo, bueno, entonces básicamente ese es el idea del algoritmo
+
+197
+00:21:02.020 --> 00:21:08.100
+de Slick, es un otro un ejemplo, práctico donde utilizamos esto para clasificar imágenes,
+
+198
+00:21:09.060 --> 00:21:25.620
+algunas preguntas de esto están ahí, no están ahí, no veo gente, tenemos aquí a dos personas en
+
+199
+00:21:25.620 --> 00:21:31.700
+la salón, pero no sé si allá, alguien de ustedes allá, aquí estamos, pero la mano a ver y va,
+
+200
+00:21:33.140 --> 00:21:40.660
+todo bien, perfecto, que ya nos veo unas tardes noches, buenas noches, conecando un poco los puntos,
+
+201
+00:21:41.140 --> 00:21:46.500
+este algoritmo entonces nos serviría para, no sé, hemos visto tantos modelos desde que empezamos,
+
+202
+00:21:47.460 --> 00:21:55.620
+preparar información para una red neuronal para clasificar más rápido, solo alcanso a comentar
+
+203
+00:21:56.500 --> 00:22:03.540
+sobre lo que he leído y lo que he revisado, entonces solo considera ese aspecto porque tal vez
+
+204
+00:22:03.540 --> 00:22:08.180
+ni pregunta le pueda parecer inocente en ese caso, porque por ejemplo acabo de ver que el
+
+205
+00:22:08.180 --> 00:22:15.060
+algoritmo me permite, este reducir la información que le puedes presentar a una red neuronal,
+
+206
+00:22:18.180 --> 00:22:26.740
+no me parece un algoritmo para entrenar hasta donde entiendo porque no hace una aprendizaje sobre
+
+207
+00:22:26.740 --> 00:22:33.300
+la imagen, más bien clasifica la información de lo que encuentren la imagen, no, bueno,
+
+208
+00:22:34.020 --> 00:22:40.900
+si ese es el aprendizaje, porque al principio tenemos inicializamos los cúmulos como
+
+209
+00:22:40.900 --> 00:22:45.460
+posiciones en el imagen únicamente y no hay información de color, o creo que estábamos haciendo
+
+210
+00:22:45.460 --> 00:22:49.780
+la aprendizaje que está haciendo y es encontrar cuáles son los parámetros adecuados,
+
+211
+00:22:49.780 --> 00:22:56.340
+cuáles los centros se mueren y los modelos de color de cada, se hace calculo un promedio de color
+
+212
+00:22:56.660 --> 00:23:02.900
+de cada uno de los cúmulos que representan esas cosas, entonces la aprendizaje se
+
+213
+00:23:02.900 --> 00:23:08.340
+hay aprendizaje porque se modifica un modelo, en ese caso el modelo que es un modelo de pixel,
+
+214
+00:23:08.340 --> 00:23:15.060
+entonces un pixel podemos representar como una región que tiene una cierta área y tenemos
+
+215
+00:23:16.020 --> 00:23:21.220
+una color, tenemos color por medio, en este caso es lo que estamos mostrando aquí, pero en ese caso,
+
+216
+00:23:21.220 --> 00:23:27.940
+cuando veíamos altigre al jahuadro, cuando vemos al jahuadro, pues cada una de sus círculos
+
+217
+00:23:27.940 --> 00:23:33.700
+hay un promedio que está aquí, se fijan ya no son perfectamente cada 10 por 10, sino que están
+
+218
+00:23:33.700 --> 00:23:38.980
+los valoros de los celes se movieron, no son perfectamente elinados, nada que en el
+
+219
+00:23:38.980 --> 00:23:42.580
+circular regular, sino que los centros se movieron y la región que abarca en tienen
+
+220
+00:23:42.580 --> 00:23:48.260
+mismo color, entonces se hace una aprendizaje en esos términos, nada más que no se exageró.
+
+221
+00:23:48.260 --> 00:23:54.340
+Es una cuestión que me ha tocado este velocidad hasta este momento de la maestría, la palabra
+
+222
+00:23:54.340 --> 00:24:00.740
+aprender porque en regresión lineal y en los algoritmos que vimos anteriormente en la aprendizaje,
+
+223
+00:24:01.700 --> 00:24:07.940
+supervisado pues entendía el algoritmo a través de una función secundaria para predicar,
+
+224
+00:24:07.940 --> 00:24:15.620
+decir no, estoy tratando de conectar los puntos, pero hasta lo que hemos visto, hasta ahora lo que he
+
+225
+00:24:16.580 --> 00:24:24.740
+leído, entonces el aprendizaje que ocurre en este punto es sobre el dataset, que en este caso
+
+226
+00:24:24.740 --> 00:24:32.900
+sería la imagen y la información que le presenta la imagen al algoritmo, ok ese sería entonces más
+
+227
+00:24:32.900 --> 00:24:38.020
+que nada. Puente dar la nueva casa al entrada es la imagen y lo que nos va a salir, nos va a salir una
+
+228
+00:24:38.020 --> 00:24:44.260
+colección de coordenadas y promedio de color que van a corresponder a regiones en la imagen.
+
+229
+00:24:44.740 --> 00:24:50.740
+Más allá de clasificar como este es un gato, este es un caguá, esto no llegamos a eso porque no
+
+230
+00:24:50.740 --> 00:24:57.940
+hay ese tipo de información, no es el algoritmo como tal para eso, entonces estaría además de
+
+231
+00:24:57.940 --> 00:25:02.660
+decir lo que pudiese llegar a ese punto, sería el uso de los puntos.
+
+232
+00:25:02.660 --> 00:25:07.620
+A mental, hace algo fundamental que es decir, no es que diga esos un gato, son perro, pero dice,
+
+233
+00:25:07.780 --> 00:25:16.180
+ese es una región regular donde la variación de colores es mínima, entonces si hay una
+
+234
+00:25:16.180 --> 00:25:20.160
+aprendizaje, pero son un nivel diferente, generalmente la aprendizaje ocurre puede ser a
+
+235
+00:25:20.160 --> 00:25:25.300
+variandúdeles, puede ser una cosa que simplemente te ayudas para los datos. Y si la pregunta que
+
+236
+00:25:25.300 --> 00:25:30.420
+me hiciste originalmente la respuesta es si este tipo de algoritmos nos podrían servir como
+
+237
+00:25:30.420 --> 00:25:35.700
+prepresentamiento para reducir la carga informativa sobre el algoritmo supervisado y de hecho una gran
+
+238
+00:25:35.700 --> 00:25:40.740
+variedad de los algoritmos nos previzados es utilizarse en prepresentamiento.
+
+239
+00:25:40.740 --> 00:25:44.780
+Gracias por esto es la mi duda, a este justamente lo que acaba de decir ahorita.
+
+240
+00:25:44.780 --> 00:25:51.540
+Ok, pueden ocuparse por a veces como un paso, pero no es seriamente siempre, depende del
+
+241
+00:25:51.540 --> 00:25:56.460
+util y la ok, en esta cada gente no podría alguien utilizarlo como un fin perci y no como un
+
+242
+00:25:56.460 --> 00:26:01.180
+percé y no como un paso para algo más, no? Defendiendo que tipo de problema hay que tipo de
+
+243
+00:26:01.180 --> 00:26:14.430
+cosas sal. Bien, alguna otra pregunta, vamos a seguir, entonces ya creemos dos ejemplitos básicos y
+
+244
+00:26:14.430 --> 00:26:22.750
+vamos a continuar con la presentación y lo que vamos a ver ahorita es el método de aburramiento
+
+245
+00:26:22.750 --> 00:26:30.750
+por densidad espectral y aprendizaje en los aprendizados. Básicamente lo que vamos a ver es que vamos a
+
+246
+00:26:30.750 --> 00:26:37.030
+trabajar con grupos que no son convexos. Ese concepto de convexidad es una cosa que
+
+247
+00:26:37.030 --> 00:26:43.710
+quisiera revisar antes de continuar. Cuando hablamos de convexidad, déjame un clave
+
+248
+00:26:43.710 --> 00:26:50.590
+plum, aquí está mi plum, cuando hablamos de convexidad, decimos que un objeto es convexo cuando
+
+249
+00:26:50.590 --> 00:26:59.230
+tiene, es como eso, no tiene calidad, es un grupo de datos convexo, por ejemplo sería un grupo
+
+250
+00:26:59.230 --> 00:27:08.830
+de datos como ese. Contenemos un grupo de datos como ese, este es un grupo que no es convexo,
+
+251
+00:27:08.830 --> 00:27:17.500
+porque bueno, su forma obviamente aquí es una concavidad. Ayer comentábamos el caso de que
+
+252
+00:27:17.500 --> 00:27:23.500
+si era más el encontrar un grupo de datos que fuera, tuvieramos una clase que fuera así y luego
+
+253
+00:27:23.500 --> 00:27:29.540
+tuvieramos otra clase que fuera así, esa es un grupo de datos no convexo, el centro es un grupo
+
+254
+00:27:29.540 --> 00:27:36.300
+de convexo, pero lo que tenemos afuera no es un grupo no convexo, ¿no? Lo que tenemos que
+
+255
+00:27:36.300 --> 00:27:42.140
+afuera es un grupo no convexo, porque no lo podemos separar de los otros datos a partir
+
+256
+00:27:42.140 --> 00:27:49.020
+de una curva a una línea sinta, tendrá que ser un círculo como para hacerlo. Entonces,
+
+257
+00:27:49.020 --> 00:27:53.060
+eso enveneferimos con convexidad. Lo que vamos a ver el día de hoy son temas donde ese
+
+258
+00:27:53.060 --> 00:27:58.420
+tipo de problema, o el otro tipo donde tenemos una clase que era así y otra clase que era así,
+
+259
+00:27:58.420 --> 00:28:04.460
+era en los sistemas que no son convexos y no funcionan bien. Entonces, hace un referimiento
+
+260
+00:28:04.460 --> 00:28:10.740
+con convexidad, ¿no? Vamos a ver un método básico que se me adevescan, vamos a ver un poco
+
+261
+00:28:10.740 --> 00:28:15.780
+de cómo operan, vamos a hablar otros dos métodos que me optí y a que adevescan, que es
+
+262
+00:28:15.780 --> 00:28:22.180
+una evolución sobre ese método de devescan que vimos antes y vamos a ver una técnica de
+
+263
+00:28:22.180 --> 00:28:27.700
+agrupamiento espectral, por ahí vamos a ver de que se trata sobre agrupamiento espectral.
+
+264
+00:28:27.700 --> 00:28:33.100
+Y por último, los ejemplos de devescan, de devescan y espectral, lo tenemos su laboratorio
+
+265
+00:28:33.100 --> 00:28:38.260
+utilizando, formando convexas. Por eso es una cosa que ya ustedes van a arriesgar. Una cosa
+
+266
+00:28:38.260 --> 00:28:41.860
+como una importante, que damos que hoy vamos a definir, les decía practicar un proyecto
+
+267
+00:28:41.860 --> 00:28:46.100
+del proyecto, es ahora me estando lo que hemos visto hasta ahorita y no tengo todavía
+
+268
+00:28:46.100 --> 00:28:52.180
+listo lo que va a hacer, el cómo se dice, el proyecto en el que les voy a evaluar. Entonces,
+
+269
+00:28:52.180 --> 00:29:00.820
+la descripción y todos, los practicamos el próximo jueves, que es la próxima clase.
+
+270
+00:29:00.820 --> 00:29:06.580
+Como sea, le duele un día más a ver más tiempo para realizarlo y no se preocupen por
+
+271
+00:29:06.580 --> 00:29:10.820
+eso. Próximamente, cuando empezaba a ver esto, dije no, que yo buscar una base de un grupo
+
+272
+00:29:10.820 --> 00:29:16.740
+de datos que fuera que pudiéramos utilizar para todos los tipos de métodos, pero entonces
+
+273
+00:29:16.740 --> 00:29:20.900
+me acordé que teníamos esos métodos que son para no convexos, entonces no aplicar
+
+274
+00:29:20.900 --> 00:29:27.100
+realmente el grupo de datos que tenía pensado, entonces voy a cambiar el ejercicio que
+
+275
+00:29:27.100 --> 00:29:31.700
+vamos a hacer. Pero bueno, como sea, el curso es que siempre hay un laboratorio donde podemos
+
+276
+00:29:31.700 --> 00:29:38.620
+probar y podemos ver cómo funcionan esos métodos. Quiero que esperamos al terminar esto,
+
+277
+00:29:38.620 --> 00:29:44.860
+explicar que es un grupo definido por una densidad, elegir valores de esta epsilon y
+
+278
+00:29:44.860 --> 00:29:51.260
+lo mismo, y muestras, mi número mínimo de muestras son mi samples, son parámetros de
+
+279
+00:29:51.260 --> 00:29:59.100
+BSE calent y reconocer cuando se falta utilizar HDB scan a diferencia de BSE. Y explicar
+
+280
+00:30:00.000 --> 00:30:03.000
+para exportar vamos a explicar que es eso de la opación.
+
+281
+00:30:03.600 --> 00:30:07.940
+Y además, continuar, para mi también segundo,
+
+282
+00:30:08.940 --> 00:30:12.740
+en los grupos que nos son convexos, son grupos como esto.
+
+283
+00:30:12.740 --> 00:30:15.440
+Si tenemos un grupo como esto, si le ponemos camillas,
+
+284
+00:30:15.640 --> 00:30:19.340
+pues simplemente nos va a dar una cosa como ésta.
+
+285
+00:30:20.240 --> 00:30:22.240
+Si probamos camillas con este otro,
+
+286
+00:30:22.440 --> 00:30:23.940
+que es lo que es que este crea ayer,
+
+287
+00:30:24.140 --> 00:30:26.140
+nos da una cosa como ésta,
+
+288
+00:30:26.140 --> 00:30:30.940
+donde, de hecho, se no va muy mal a separación de grupos,
+
+289
+00:30:31.940 --> 00:30:34.740
+en ésta el de vez can lo que nosotros,
+
+290
+00:30:34.940 --> 00:30:36.740
+el que vamos a ver el día de hoy,
+
+291
+00:30:37.740 --> 00:30:41.940
+puede separar muy bien esos tipos de datos que no son convexos.
+
+292
+00:30:44.270 --> 00:30:48.270
+Las aurorismo de camillas, el de grupamiento usando guard,
+
+293
+00:30:48.570 --> 00:30:50.370
+grupamiento de bajo arriba,
+
+294
+00:30:50.570 --> 00:30:54.270
+usando guard y gmm, son los métodos importantes que hemos visto antes de esto,
+
+295
+00:30:54.470 --> 00:30:57.470
+asumen que los medios que los grupos van a hacer con vexos.
+
+296
+00:30:57.670 --> 00:31:02.270
+Acuérnense que en el agrupamiento había uno que era simple
+
+297
+00:31:03.070 --> 00:31:07.070
+que era la métrica simple, que en ese caso sí podía funcionar con cosas
+
+298
+00:31:07.070 --> 00:31:08.070
+complej, con vexas,
+
+299
+00:31:08.770 --> 00:31:14.270
+pero bueno, en ese caso guard que era el más elaborado de los de técnicas de
+
+300
+00:31:14.270 --> 00:31:14.970
+agrupamiento,
+
+301
+00:31:15.570 --> 00:31:19.270
+también no podía funcionar con la suma que los grupos son convexos.
+
+302
+00:31:21.370 --> 00:31:22.470
+Y como podemos ver,
+
+303
+00:31:23.270 --> 00:31:24.070
+pasa esto, ¿no?
+
+304
+00:31:24.370 --> 00:31:26.170
+La le condeno las dos medios dunas,
+
+305
+00:31:26.170 --> 00:31:30.470
+no las puede separar los métodos que semen que hay convexidad y el de vez can si lo
+
+306
+00:31:30.470 --> 00:31:31.070
+funcionario.
+
+307
+00:31:31.970 --> 00:31:32.770
+Entonces,
+
+308
+00:31:33.570 --> 00:31:34.870
+cuando hablamos de un grupo,
+
+309
+00:31:35.870 --> 00:31:38.370
+esa es una definición que vamos a utilizar a partir de ahorita,
+
+310
+00:31:38.970 --> 00:31:42.270
+es que el grupo es una es una región de enza,
+
+311
+00:31:43.070 --> 00:31:46.970
+que está separada de otras regiones de baja densidad,
+
+312
+00:31:47.370 --> 00:31:48.670
+sin importar su forma.
+
+313
+00:31:50.270 --> 00:31:51.070
+En ese caso,
+
+314
+00:31:51.070 --> 00:31:54.870
+podemos ver que lo que separa es que hay una densidad,
+
+315
+00:31:56.070 --> 00:31:57.070
+un punto,
+
+316
+00:31:57.570 --> 00:32:00.570
+si nos iniciamos un punto y vemos sus vecinos,
+
+317
+00:32:01.170 --> 00:32:04.070
+vemos que hay una cierta densidad de valores que tenemos.
+
+318
+00:32:05.470 --> 00:32:07.570
+Sepuntos que están un poco sueltos como esos de aquí,
+
+319
+00:32:07.870 --> 00:32:12.770
+pero en general, podemos decir que lo todos los puntos que pertenecen a la clase azul en
+
+320
+00:32:12.770 --> 00:32:13.570
+este caso,
+
+321
+00:32:13.970 --> 00:32:15.370
+hay una cierta densidad,
+
+322
+00:32:15.470 --> 00:32:19.370
+están conectados o son de nuestros localmente con sus obvesivos, no?
+
+323
+00:32:19.770 --> 00:32:21.470
+Y todos juntos quizás este punto no,
+
+324
+00:32:21.470 --> 00:32:25.170
+este no sea de eso con este,
+
+325
+00:32:25.170 --> 00:32:29.070
+pero localmente hay una densidad que los sigan.
+
+326
+00:32:29.970 --> 00:32:35.470
+Vamos a ver todo desde vez que el de vez que han estado en un densidad de base,
+
+327
+00:32:35.470 --> 00:32:36.470
+es paraceptor,
+
+328
+00:32:37.470 --> 00:32:38.870
+para aplicaciones con ruido,
+
+329
+00:32:39.670 --> 00:32:42.870
+donde se define una vecindad epsilón.
+
+330
+00:32:43.670 --> 00:32:45.570
+Tenemos una vecindad epsilón,
+
+331
+00:32:46.870 --> 00:32:49.670
+esta en el de naborhut en inglés es vecindad,
+
+332
+00:32:50.670 --> 00:32:57.670
+naborhut epsilón de x es el valor epsilón donde la distancia entre dos puntos,
+
+333
+00:32:57.670 --> 00:32:58.670
+entre el punto,
+
+334
+00:32:58.670 --> 00:33:04.670
+o sea, para tener una vecindad de x es el conjunto de valores de puntos y,
+
+335
+00:33:05.070 --> 00:33:12.670
+tales que la diferencia entre x y o la distancia entre que x y y es menor que un sí apsilón.
+
+336
+00:33:14.850 --> 00:33:17.450
+Esa es la definición de vecindad de un punto,
+
+337
+00:33:18.250 --> 00:33:18.950
+entonces,
+
+338
+00:33:19.950 --> 00:33:26.850
+básicamente el concepto de vecindad lo podemos quizás ver un poquito de la siguiente manera.
+
+339
+00:33:27.850 --> 00:33:29.850
+Si tengo un punto aquí,
+
+340
+00:33:30.850 --> 00:33:32.850
+x y tengo otros puntos,
+
+341
+00:33:32.850 --> 00:33:36.850
+fue a ponerle unos conros colores para que se vean de manera diferente.
+
+342
+00:33:46.260 --> 00:33:48.260
+La definición es la que nos hacen de color,
+
+343
+00:33:48.260 --> 00:33:57.260
+nos dicen que la vecindad epsilón de x está formada por todas las 10,
+
+344
+00:33:58.260 --> 00:34:06.150
+tales que la distancia de x menos y es menor que el de naborhut,
+
+345
+00:34:07.150 --> 00:34:08.150
+epsilón.
+
+346
+00:34:09.150 --> 00:34:15.150
+Entonces, nosotros podríamos calcular un punto x,
+
+347
+00:34:16.150 --> 00:34:18.150
+y nosotros podríamos dibujar,
+
+348
+00:34:22.150 --> 00:34:25.150
+vamos a dibujar un círculo que ya ustedes saben que siempre hay mucha denuncia de mi círculo,
+
+349
+00:34:25.150 --> 00:34:27.150
+es por tomando esto como centro,
+
+350
+00:34:27.150 --> 00:34:31.150
+voy a dibujar un círculo aproximadamente hace.
+
+351
+00:34:31.150 --> 00:34:34.150
+Vamos a pensar que este círculo es un círculo que se ha centrado en x
+
+352
+00:34:34.150 --> 00:34:38.150
+y que tiene un radio igual a epsilón.
+
+353
+00:34:39.150 --> 00:34:41.150
+Entonces, como de cuando definimos un vecindad,
+
+354
+00:34:42.150 --> 00:34:45.150
+pues es en todo conjunto de valores de coordenadas,
+
+355
+00:34:47.150 --> 00:34:56.150
+que estar más cercanas con el valor o su distancia mínima a punto x es menor que epsilón.
+
+356
+00:35:01.440 --> 00:35:03.440
+Entonces, que reclaro el concepto, es como que bastante cinta.
+
+357
+00:35:04.440 --> 00:35:07.440
+Aquí le puse x porque son como las centros de unos puntitos,
+
+358
+00:35:07.440 --> 00:35:10.440
+no es lo que sean el valor de la variable x,
+
+359
+00:35:10.440 --> 00:35:12.440
+son únicamente puntos que están ahí,
+
+360
+00:35:12.440 --> 00:35:15.440
+entonces esto que estamos dando es como que no epsilón.
+
+361
+00:35:15.440 --> 00:35:17.440
+Entonces, ahora que estuvieron su epsilón más grande,
+
+362
+00:35:17.440 --> 00:35:20.440
+el círculo es el más grande y tendría más de 5.
+
+363
+00:35:21.440 --> 00:35:23.440
+Entonces, básicamente está epsilón,
+
+364
+00:35:23.440 --> 00:35:27.440
+básicamente todos los puntos cuya distancia sea menor que un cierto...
+
+365
+00:35:28.440 --> 00:35:34.390
+Si me siguen, espero que sí.
+
+366
+00:35:43.150 --> 00:35:46.150
+Creo que no sé si me descargue de vez que no regresé ahí.
+
+367
+00:35:46.150 --> 00:35:51.460
+Tenemos una vecindad y tenemos un número mínimo de muestras.
+
+368
+00:35:51.460 --> 00:35:55.460
+Samples es muestras, un número mínimo de muestras que llamamos en un parámetro,
+
+369
+00:35:55.460 --> 00:35:59.460
+parámetro de la método.
+
+370
+00:35:59.460 --> 00:36:04.460
+Es de cuántos puntos de vecindad deban tener una vecindad para considerar la avanza.
+
+371
+00:36:04.460 --> 00:36:10.460
+Es como ustedes se mudan a un lugar y donde hay muchas, hay un vecindad.
+
+372
+00:36:10.460 --> 00:36:14.460
+Y ustedes pueden contar cuántos vecinos tienen en la zona.
+
+373
+00:36:14.460 --> 00:36:17.460
+Puede que haya casas en todas las partes, pero es un vecindario nuevo
+
+374
+00:36:17.460 --> 00:36:20.460
+y quizás en la cuadra, a traer que hay 20 casas,
+
+375
+00:36:20.460 --> 00:36:22.460
+solo tienen 5 vecinos.
+
+376
+00:36:22.460 --> 00:36:27.460
+Que pueden decir, bueno, no puedo calcular cuántos vecinos tengo
+
+377
+00:36:28.460 --> 00:36:32.460
+y puedo decir si la zona está densamente ocupada o no está densamente ocupada
+
+378
+00:36:32.460 --> 00:36:36.460
+en función de cuántos vecinos hay en una cuadra o en una cierta región.
+
+379
+00:36:36.460 --> 00:36:40.460
+Este mínimo número de Samples es básicamente,
+
+380
+00:36:40.460 --> 00:36:45.460
+es una parámetro con 16 cuantos puntos deban tener una vecindad para considerar la que sea.
+
+381
+00:36:45.460 --> 00:36:56.540
+Entonces, ya que definimos esas dos cosas, que es una vecindad y que es un número mínimo de muestras,
+
+382
+00:36:57.540 --> 00:37:03.540
+decimos que existe un núcleo si el x es un núcleo,
+
+383
+00:37:03.540 --> 00:37:08.540
+si la vecindad de x es mayor que m.
+
+384
+00:37:08.540 --> 00:37:12.540
+Si el punto está en la zona avanza, si el número de vecinos que tiene,
+
+385
+00:37:12.540 --> 00:37:16.170
+está en la zona avanza.
+
+386
+00:37:16.170 --> 00:37:23.170
+Ahora es que esas dos barricas que tenemos aquí nos están diciendo que esta es la cadenalidad en conjunto,
+
+387
+00:37:24.170 --> 00:37:27.170
+NDE, como habíamos visto aquí, lo que nos regresa a un conjunto,
+
+388
+00:37:27.170 --> 00:37:32.170
+y que se desnucuantos, es decir, estos tofalitos significa la cadenalidad de un conjunto,
+
+389
+00:37:32.170 --> 00:37:36.170
+cuántos vecinos tengo y si el conjunto es mayor igual que m,
+
+390
+00:37:36.170 --> 00:37:40.640
+clacificamos como que ese punto es en la zona avanza.
+
+391
+00:37:40.640 --> 00:37:43.640
+Que es una frontera, una frontera no está en el núcleo,
+
+392
+00:37:43.640 --> 00:37:46.640
+pero están la vecindad de algún otro núcleo.
+
+393
+00:37:46.640 --> 00:37:49.640
+Puede ver puntos que no están en nuestro núcleo,
+
+394
+00:37:49.640 --> 00:37:51.640
+pero que están la vecindad de algún otro núcleo.
+
+395
+00:37:52.640 --> 00:37:55.640
+Estos podemos decir que son los puntos que son la frontera.
+
+396
+00:37:55.640 --> 00:37:58.640
+Y por otro lado tenemos puntos que son ruido,
+
+397
+00:37:58.640 --> 00:38:04.640
+que no están en el núcleo ni están en la vecindad de algún otro núcleo.
+
+398
+00:38:04.640 --> 00:38:08.020
+Y entonces aquí la definición de grupo,
+
+399
+00:38:08.020 --> 00:38:12.020
+decimos si un grupo es un conjunto máximo de núcleos conectados entre sí,
+
+400
+00:38:12.020 --> 00:38:15.020
+cada uno en la vecindad del siguiente,
+
+401
+00:38:15.020 --> 00:38:17.020
+más dos puntos de frontera que lo rodean.
+
+402
+00:38:17.020 --> 00:38:20.020
+Entonces, esta es como esta edad de fice en el grupo,
+
+403
+00:38:20.020 --> 00:38:25.020
+es como un poquito una definición de cómo se dice de una clase.
+
+404
+00:38:25.020 --> 00:38:28.020
+Nos que le llamamos, le llaman en el grupo.
+
+405
+00:38:29.020 --> 00:38:33.020
+Un ejemplo en particular aquí tenemos una epsilon, digo a la 1
+
+406
+00:38:33.020 --> 00:38:37.020
+y tenemos un mínimo de muestras que siguen la 4.
+
+407
+00:38:37.020 --> 00:38:42.020
+En este caso, cada circulo está dibujado con una zona sombre de color,
+
+408
+00:38:42.020 --> 00:38:45.020
+la sun claro, cuál sería su 25°.
+
+409
+00:38:46.020 --> 00:38:51.020
+Este punto tiene uno, se fijan adentro de ese círculo que está aquí,
+
+410
+00:38:51.020 --> 00:38:54.020
+tenemos uno, dos, tres,
+
+411
+00:38:54.020 --> 00:38:58.020
+tenemos uno, dos, tres puntos que están cerca,
+
+412
+00:38:58.020 --> 00:39:00.020
+este tiene la vecindad de tres,
+
+413
+00:39:00.020 --> 00:39:07.020
+este número de tamaño de su vecindad va a ser uno, dos y tres,
+
+414
+00:39:07.020 --> 00:39:09.020
+el men de 3 de la cindad,
+
+415
+00:39:09.020 --> 00:39:14.020
+este punto de acá, cuantos tiene, tiene uno, dos, tres, cuatro,
+
+416
+00:39:14.020 --> 00:39:17.020
+por dije, éramos viendo este, ¿no?
+
+417
+00:39:17.020 --> 00:39:19.020
+Es el que tiene muchos,
+
+418
+00:39:19.020 --> 00:39:23.020
+porque ese círculo de este, este de acá tiene uno, dos, cuatro, cinco,
+
+419
+00:39:23.020 --> 00:39:26.020
+ese de acá, ese círculo que pasa por aquí,
+
+420
+00:39:26.020 --> 00:39:29.020
+tiene uno, dos, tres, cuatro y así sucesivamente.
+
+421
+00:39:29.020 --> 00:39:32.020
+Pero cada punto se puede casificar como un núcleo,
+
+422
+00:39:32.020 --> 00:39:35.020
+como una frontera o como ruido.
+
+423
+00:39:36.020 --> 00:39:39.020
+Estos núcleos en arranja, que son la frontera,
+
+424
+00:39:39.020 --> 00:39:41.020
+son puntos que son adiaste,
+
+425
+00:39:41.020 --> 00:39:43.020
+este es otro que sí son núcleos,
+
+426
+00:39:43.020 --> 00:39:47.020
+pero que no tienen la cantidad mínima de elementos
+
+427
+00:39:47.020 --> 00:39:48.020
+para considerar.
+
+428
+00:39:48.020 --> 00:39:52.020
+Todos los juntos azules tienen al menos cuatro vecinos,
+
+429
+00:39:52.020 --> 00:39:53.020
+que su vecindad,
+
+430
+00:39:53.020 --> 00:39:56.020
+ese tiene tres vecinos, tiene menos de cuatro, menos de cuatro,
+
+431
+00:39:56.020 --> 00:39:59.020
+ese caso solo tiene,
+
+432
+00:39:59.020 --> 00:40:02.020
+ese de aquí solo tiene uno, dos,
+
+433
+00:40:02.020 --> 00:40:06.020
+ese de aquí tiene uno, dos y tres,
+
+434
+00:40:06.020 --> 00:40:10.020
+entonces no alcanza y ese de aquí no va a tener un elemento en su frontera.
+
+435
+00:40:10.020 --> 00:40:12.020
+Entonces, eso no llegan a hacer núcleos,
+
+436
+00:40:12.020 --> 00:40:16.020
+son frontera y estos son los que sí son, no tener.
+
+437
+00:40:16.020 --> 00:40:20.020
+Y lo que está en comúnmente no hace interés de decir con ninguno,
+
+438
+00:40:20.020 --> 00:40:25.740
+son los que llamamos los puntos que son ruido.
+
+439
+00:40:25.740 --> 00:40:27.740
+Aquí lo vemos en una sola dimensión,
+
+440
+00:40:27.740 --> 00:40:29.740
+es más fácil ver una sola dimensión,
+
+441
+00:40:29.740 --> 00:40:31.740
+vemos que el punto uno,
+
+442
+00:40:31.740 --> 00:40:34.740
+si decimos que la distancia es uno punto cinco,
+
+443
+00:40:34.740 --> 00:40:38.740
+pues en ese caso el punto uno tiene que en su vecindad a dos,
+
+444
+00:40:38.740 --> 00:40:41.740
+la distancia mínima para que sea núcleo tiene que ser tres,
+
+445
+00:40:41.740 --> 00:40:44.740
+entonces se tiene dos vecinos y frontera,
+
+446
+00:40:44.740 --> 00:40:48.740
+por tanto, el punto número dos tiene es vecino de uno,
+
+447
+00:40:48.740 --> 00:40:50.740
+del dos y del tres,
+
+448
+00:40:50.740 --> 00:40:53.740
+entonces tiene hay tres,
+
+449
+00:40:53.740 --> 00:40:57.740
+entonces son uno que es núcleo,
+
+450
+00:40:57.740 --> 00:41:02.740
+el número que sigue que es el tres,
+
+451
+00:41:02.740 --> 00:41:05.740
+que está aquí tiene uno, dos, tres vecinos,
+
+452
+00:41:05.740 --> 00:41:08.740
+que es el dos, tres y cuatro,
+
+453
+00:41:08.740 --> 00:41:10.740
+entonces si es núcleo,
+
+454
+00:41:10.740 --> 00:41:11.740
+el que sigue es el cuatro,
+
+455
+00:41:11.740 --> 00:41:14.740
+solo tiene cuatro y tres y cuatro,
+
+456
+00:41:14.740 --> 00:41:17.740
+entonces llegue a ser frontera y esos están acasoeltos,
+
+457
+00:41:17.740 --> 00:41:20.740
+son ruidos porque no tienen nada.
+
+458
+00:41:20.740 --> 00:41:23.740
+Entonces ocho y nueve están cercanos,
+
+459
+00:41:23.740 --> 00:41:25.740
+es esta es la vecindad de éste,
+
+460
+00:41:25.740 --> 00:41:29.740
+pero el número de vecinos que lleguen a tener cada uno,
+
+461
+00:41:29.740 --> 00:41:31.740
+es menor que tres, por lo tanto,
+
+462
+00:41:31.740 --> 00:41:33.740
+no llegan a hacer,
+
+463
+00:41:33.740 --> 00:41:42.110
+no son marunco,
+
+464
+00:41:42.110 --> 00:41:44.110
+sigue a declarar un poco esto,
+
+465
+00:41:44.110 --> 00:41:48.110
+lo que estamos haciendo es que para cada punto estamos tratando de ver si es un núcleo,
+
+466
+00:41:48.110 --> 00:41:53.110
+si ficando, es una clasificación contando a sus vecindades para ver si es un punto,
+
+467
+00:41:53.110 --> 00:41:59.110
+es esta solo, si es frontera o si es un punto que es atípico o que es suyo.
+
+468
+00:41:59.110 --> 00:42:06.460
+Y a solo se podemos hacer a partir de dos valores,
+
+469
+00:42:06.460 --> 00:42:11.460
+cuál es la epsilon que tenemos aquí y cuál es el número de muestras que tenemos aquí.
+
+470
+00:42:11.460 --> 00:42:13.460
+Encontrar a cuál es la epsilon,
+
+471
+00:42:13.460 --> 00:42:16.460
+cuál es este número de muestras que debemos tener aquí,
+
+472
+00:42:16.460 --> 00:42:20.460
+es una cosa que tenemos que trabaja.
+
+473
+00:42:20.460 --> 00:42:26.450
+En este caso, tienen aquí en una gráfica,
+
+474
+00:42:26.450 --> 00:42:30.450
+donde aparecen los puntos ordenados
+
+475
+00:42:30.450 --> 00:42:34.450
+y tenemos la distancia al décimo vecino.
+
+476
+00:42:34.450 --> 00:42:38.450
+En este caso, queremos elegir la forma que trabajamos,
+
+477
+00:42:38.450 --> 00:42:40.450
+que elegimos un valor de m,
+
+478
+00:42:40.450 --> 00:42:42.450
+para mi mínimo de muestras,
+
+479
+00:42:42.450 --> 00:42:45.450
+una regla que yo, una regla de dedos,
+
+480
+00:42:45.450 --> 00:42:48.450
+una regla empírica, que suelmente funciona,
+
+481
+00:42:48.450 --> 00:42:52.450
+es que el número de muestras tiene que ser mayor
+
+482
+00:42:52.450 --> 00:42:55.450
+al número de dimissiones más uno.
+
+483
+00:42:55.450 --> 00:43:00.530
+Y si es una dApps que tienen ruido,
+
+484
+00:43:00.530 --> 00:43:02.530
+una regla empírica para encontrar sus valores,
+
+485
+00:43:02.530 --> 00:43:05.530
+es que el número de muestras sea dos veces el número de dimissiones.
+
+486
+00:43:05.530 --> 00:43:08.530
+Entonces, tenemos datos en diez dimensiones,
+
+487
+00:43:08.530 --> 00:43:11.530
+pues, y no he ruido, o sea, subimos que hay poco ruido,
+
+488
+00:43:11.530 --> 00:43:14.530
+podemos decir que m tiene que ser un valor de valor mínimo de m,
+
+489
+00:43:14.530 --> 00:43:17.530
+que debíamos elegir sería de 11.
+
+490
+00:43:17.530 --> 00:43:21.530
+Y se sumaramos que tuviera ruido, pues, el número mínimo que tendríamos que elegir,
+
+491
+00:43:21.530 --> 00:43:24.530
+sería 20, para poder definir una...
+
+492
+00:43:24.530 --> 00:43:28.530
+¿Por qué un base de eso definimos que no son núcleo y que no son núcleo?
+
+493
+00:43:28.530 --> 00:43:32.000
+Que, alcular para cada punto,
+
+494
+00:43:32.000 --> 00:43:37.000
+la distancia a su vecino en mesimo vecino,
+
+495
+00:43:37.000 --> 00:43:39.000
+y el ordenamos los puntos,
+
+496
+00:43:40.000 --> 00:43:44.000
+ordenamos los puntos de los grupos que tienen ceses pequeñas,
+
+497
+00:43:44.000 --> 00:43:46.000
+y el ruido son más que son grandes.
+
+498
+00:43:46.000 --> 00:43:51.000
+O sea, que parece una gráfica donde tenemos dos puntos ordenados,
+
+499
+00:43:51.000 --> 00:43:54.000
+y cuáles la epsilon que nosotros podemos elegir,
+
+500
+00:43:54.000 --> 00:43:57.000
+podemos elegir lo donde ocurre el codo,
+
+501
+00:43:57.000 --> 00:43:59.000
+cuando la información se enveresa.
+
+502
+00:43:59.000 --> 00:44:02.000
+En ese caso, aquí, por una epsilon de 0.2,
+
+503
+00:44:02.000 --> 00:44:06.000
+y básicamente lo que tenemos aquí es una metodología
+
+504
+00:44:07.000 --> 00:44:10.000
+para encontrar los parámetros de epsilon y de m.
+
+505
+00:44:10.000 --> 00:44:12.000
+En particular, nos dicen bueno, m,
+
+506
+00:44:12.000 --> 00:44:15.000
+eso es una cosa que tú vas a definir, como tú quieras,
+
+507
+00:44:15.000 --> 00:44:18.000
+te recomienda que la mc mayor que de más 1,
+
+508
+00:44:18.000 --> 00:44:22.000
+o que mc2 de si es una cosa que tiene ruido.
+
+509
+00:44:22.000 --> 00:44:25.000
+Y para calcular, se calcula la distancia,
+
+510
+00:44:25.000 --> 00:44:32.000
+para cada punto se calcula la distancia a su vecino en mesimo vecino,
+
+511
+00:44:32.000 --> 00:44:40.480
+las ordenamos y lo gráficamos.
+
+512
+00:44:40.480 --> 00:44:42.480
+Se fijan la gráfica, aquí están los puntos,
+
+513
+00:44:42.480 --> 00:44:45.480
+tenemos 500 puntos, pero lo que estamos gráficando en la llé
+
+514
+00:44:45.480 --> 00:44:48.480
+es su distancia al decimo vecino,
+
+515
+00:44:48.480 --> 00:44:53.480
+en ese caso, el valor de m era igual a 10,
+
+516
+00:44:53.480 --> 00:44:57.480
+entonces lo que queremos sacarlos es en términos del decimo vecino.
+
+517
+00:44:57.480 --> 00:45:06.500
+En cierto modo, al momento de ordenarlas es para poder encontrar
+
+518
+00:45:06.500 --> 00:45:08.500
+cuál es el más remonto, ¿no?
+
+519
+00:45:09.500 --> 00:45:11.500
+Cuando hicimos el mesimo vecino,
+
+520
+00:45:11.500 --> 00:45:15.500
+es el vecino más dejancia, ¿no?
+
+521
+00:45:15.500 --> 00:45:21.320
+Con esto podemos a partir de elegir un valor de m,
+
+522
+00:45:21.320 --> 00:45:23.320
+de cual es el número mínimo de muestras,
+
+523
+00:45:23.320 --> 00:45:28.320
+podemos utilizar una herramienta gráfica para encontrar cuál es el valor de epsilon.
+
+524
+00:45:28.320 --> 00:45:34.320
+¿Cuál es el efecto de la epsilon?
+
+525
+00:45:34.320 --> 00:45:39.320
+Bueno, básicamente aquí decimos una epsilon de 0.1 con 10 grupos
+
+526
+00:45:39.320 --> 00:45:42.320
+y se sume, bueno, cuando vas a su valor,
+
+527
+00:45:42.320 --> 00:45:45.320
+con 0.1 y hacemos que tenemos 10 grupos,
+
+528
+00:45:45.320 --> 00:45:48.320
+encontramos los 10 grupos, son los colores vivos
+
+529
+00:45:48.320 --> 00:45:53.320
+y todos los puntos grises van a hacer colores que son red.
+
+530
+00:45:53.320 --> 00:45:58.320
+En este caso, se elegimos que 0.2 y que tenemos los grupos,
+
+531
+00:45:58.320 --> 00:46:01.320
+nos va a dar una cosa como esta,
+
+532
+00:46:01.320 --> 00:46:06.320
+pero si ponemos un valor de epsilon mayor que 0.4,
+
+533
+00:46:06.320 --> 00:46:08.320
+lo que va a pasar es que nos forman un grupo,
+
+534
+00:46:08.320 --> 00:46:09.320
+¿por qué? ¿Por qué?
+
+535
+00:46:09.320 --> 00:46:12.320
+¿Por qué, básicamente, significa que este punto y este,
+
+536
+00:46:12.320 --> 00:46:14.320
+de aquí, este punto de acá o este,
+
+537
+00:46:14.320 --> 00:46:16.320
+los puntos más cercanos que están aquí,
+
+538
+00:46:16.320 --> 00:46:19.320
+se consideraría como que pretende estimar el mismo grupo.
+
+539
+00:46:19.320 --> 00:46:22.320
+Entonces, al momento de trabajar con esto,
+
+540
+00:46:22.320 --> 00:46:26.020
+se encontramos que sólo tenemos un grupo.
+
+541
+00:46:26.020 --> 00:46:30.020
+Con un valor de epsilon pequeño, tenemos pocos núcleos,
+
+542
+00:46:30.020 --> 00:46:33.020
+la luna se fragmentan y suelta el fragmento se ha mucho ruido,
+
+543
+00:46:33.020 --> 00:46:36.020
+se tenemos una epsilon grande, la decidencia se cruza en el hueco,
+
+544
+00:46:36.020 --> 00:46:38.020
+entre las luna y todo se unen suelo grupo,
+
+545
+00:46:38.020 --> 00:46:41.020
+y entreamos extremos ahí a intervalo que funciona,
+
+546
+00:46:41.020 --> 00:46:43.020
+0.2 y 0.3.
+
+547
+00:46:43.020 --> 00:46:55.840
+Entonces, básicamente, aquí lo que vemos es que estamos
+
+548
+00:46:55.840 --> 00:47:00.840
+en términos de epsilon, que es lo que pasa y cuantos grupos definen.
+
+549
+00:47:00.840 --> 00:47:03.840
+Se enficien los otros, el número de grupos no es una cosa,
+
+550
+00:47:03.840 --> 00:47:05.840
+es un poquito como las célicas, las glomerativas,
+
+551
+00:47:05.840 --> 00:47:07.840
+no tenemos que definir de antemano,
+
+552
+00:47:07.840 --> 00:47:09.840
+cuál es el valor de grupos que buscamos encontrar,
+
+553
+00:47:09.840 --> 00:47:13.840
+sino que simplemente definimos el número de muestras y la epsilon.
+
+554
+00:47:13.840 --> 00:47:16.840
+Y a partir de esos dos, el sistema define cuantos grupos
+
+555
+00:47:16.840 --> 00:47:19.840
+se forman o se encuentran cuantos grupos existen.
+
+556
+00:47:19.840 --> 00:47:23.250
+Vamos bien hasta aquí, ahorita.
+
+557
+00:47:23.250 --> 00:47:30.250
+Alguien levantó el dedito significa que sea igual.
+
+558
+00:47:30.250 --> 00:47:33.250
+Pregunta Rodrigo, la métrica podría ser cualquiera,
+
+559
+00:47:33.250 --> 00:47:37.250
+si es que compro las propiedades de métrica,
+
+560
+00:47:37.250 --> 00:47:41.250
+que tengan los cuatro puntos, que sea si métrica,
+
+561
+00:47:41.250 --> 00:47:46.250
+que sea identidad, que tenga la identidad del tren,
+
+562
+00:47:46.250 --> 00:47:52.250
+la cosa del tren, los cuatro propiedades que reciénen a una métrica.
+
+563
+00:47:52.250 --> 00:47:55.250
+Es si podrás ser cualquiera.
+
+564
+00:47:55.250 --> 00:47:58.250
+Alguien, adelante, una pregunta aquí local.
+
+565
+00:47:58.250 --> 00:48:01.250
+Esté de acuerdo que menciona el exilotro 5 y 6.
+
+566
+00:48:01.250 --> 00:48:06.250
+Yo creo que sólo habrá hecho un punto 1, un descorrento así.
+
+567
+00:48:06.250 --> 00:48:12.250
+Sí, porque posiblemente la naturaleza de los datos,
+
+568
+00:48:12.250 --> 00:48:17.250
+es de la tal que algo variante de epsilon ser punto 1, 0,4.
+
+569
+00:48:17.250 --> 00:48:18.250
+Es suficiente.
+
+570
+00:48:18.250 --> 00:48:20.250
+Acuérdense que cuando nosotros definíamos,
+
+571
+00:48:20.250 --> 00:48:25.250
+no sé si yo era la pregunta que hizo su compañero, o tío,
+
+572
+00:48:25.250 --> 00:48:27.250
+la pregunta que hizo Rafael escucharon allá,
+
+573
+00:48:27.250 --> 00:48:31.250
+porque empezamos usando mi teléfono aquí.
+
+574
+00:48:31.250 --> 00:48:34.250
+La pregunta es, la pregunta es por qué,
+
+575
+00:48:34.250 --> 00:48:37.250
+la variación es de un pequeño de 0,1, 0,2, 0,4.
+
+576
+00:48:37.250 --> 00:48:40.250
+Acordemos que la epsilon, lo que nos mide es eso,
+
+577
+00:48:40.250 --> 00:48:46.250
+tenemos un punto y es la frontera de la región que está aquí.
+
+578
+00:48:46.250 --> 00:48:49.250
+Posiblemente sea que en esos datos,
+
+579
+00:48:49.250 --> 00:48:53.250
+la epsilon se en grupos que están muy cercanos entre sí.
+
+580
+00:48:53.250 --> 00:48:56.250
+Puede ser que hayan sido puntos que hayan sido normalizados.
+
+581
+00:48:56.250 --> 00:48:59.250
+Los cojuntos se han sido normalizados entre 0 y 1,
+
+582
+00:48:59.250 --> 00:49:03.250
+porque el valor de los puntos en la región que van a ser 1,
+
+583
+00:49:03.250 --> 00:49:05.250
+pero eso es una cosa independiente.
+
+584
+00:49:05.250 --> 00:49:07.250
+Si los caláramos, sería un valor,
+
+585
+00:49:07.250 --> 00:49:13.690
+sería un valor, es si los denos valores de psilornas grandes, quizás.
+
+586
+00:49:13.690 --> 00:49:17.690
+Valense una resumen, básicamente, es que las detracas
+
+587
+00:49:17.690 --> 00:49:21.690
+que tenemos con el debescal, es que no hacíamos que definir de antemano,
+
+588
+00:49:21.690 --> 00:49:23.690
+cuál es el número de grupos.
+
+589
+00:49:23.690 --> 00:49:26.690
+Los grupos pueden ocurrir de cualquier forma,
+
+590
+00:49:26.690 --> 00:49:30.690
+o sea, no tiene que ser complexos necesariamente
+
+591
+00:49:30.690 --> 00:49:34.690
+y destecan el río de espiritualmente, que es una cosa útil.
+
+592
+00:49:34.690 --> 00:49:39.690
+La parte que han multiplicado los grupos en términos de conciema,
+
+593
+00:49:39.690 --> 00:49:43.690
+de los grupos como núcleo o grupos como frontera,
+
+594
+00:49:43.690 --> 00:49:46.690
+esos son grupos que son cosas que pertenecen en un grupo,
+
+595
+00:49:46.690 --> 00:49:48.690
+pero los que no pertenecen en uno de ellos,
+
+596
+00:49:48.690 --> 00:49:52.690
+hay una, si dicen, ese ruido no se acopla.
+
+597
+00:49:52.690 --> 00:49:55.690
+A ninguna de los grupos, por lo tanto, debe ser ruido,
+
+598
+00:49:55.690 --> 00:49:58.690
+debe ser algo una valoratípico que tenemos en nuestros datos.
+
+599
+00:49:58.690 --> 00:50:01.690
+He determinado el número de núcleos y ruidos,
+
+600
+00:50:01.690 --> 00:50:04.690
+o sea, siempre que nosotros definamos valores,
+
+601
+00:50:04.690 --> 00:50:07.690
+los grupos en ruidos siempre se va comportado
+
+602
+00:50:07.690 --> 00:50:09.690
+de una manera determinista.
+
+603
+00:50:09.690 --> 00:50:14.690
+Y la complejidad del algoritmo es N, lo barismo de N,
+
+604
+00:50:14.690 --> 00:50:18.690
+con un índice espacial en dimensión baja,
+
+605
+00:50:18.690 --> 00:50:25.690
+o la distancia ON al cuadrado en el peor caso.
+
+606
+00:50:25.690 --> 00:50:30.690
+Es suplicaria que nosotros tenemos que calcular
+
+607
+00:50:30.690 --> 00:50:33.690
+distancia sobre este algoritmo,
+
+608
+00:50:33.690 --> 00:50:36.690
+tenemos que calcular distancias con nuestros vecinos más cercanos,
+
+609
+00:50:36.690 --> 00:50:40.690
+o cuáles definir esa cosa.
+
+610
+00:50:40.690 --> 00:50:44.690
+La implementación que yo la implementación a mano de esto,
+
+611
+00:50:44.690 --> 00:50:48.690
+pero yo me imagino lo siguiente, cuando nosotros tenemos esto,
+
+612
+00:50:48.690 --> 00:50:51.690
+al final cuentas los datos que son, es una lista,
+
+613
+00:50:51.690 --> 00:50:54.690
+es una regla de valores, una colección de valores
+
+614
+00:50:54.690 --> 00:50:57.690
+están ordenados en una manera.
+
+615
+00:50:57.690 --> 00:51:00.690
+Y sobre todo cuando están ordenados en el espacio,
+
+616
+00:51:00.690 --> 00:51:02.690
+son más del contenido de una dimensión,
+
+617
+00:51:02.690 --> 00:51:06.690
+no podemos ordenarlos en términos de su posición.
+
+618
+00:51:06.690 --> 00:51:11.690
+Como la sílacíamos en el caso de el primer ejemplo y todo este,
+
+619
+00:51:11.690 --> 00:51:15.690
+era ese caso era muy simple, porque comparar la distancia
+
+620
+00:51:15.690 --> 00:51:18.690
+con los vecinos era ver el siguiente que se va para adelante,
+
+621
+00:51:18.690 --> 00:51:21.690
+el siguiente que se va para atrás y no hay vuelta de hoja.
+
+622
+00:51:21.690 --> 00:51:24.690
+Era muy fácil poder calcular la distancia de estos.
+
+623
+00:51:24.690 --> 00:51:26.690
+Pero cuando tenemos datos, se puede sacar estos datos,
+
+624
+00:51:26.690 --> 00:51:29.690
+esos valores numericos, ordenarlos por tamaño
+
+625
+00:51:29.690 --> 00:51:34.690
+y luego tratar de buscar esto y es fácil agruparlos.
+
+626
+00:51:34.690 --> 00:51:37.690
+Pero ¿qué pasa si datos había venido desordenados?
+
+627
+00:51:37.690 --> 00:51:40.690
+Tendríamos que calcular la distancia de cada uno con todos los demás
+
+628
+00:51:40.690 --> 00:51:45.690
+para saber cuáles sonos que pertenecen a esta cosa.
+
+629
+00:51:45.690 --> 00:51:50.690
+En este caso, en el caso bidimensional, pasa exactamente lo mismo.
+
+630
+00:51:50.690 --> 00:51:54.690
+No tenemos este punto y queremos saber cuáles son nuestros vecinos.
+
+631
+00:51:54.690 --> 00:51:59.690
+Bueno, pues se conjuntó de elementos de puntos y tales que se diste...
+
+632
+00:51:59.690 --> 00:52:03.690
+Entonces, en principio, no pensaría que tendríamos que calcular la distancia
+
+633
+00:52:03.690 --> 00:52:08.690
+contra todos los elementos, todos los puntos que tenemos en nuestro base de datos.
+
+634
+00:52:08.690 --> 00:52:13.690
+Y crear, como hacíamos antes, una búsqueda muy grande de cómo se llama.
+
+635
+00:52:13.690 --> 00:52:17.690
+Una búsqueda muy grande con toda la base de datos.
+
+636
+00:52:17.690 --> 00:52:21.690
+Hay algoritmos que nos permiten hacer estas búsquedas rápido,
+
+637
+00:52:21.690 --> 00:52:24.690
+que yo me imagino... no ha regresado en paper,
+
+638
+00:52:24.690 --> 00:52:26.690
+pero yo imagino que es algo que utilizan.
+
+639
+00:52:26.690 --> 00:52:29.690
+Hay un árbol... hay un árbolismo mutípico en computación,
+
+640
+00:52:29.690 --> 00:52:31.690
+que se llaman los árboles finales de búsqueda.
+
+641
+00:52:31.690 --> 00:52:33.690
+Un árbol binario de búsqueda,
+
+642
+00:52:33.690 --> 00:52:37.690
+que tendrán más en árboles, que en una estructura que tiene una forma de árbol
+
+643
+00:52:37.690 --> 00:52:40.690
+y nos permiten hacer búsqueda rápidamente.
+
+644
+00:52:40.690 --> 00:52:44.690
+Por ejemplo, si tenemos un árbol que tiene los valores...
+
+645
+00:52:44.690 --> 00:52:47.690
+son valores numericos, tenemos 20.
+
+646
+00:52:48.690 --> 00:52:50.690
+Y aquí tenemos, por ejemplo, 10.
+
+647
+00:52:50.690 --> 00:52:54.690
+Y aquí tenemos, por ejemplo, 17.
+
+648
+00:52:54.690 --> 00:52:58.690
+Y aquí, por ejemplo, no, no me voy a decir 17, perdones.
+
+649
+00:52:58.690 --> 00:53:00.690
+Puede ser 40.
+
+650
+00:53:00.690 --> 00:53:02.690
+Y este puede ser menos 5.
+
+651
+00:53:02.690 --> 00:53:06.690
+Y este puede ser... 17.
+
+652
+00:53:06.690 --> 00:53:09.690
+Este puede ser 31.
+
+653
+00:53:09.690 --> 00:53:11.690
+Este puede ser 50.
+
+654
+00:53:11.690 --> 00:53:16.690
+Este puede ser 45.
+
+655
+00:53:16.690 --> 00:53:18.690
+Este puede ser 70.
+
+656
+00:53:18.690 --> 00:53:21.690
+Este puede ser 12.
+
+657
+00:53:21.690 --> 00:53:24.690
+Este puede ser 10.
+
+658
+00:53:24.690 --> 00:53:27.690
+¿Quién? Si ya reteníamos, no, no es el 15.
+
+659
+00:53:27.690 --> 00:53:29.690
+Este puede ser 15.
+
+660
+00:53:29.690 --> 00:53:30.690
+Este puede ser 14.
+
+661
+00:53:30.690 --> 00:53:33.690
+Y esto puede ser 16.
+
+662
+00:53:33.690 --> 00:53:36.690
+Entonces, ese es un árbol binario de búsqueda para encendar números.
+
+663
+00:53:36.690 --> 00:53:38.690
+Y tiene una propiedad...
+
+664
+00:53:38.690 --> 00:53:42.690
+Si pusieron esos números en un arreglo ordenado...
+
+665
+00:53:42.690 --> 00:53:44.690
+Bueno, no es un arreglo genial.
+
+666
+00:53:44.690 --> 00:53:47.690
+Lo que nosotros tendríamos sería una cosa como esta.
+
+667
+00:53:47.690 --> 00:54:09.690
+Poderíamos tener una cosa como 20, 10, 40, 5, 17, 31, 50, 12, 45, 70, 15, 14 y 16.
+
+668
+00:54:10.690 --> 00:54:14.690
+Si nosotros queremos buscar un valor en esta lista de valores...
+
+669
+00:54:14.690 --> 00:54:18.690
+Queremos encontrar donde sale valor 30, por ejemplo, el valor 14.
+
+670
+00:54:18.690 --> 00:54:21.690
+Tendríamos que revisar cada uno...
+
+671
+00:54:21.690 --> 00:54:25.690
+Y revisando cada una de estas celdas a ver cuál de ellas contiene el valor 14.
+
+672
+00:54:25.690 --> 00:54:27.690
+Entonces, tenemos 1, 2, 3, 4...
+
+673
+00:54:27.690 --> 00:54:30.690
+Hasta que llegamos al valor 14.
+
+674
+00:54:30.690 --> 00:54:33.690
+El peor caso, cuando buscamos un número, es que el número que está buscando,
+
+675
+00:54:33.690 --> 00:54:37.690
+se el último en nuestra lista o en nuestro arreglo.
+
+676
+00:54:37.690 --> 00:54:45.580
+Y entonces, por eso dice que una búsqueda en un arreglo tiene una complejidad de N.
+
+677
+00:54:45.580 --> 00:54:49.580
+Si hacemos la misma búsqueda del 14, que tenemos aquí...
+
+678
+00:54:49.580 --> 00:54:52.580
+Como tenemos esa regla... Bueno, el regla del sarbo en el final es de búsqueda...
+
+679
+00:54:52.580 --> 00:54:57.580
+Es que cada uno de estos nodos, el conocido como un grazo, es una gráfica, es un grazo...
+
+680
+00:54:57.580 --> 00:55:06.580
+Este nuevo 20 siempre va a ser mayor que los nodos que está en la izquierda y va a ser menor que los nodos que están a la derecha.
+
+681
+00:55:06.580 --> 00:55:15.580
+Entonces, cuando hacemos una búsqueda en árbol como este, podemos decir, bueno, el 14 que queremos buscar está en menor mayor que 20.
+
+682
+00:55:15.580 --> 00:55:17.580
+Es menor que los nodos que nos vamos a la izquierda.
+
+683
+00:55:17.580 --> 00:55:20.580
+El 14 es menor mayor que 10, es mayor que 10, nos vamos a la derecha.
+
+684
+00:55:20.580 --> 00:55:25.580
+El 14 es igual a 14 no, el 14 es menor que 17, nos vamos a la izquierda.
+
+685
+00:55:25.580 --> 00:55:29.580
+Es 14 no, el 14 es mayor que 2, nos vamos a la derecha.
+
+686
+00:55:29.580 --> 00:55:35.580
+Es este 14 no, el 14 no 15, llegamos a este 14 y ya lo encontramos.
+
+687
+00:55:35.580 --> 00:55:43.580
+Entonces, para hacer esto, tenemos que hacer una, dos, tres, cuatro, cinco, seis comparaciones.
+
+688
+00:55:43.580 --> 00:55:51.580
+Y cuando les hicimos aquí, tuvimos que hacer una, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez, once, dos, tres.
+
+689
+00:55:51.580 --> 00:56:03.620
+En este caso, cuando el árbol está muy bien lleno, se dice que tenemos una complejidad de búsqueda que es logaritmo del.
+
+690
+00:56:03.620 --> 00:56:13.620
+Unirse caso logaritmo va a ser dos y en este caso, como tenemos, cuando quedamos que eran, una, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez, once, dos, tres.
+
+691
+00:56:13.620 --> 00:56:18.620
+Lo que nosotros tenemos aquí es que tenemos, cuatro, cinco, seis, cuatro, cinco, seis, cuatro, cinco, seis.
+
+692
+00:56:18.620 --> 00:56:25.620
+El 14, números, en lugar de los bases dos es cuántos bits requerimos para almacenar esto y básicamente, el número de capas que nosotros tenemos aquí.
+
+693
+00:56:25.620 --> 00:56:38.620
+Entonces, lo más la búsqueda, más compleja que nosotros, no vamos a tener, está el 14, que en este caso resultó ser, uno, dos, tres, cuatro, cinco, seis búsquedas, y aquí lo peor hubiera sido, tres búsquedas.
+
+694
+00:56:38.620 --> 00:56:42.620
+Entonces, ese tipo de algoritmos, simplifica mucho la búsqueda de valores.
+
+695
+00:56:42.620 --> 00:56:47.620
+Y hay una variante de ser algoritmo que se llama el algoritmo de Camerius.
+
+696
+00:56:47.620 --> 00:56:53.620
+Debo de no de Camerius, entonces, el árbol cadé.
+
+697
+00:56:53.620 --> 00:57:02.620
+El árbol cadé, es un algoritmo que se utiliza mucho en algoritmos de inteligencia artificial donde funciona para almacenar coordenadas,
+
+698
+00:57:02.620 --> 00:57:06.620
+o sea, datos que están, que son, tienen múltiples dimensiones.
+
+699
+00:57:06.620 --> 00:57:16.620
+Entonces, si lo he manejado el árbol cadé, el árbol cadé es que tenemos organizar coordenadas y básicamente, si tenemos una serie de puntos que están en el espacio,
+
+700
+00:57:16.620 --> 00:57:28.740
+en este caso, web, en el caso bidimensional, y quiero hacer búsquedas acerca de cuál es el más cercano o dónde se encuentra este punto.
+
+701
+00:57:28.740 --> 00:57:37.740
+El árbol cadé nos sirve mucho para eso. El árbol cadé lo que hace es que ordena los datos de una dimensión en X,
+
+702
+00:57:37.740 --> 00:57:51.740
+que encuentre el punto que esté en medio, vamos a empezar el en medio, va a ser este, divide el espacio en 2, y nos dice este punto que está aquí, vamos a poner que esté el punto X, va a ser el arraíz.
+
+703
+00:57:51.740 --> 00:57:58.740
+Y luego todos los puntos que están a la izquierda, vuelve a ser lo mismo, pero ahora los ordena en función de Y.
+
+704
+00:57:58.740 --> 00:58:06.740
+Los ordena, todos los puntos en términos de Y, y encuentre el que esté en medio, que en ese caso vamos a poner que sea este.
+
+705
+00:58:06.740 --> 00:58:13.740
+Y vuelve a dividir el espacio, se conoce para ese mucho lo que está usando, entonces vamos a poner este.
+
+706
+00:58:13.740 --> 00:58:20.740
+Divide aquí otra vez en 2, y del lado derecho también hace lo mismo, encuentre el punto ordena en términos de Y, lo que está acá,
+
+707
+00:58:20.740 --> 00:58:27.740
+la encontrar el punto medio, vamos a poner que el punto medio es este, y así cada interacción va siendo ordenando en X,
+
+708
+00:58:27.740 --> 00:58:32.740
+en X y Y, porque son dos dimensiones, si fueron tres dimensiones, si los denando en X y Y, que en X y Y,
+
+709
+00:58:32.740 --> 00:58:37.740
+X y Y, que en X y Y, si fueron 20 dimensiones, ordenaría en una, luego en la otra, luego en la otra,
+
+710
+00:58:37.740 --> 00:58:47.740
+y eso nos permite tener una complejidad de búsqueda, donde este es la X, bueno, que le puse en valor de X, ¿no?
+
+711
+00:58:47.740 --> 00:58:56.740
+O sea que sea un valor, sea un valor A, luego el punto que definimos aquí sería un valor B, luego el punto que cortaba por acá sería un valor C,
+
+712
+00:58:56.740 --> 00:59:01.740
+como un tramsor que sirve en valor de, y al final nos cuenta un árbol, como un árbol binario de búsqueda,
+
+713
+00:59:01.740 --> 00:59:15.740
+pero cuyos elementos son vectores, y la búsqueda en ese espacio es también muy eficiente, es una eficiencia que está en el ovarismo base de 2D,
+
+714
+00:59:15.740 --> 00:59:24.740
+y precisamente sirve para eso, entonces yo lo que es ospecho es que cuando mencionan aquí, de que hay una complejidad de N, el ovarismo D,
+
+715
+00:59:24.740 --> 00:59:33.740
+suena razonable que quizás están usando, dice que lo ni es espacial en dimensión baja o enecuadrada en el peor caso.
+
+716
+00:59:33.740 --> 00:59:46.740
+Yo estaré aquí usaran tipo de cosas, el problema que tenemos con esos árboles C, es que solo son útiles, cuando el número de datos es mucho mayor que el número de dimensiones.
+
+717
+00:59:46.740 --> 00:59:53.740
+Entonces la ventaja realmente utilizarlos es que tiene que ver muchos más datos que muchos dimensiones.
+
+718
+01:00:00.000 --> 01:00:04.000
+alguien me dio que en el chat puso no se escuchó, no sé qué fue lo que nos escucharon.
+
+719
+01:00:04.000 --> 01:00:09.980
+Aún no escuchó lo que preguntó su compañero, ¿asarra tu?
+
+720
+01:00:09.980 --> 01:00:18.980
+Uno digo que sí, así no se escuchó, así que ya lo que sí yo sé que sí había, si bien he escuchado. ¿Qué o no que preguntaste, Rafael?
+
+721
+01:00:19.980 --> 01:00:21.980
+Segada de vuelta, ¿sóquilo? ¿Qué agresía?
+
+722
+01:00:21.980 --> 01:00:23.980
+Uno, dos, cus punto.
+
+723
+01:00:23.980 --> 01:00:25.980
+¿Cus punto tres?
+
+724
+01:00:25.980 --> 01:00:32.980
+Sí, estaba regresando a pasado. La pregunta que hace su compañero que hizo Rafael, no les escucharon.
+
+725
+01:00:32.980 --> 01:00:42.980
+La pregunta es en el ejemplo que teníamos aquí, veía que la diferencia de los Epsilon era 0.1, 0.2, 0.3, es una diferencia muy pequeña.
+
+726
+01:00:43.980 --> 01:00:50.980
+Y básicamente la pregunta era en términos de que, bueno, es tan pequeña porque sí están los datos, no los datos,
+
+727
+01:00:50.980 --> 01:00:55.980
+la diferencia entre sus pixeres puede ser muy pequeñita y obviamente tendríamos que adcorla a nuestros datos.
+
+728
+01:00:55.980 --> 01:00:59.980
+Apoyó la repetir entonces ¿sabía? Entonces seguimos.
+
+729
+01:00:59.980 --> 01:01:07.980
+Dudos a Saurita, bueno eso es un hace nada yo los que quiere decir es que esto me indica que hay un tipo de algoritmo que quizás pueda ser esa búsqueda,
+
+730
+01:01:07.980 --> 01:01:16.980
+porque si no tenemos que ser una búsqueda cuadrática de distancias como raciamos en el que hay el problema que teníamos con los algoritmos agromerativos,
+
+731
+01:01:16.980 --> 01:01:19.980
+que tenemos que acurar la distancia de todos contra todos.
+
+732
+01:01:20.980 --> 01:01:27.980
+Hay otras técnicas como retribuamos a ver por favor, vamos a ver, ahorita que se puede simplificar también utilizando árboles de extranción mínima.
+
+733
+01:01:27.980 --> 01:01:34.980
+Pero bueno, un solo Epsilon, cuesta la limitación es que hay un solo Epsilon para todo el espacio,
+
+734
+01:01:34.980 --> 01:01:43.980
+que pasa si tenemos grupos que tienen en cidades distintas, es en cibrales cablas, hay que standardizar si las variables tienen unidades distintas,
+
+735
+01:01:43.980 --> 01:01:55.980
+ahí donde tienen un poco de relevancia lo que preguntaba Rafael acerca de que la CERCINON era muy finita, puede ser que un grupo tenga una densidad y otro tenga otra densidad y la Epsilon no funcionan bien para diferentes densidades.
+
+736
+01:01:56.980 --> 01:02:05.980
+Con tenemos otras dimensiones, la metrica o las distancias que podemos carfular, se parece entre sí y elegir un valor de Epsilon es difícil.
+
+737
+01:02:06.980 --> 01:02:17.980
+Pues esa es la lo que hacemos es corso, dimensionalidad, la malición de la dimensionalidad, contemos muchísimas dimensiones, la dimensión, las distancias suelen parecer entre sí,
+
+738
+01:02:17.980 --> 01:02:31.980
+sí diferencian menos, pero bueno, también con tenemos dimensiones altas, nos sirve lo que vamos a ver la sesión que sigue, bueno, el modo lo que sigue, que redució de dimensionalidad, como reducir la dimensionalidad de los datos.
+
+739
+01:02:32.980 --> 01:02:52.940
+Bien, aquí viene el ejemplo práctica de esto que este nos sirve para todos los grupos, en hace caso tenemos que un grupo bien clado, pero como tenemos un Epsilon de 0.2, todos estos que están aquí grises son ruidos, esto sí lo specifica muy bien como valores y está muy bien.
+
+740
+01:02:53.940 --> 01:03:06.940
+Si le ponemos un Epsilon más grande, dice a muy bien, esto lo specifica muy bien como una clase, esto lo demás son ruidos, lo cual pareciera ser cierto, por estas otras dos clases no las pone como una sola, como un solo grupo, no, entonces no funciona muy bien.
+
+741
+01:03:07.940 --> 01:03:17.940
+Lo que estamos haciendo aquí es, vamos a ver un nuevo método, HDBscan, donde tenemos tres grupos, donde tamaños diferentes, densidades diferentes y funciona de todos.
+
+742
+01:03:18.940 --> 01:03:35.220
+En este caso tenemos dos grupos de los despegados, uno disperso y 50 puntos de ruido uniforme, lo que les comentó, solo que dice aquí es que comentan es lo que les comenté ahorita, el HDBscan funciona sin el extender que elegir una Epsilon en particular.
+
+743
+01:03:35.220 --> 01:03:54.360
+¿Cuál es la distancia, las dos metros que vamos a ver ahorita que es HDBscan y uno sin optics, las ideas que se basan es la siguiente, la distancia del núcleo, la distancia de X a su emésimo vecino, es el Epsilon más pequeño con el que X sería un núcleo.
+
+744
+01:03:54.360 --> 01:04:05.360
+Es pequeño, son avances, la distancia de la cansabilidad de Y de Y desde X, que es más únicamente el valor máximo del valor cor,
+
+745
+01:04:05.360 --> 01:04:33.360
+de distancia de X a Y y la distancia de Alcasabilidad mutuano, si tenemos un núcleo que es X y un núcleo Y, como podemos decir que ambos sean núcleos, como se siguen solo las mismas ideas que nosotros tendríamos ahorita, tenemos la distancia del núcleo al emésimo vecino, que esto es básicamente la misma distancia, la edifici, el núcleo que vimos visto antes.
+
+746
+01:04:34.360 --> 01:04:54.960
+Si es más si la distancia es menor que Epsilon, entonces este X sería un núcleo, la distancia del cansabilidad de Y es básicamente si tenemos un A y esta X y tenemos un núcleo X, pues básicamente que esta distancia sea menor, como en el máximo, pero no menos, si no tiene que ser el máximo de su dos.
+
+747
+01:04:54.960 --> 01:05:04.960
+Y en este caso tiene que ser el máximo de tres posibles valores, del cor, NDX, del cor MDY y de la distancia de los tres dos.
+
+748
+01:05:05.960 --> 01:05:11.960
+¿Cuál es el efecto de esto? ¿Quién son las dienzas no caminan las distancias en son de dispersas la sagrada?
+
+749
+01:05:11.960 --> 01:05:15.960
+Los puntos fregrados quedan lejos de todos y esas desde para los córrer.
+
+750
+01:05:15.960 --> 01:05:31.020
+Aquí viene un ejemplo de una gráfica de cansabilidad, son los grupos de HDD scan, que son los grupos de los datos que veamos visto acá.
+
+751
+01:05:31.020 --> 01:05:44.020
+Y entonces aquí vemos que este son las Epsilon que habíamos elegido en el ejemplo anterior, son el 0.2 y el 0.6.
+
+752
+01:05:44.020 --> 01:05:55.020
+Hemos que estar 0.2 por eso nos quedaban que estos dos pertenecían en una sola clase y estos dos pertenecían a la otra clase.
+
+753
+01:05:55.020 --> 01:06:02.020
+Y en ese caso diferencian muy bien esas dos, por en ese caso como esos dos quedan abajo de la Epsilon y los tocaron un poco como un surro clase.
+
+754
+01:06:02.020 --> 01:06:13.020
+Si tenemos 0.6, esos dos los crecís que como que pertenecen en una misma clase contenemos 0.2 y eso es una clase y esa es otra clase.
+
+755
+01:06:13.020 --> 01:06:19.020
+Pero el problema está que ahora todo esté ruido y todo esté ruido pertenece también a las clases.
+
+756
+01:06:19.020 --> 01:06:31.390
+Entonces, el método de HDD scan combina el HDD scan con el agrupamiento gerático.
+
+757
+01:06:32.390 --> 01:06:39.390
+Lo primero que se hace es calcular distancia de alcancebibilidad mutua con m igual a muestras mínimas.
+
+758
+01:06:39.390 --> 01:06:52.390
+Y se construyó un árbol de extensen mínima con esta distancia y de la jerarquía de enlace simple, la que vimos con el propiedad intergerar que con las decentes era la más simple,
+
+759
+01:06:52.390 --> 01:07:08.860
+la el método más simple que hemos visto que era únicamente la encasecridiana para definir el más cercano de instando esta circudiana, bueno, la distancia se cruzá la más en particular y lo cortamos a la altura s con ese.
+
+760
+01:07:08.860 --> 01:07:19.860
+Y de una sesión y se condizar el árbol una división solo cuenta si dos lados tienden al menos puntos de una cierta parámetro.
+
+761
+01:07:19.860 --> 01:07:25.860
+Entonces, ahorita les digo que es esto de las divisiones y lo que trata de hacer es elegir grupos más estables.
+
+762
+01:07:25.860 --> 01:07:38.860
+Ya es la segunda vez que hablamos aquí de una arbol de extancia mínima, una arbol de extancia mínima es una técnica para análisis de grafos o para descomposición de grafos que básicamente consiste en lo siguiente.
+
+763
+01:07:39.860 --> 01:08:00.170
+Una árbol es una técnica de un árbol clásico de computación, imagines si que nosotros tenemos un grafo que nosotros tenemos un punto aquí, un punto aquí, son valores que pertenecen a un grafo y asumimos que todos están conectados con todos.
+
+764
+01:08:01.170 --> 01:08:12.170
+Esta va a ensiliar el color rosagual, voy a poner el color en la ingita, este está conectado con este, este con este, este con este, todos están conectados entre sí.
+
+765
+01:08:12.170 --> 01:08:26.550
+En realidad va a ser una mala y muy grande si los pongo todos, pero así tiene que hacer, ahí va a ser, son muchos puntos y me va a poder dar una mala, voy a tener la deprimonidad simple.
+
+766
+01:08:27.550 --> 01:08:38.550
+Vamos a poner este punto aquí, que lo voy a poner todos, no sé si no se geomplifica el caso del cómo se dice, va a ponerle menos puntos, quizás.
+
+767
+01:08:39.550 --> 01:08:53.850
+Y un árbol de espacios mínima podemos pensar que es un grafo que está este conectado con todos y ese a su vez también está conectado con todos.
+
+768
+01:08:53.850 --> 01:09:04.850
+Y así, bueno, son todos contactados, no lo voy a dibujar todos los esos porque si no queda muy complicado, puede poner los que no se cruzan pero asumimos que todos están conectados contra todos.
+
+769
+01:09:05.850 --> 01:09:33.090
+El algoritmo de espacios mínima, voy a poner algunos más para que se creen un poco más claro, el algoritmo de espacios mínima que significa que tenemos un grafo, un grafo para los que no sepan un grafo es un objeto temático, que está formado por una colección de vértices, que en ese caso nosotros dibujamos de color, verita en veritentitos.
+
+770
+01:09:33.090 --> 01:09:52.090
+Tenemos que un grafo es igual a una colección de objetos que llamamos vértices, que son los que dibujamos de color rojo y tenemos una colección de aristas que son los que nosotros dibujamos de color, una magra.
+
+771
+01:09:52.090 --> 01:10:18.340
+donde cada arista, donde cada arista, una y ese marista es igual a un par de valores que sería de 1, ve y como vejota, donde ve y como vejota ambos tertenecen al conjunto de vértices.
+
+772
+01:10:18.340 --> 01:10:29.340
+Ve y vejota son vértices y ahí es básicamente narizca, básicamente si lo grasicamos, si lo dibujamos, vemos que los vértices son los puntitos rojos y las aristas son linas que lo sumen.
+
+773
+01:10:29.340 --> 01:10:37.340
+El algoritmo, con un grafo completamente conectado como este, es lo que hacemos es que los representamos.
+
+774
+01:10:37.340 --> 01:10:58.340
+Hay una forma que nos va a servir al artículo cuando vemos la cocción espetral, es que contemos un grafo, cada una de estos vértices podemos identificar de manera única, vamos a ponerle que son nombres, es el vérticea, es el vérticeb, es el c, es el ve, es el e, es el f, es el g y este ser h.
+
+775
+01:10:58.340 --> 01:11:18.740
+Una forma de representar esos vértices del grajo es a través de una matriz, donde vamos a tener a, para que se comúlculas, a, b, c, d, e, f, g y h.
+
+776
+01:11:19.740 --> 01:11:39.780
+Es una matriz donde sacado una de los silicórestos mina coluna y tenemos lo mismo de valores que tenemos aquí, a, b, c, d, e, f, g y h.
+
+777
+01:11:45.390 --> 01:12:58.730
+Vamos a ponerle en las líneas, es una matriz como esta, y básicamente aquí lo que se registra es hacerle como una matriz de adiascencia, como si el nodo ha conectado al nodo b y el nodo de conectado a la suena matriz que es simétrica, y solamente en un árbol que nosotros representamos es que a cada uno de esos elementos le ponemos un valor de unos, está conectado o un valor de cero, si no está conectado.
+
+778
+01:12:59.730 --> 01:13:23.730
+O puede ser un valor numérico diferente, porque en los si estos, si estos valores de los vértices a, b, c, d, f, c, h, fueran ciudades por ejemplo y queremos representar que los aristas, en la cualidad que es una distancia, podríamos decir que los valores numéricos que no escenarios no serían cero uno, sino que podrían ser valores que representan la distancia entre el punto a y el punto b, el punto c, no.
+
+779
+01:13:23.730 --> 01:13:34.730
+Pero si no tenemos esa es una, es un grafo ponderado, cuando nos ponderado, simplemente le ponemos el valor de a de cero cuando nos han conectado y ve con los han conectado.
+
+780
+01:13:34.730 --> 01:13:58.730
+En este grafo, por ejemplo, entre a, a está conectado con b, con f y con h, entonces a está conectado con b, con f y con h, no pongo el cero, porque no se le ponen plana de bolitas y aquí en ese caso también, a está conectado con, quedamos que era b, f y h, b, f y h.
+
+781
+01:13:58.730 --> 01:14:20.070
+El punto b está conectado con el a h, f, d, c, entonces b está conectado con el a que ya lo puntamos aquí con el h, con el f, con el d y con el c y también no lo haríamos verticalmente, no.
+
+782
+01:14:20.070 --> 01:14:34.070
+El b está conectado con el c, con el d, con el f, con el h y con el a que lo habíamos marcado y así, esto es una matriz que representa este grafo.
+
+783
+01:14:34.070 --> 01:14:54.070
+Cuando lo habemos de un grafo de extranción mínima, lo que es éste hace es que tenemos un grazo conectado como este y lo que queremos hacer es una técnica en la cual nosotros vamos eliminando aristas de tal manera, no voy a borrarlas, vamos a borrar si no va a ser complicado esto,
+
+784
+01:14:54.070 --> 01:15:15.700
+no es un marista aquí, ah, no es un marista aquí, una lista acá y lo que vamos a hacer en lugar de eso es que vamos a decir, esta lista, esta lista, esta lista y esta lista y esta lista son las importantes y todas las son ananjadas no son importantes.
+
+785
+01:15:15.700 --> 01:15:23.700
+Eso es lo que nos forma, es un árbol, es sentido de que un árbol es un grazo que no tiene ciclos pero que nos permite representarse el tipo de cosas.
+
+786
+01:15:23.700 --> 01:15:44.700
+Es el tipo de cosas es útil porque reduce el número de conexiones, comparaciones que tenemos que hacer y en el caso de ejemplo los que estamos viendo como el que estamos viendo ahorita donde tenemos un conjunto de datos en el espacio y decimos bueno, yo quiero comparar cuáles son mis decinos
+
+787
+01:15:44.700 --> 01:15:55.700
+que puedo creer las distrances de cada punto contra todos los demás y me va a dar un montón de distancias, entonces una forma de hacer eso es construir es crearbol de expansión mínima, ¿no?
+
+788
+01:15:55.700 --> 01:16:06.420
+Y el árbol de expansión mínima que así va a significar, va a significar que estos van a estar quizás conectados de esta manera.
+
+789
+01:16:07.420 --> 01:16:18.890
+Un árbol, la característica de un árbol es que no tiene ciclos, o sea, si no podemos, si estamos en un punto, no podemos, no hay más de una forma que llegaron un punto.
+
+790
+01:16:18.890 --> 01:16:28.890
+Si tenemos un árbol con ciclos, si estuviera esto aquí, estoy en un árbol, porque hay un ciclo, porque podemos brincar de aquí para acá, de aquí para acá, de aquí para acá y de aquí para acá, de que estamos al inicio,
+
+791
+01:16:29.890 --> 01:16:39.890
+entonces poner este grafo aquí, esa lista ahí, nos generamos ciclos y esta es una representación más simple que si estuvieramos todos los nuevos conectados contra todos.
+
+792
+01:16:39.890 --> 01:16:55.890
+Y entonces por eso que esa cuestión del árbol de expansión mínima que son de olímpico de grafo, si es de olímpico de la computación, es muy importante, no tiene que saber los detalles, pero se los explico porque es la forma en que podemos entender cómo funciona, esto es un método de HD de escar.
+
+793
+01:16:56.890 --> 01:17:34.300
+Según una duda hasta ahorita de esto, creo que no hay dudas, entonces voy a continuar. Entonces dice calcular la extranceder de que la seguridad mutua, considero el árbol de expansión mínima con esa distancia y de él la jerarquía de enlace simple, que es lo que vimos en las cesión 3, y cortamos a la altura Epsilon del resultado de Epsilon, bueno con esa Epsilon que lo cubriamos hecho, y nos dice condensar el árbol, una división solo cuenta, si los dos lados en el menos,
+
+794
+01:17:34.300 --> 01:17:49.300
+min plus 3, si no se dice que el grupo pierde puntos, aquí cuando hablamos de esta división, es que contemos un árbol como este, yo podría en algún momento eliminar un narista, y cuando yo elimino una lista,
+
+795
+01:17:49.300 --> 01:18:09.700
+tiene un árbol, si yo corto un narista, desaparece el árbol y parecen dos árboles, si tenemos un árbol y eliminamos cualquier arista de un árbol, en vez de tener un solo grafo conectado o un solo conjunto de puntos conectados, generamos dos puntos, dos grafos conectados.
+
+796
+01:18:09.700 --> 01:18:24.140
+En este caso un grafo va a ser el que está definido por esta colección de puntos y el otro grafo va a ser esta colección de puntos.
+
+797
+01:18:26.140 --> 01:18:37.140
+Antes de que yo hiciera eso, el grafo estaba así, entonces una pregunta es, yo puedo encontrar, es cada si nosotros decimos que esa es la distancia,
+
+798
+01:18:37.140 --> 01:18:55.140
+cuando dicen el árbol conensado y lo que nos dicen aquí en el método, al eje me voy para acá, lo que nos dice es, con el salar, una división solo cuenta si los dos lados tienen el menos el mínimo, plus 3, si no se dice que el grupo pierde puntos.
+
+799
+01:18:55.140 --> 01:19:17.140
+Entonces básicamente lo que nos están diciendo aquí es que para un árbol como este podemos para cada división podemos contar cuántos hay de un lado y cuánto hay del otro y nosotros esperen que hubiera una cantidad similar de puntos de cada lado, de datos de cada lado.
+
+800
+01:19:17.140 --> 01:19:24.020
+Y elegir los grupos más tales los que presisten en intervalo haumido de densidades.
+
+801
+01:19:25.020 --> 01:19:39.020
+El resultado del árbol y moda H de Bescan es que cada grupo se lige a su propias cada densidad, no hay una epsilon global y el paramento principal es el tamaño mínimo de un cluster, el tamaño mínimo de un grupo.
+
+802
+01:19:40.020 --> 01:19:49.020
+Entonces, al verinmo si hubiera anterior, pero ya no tenemos que definir esta epsilon que causa barruido y ahora lo que tenemos que hacer es definir con ese tamaño mínimo de un cluster.
+
+803
+01:20:00.200 --> 01:20:18.200
+Vamos a hablar aplicación espectral, todo menos esa cosa espectral en términos de computación en matemáticas no se trata de espectros y de tantas macias, sino que se trata mucho de análisis de matrices y análisis espectral tiene mucho con calcular con unas cosas que sean valores propios o vectores propios.
+
+804
+01:20:19.200 --> 01:20:29.200
+Entonces, ¿qué es el tema que es más o menos importante? Antes de entrar en esto, estamos en el caso de 16 minutos, pero estamos un poco tarde, entonces nos quedan un poco más de tiempo.
+
+805
+01:20:30.200 --> 01:20:37.200
+Vamos a dejar un poquito más, antes de entrar a la propiedad espectral, ¿qué significa con eso de los valores propios y los vectores propios?
+
+806
+01:20:38.200 --> 01:20:44.200
+Los vectores propios y los valores propios, podemos tener que los no usan explicarlo de la siguiente manera.
+
+807
+01:20:44.200 --> 01:21:09.240
+Si tenemos una colección de puntos, p es una colección de puntos, tal que esta p es igual a p1, p2, tata hasta pn, donde p de í, pertenece al conjunto de los reales de dimensiones.
+
+808
+01:21:09.240 --> 01:21:18.130
+Tenemos que hacer una selección de dimensiones, tenemos que hacer una puntuos en el punto de dedicisiones.
+
+809
+01:21:19.130 --> 01:21:30.500
+Son puntitos en un espacio de dedicisiones, vamos a ver el caso bidenacional que está aquí, vamos a definir aquí un sistema,
+
+810
+01:21:30.500 --> 01:21:37.040
+Marco de referencia, tenemos coordenadas x, coordenadas 10 y tenemos cuatro puntitos.
+
+811
+01:21:38.040 --> 01:21:51.040
+Si yo esos puntitos que donde cada punto es una columna, yo puedo poner una cosa como esta, q de í, es igual a h por p de í.
+
+812
+01:21:52.040 --> 01:22:01.040
+Esta h en este caso puede ser una matriz, en la casión sobre el que es una matriz cuadrada, que tiene parámetros a, b, c, y b.
+
+813
+01:22:06.060 --> 01:22:21.060
+Por la regla de multiplicación de matriz, sabemos que p de í es igual a un vector que tendríamos aquí x1, x2, o x1, y 1, perdón.
+
+814
+01:22:22.060 --> 01:22:39.060
+Vamos a ver el x1, y 1, vamos a ver el xp1, el xp1 y el xp1, y podemos decir que q es igual a x1 y x2.
+
+815
+01:22:40.060 --> 01:22:48.060
+Contenemos una matriz como esta y hacemos la superación matricial, es simplemente aplicar una transformación lineal a estos puntos.
+
+816
+01:22:49.060 --> 01:22:59.060
+Cuando multiplicamos esta matriz, cuando hacemos h y hacemos esta multiplicación, decimos ese reglón, lo multiplicamos por esta columna, y lo que obtenemos una forma de entender esta ecuación,
+
+817
+01:22:59.060 --> 01:23:29.420
+es como que sería que xq1, hay aquí los posemaladas, me lo pongo parejo como lo que he puesto ya, aquí sería xq1 y aquí sería yq1, y aquí los quedaría que xq1 yq1.
+
+818
+01:23:31.420 --> 01:24:06.150
+Es igual a este reglón por esta columna, y eso nos quedaría como a por xp1 más b por yp1 y nos quedaría que yq1 sería igual a c por xp1 más b por yp1.
+
+819
+01:24:07.150 --> 01:24:12.150
+Es una forma de escribir un sistema de cociones involucrante.
+
+820
+01:24:13.150 --> 01:24:28.150
+Lo importante aquí es que esta h lo que hace es que realiza una transformación, porque si tuvieramos que la h fuera igual a 2 0 0 2, esto es lo que hace es que multiplica por 2 cada escalada,
+
+821
+01:24:28.150 --> 01:24:57.150
+que no da pensar aquí, si estuvimos la a por 2, la d por 2, la d por 0 y la c por 0, la d por 0 y la c por 0, que nos quedaría que sería xq1, es igual a 2xp1 y que nos quedaría yq1, es igual a 2 por yp1.
+
+822
+01:24:57.150 --> 01:25:15.590
+Entonces, los puntos cu son esos puntos que están aquí negritos, si lo multiplicamos por 2, que va a pasar este valor por 2, pues se nos va a ir quizás por acá, si lo utilcamos este por 2 y este por 2 nos quedará un punto por acá o un punto por acá o un punto por acá o un punto por acá y el otro punto por acá.
+
+823
+01:25:15.590 --> 01:25:32.590
+Y eso es una transformación lineal, la transformación de lineales, podemos ver las como interpretaciones geométricas y veramos que estos puntos que tenemos aquí son como los paristas de un objeto, de un cuadrado, vemos que si no es el cuadrado lo duplicamos su tamaño y otras lámas porque no estaban en receta.
+
+824
+01:25:32.590 --> 01:25:45.590
+Entonces, básicamente esto es una matriz, una matriz representa transformaciones lineales que hay en el espacio, lo podemos representar como eso, como vemos los puntos de un lado a otro y es una forma de definir esa transformación.
+
+825
+01:25:45.590 --> 01:26:11.150
+Entonces, uno matriz es eso, nuestra forma de un espacio, a otro espacio, valores. Hay una cosa que se man los valores propios y los victores propios, los valores propios se tenemos una matriz H y es cuadrada y cimétrica, para no no la definir de cimétrica más relevante.
+
+826
+01:26:11.150 --> 01:26:28.930
+Es cuadrada, nosotros hay una cosa que conocemos como los valores propios que vamos a llamar lambda, a decir que lambda son los valores propios, o de genvalores, exactamente propios o de genvalores.
+
+827
+01:26:28.930 --> 01:26:46.070
+Y hay una cuestión que se llama el policial de un híbril, que nos dice que el determinante de H menos lambda por la matriz identidad es igual a 0.
+
+828
+01:26:46.070 --> 01:27:06.070
+Si deserregamos esta ecuación, nos queda un polinomio en términos de lambda y las raíces de ese polinomio, los valores de las soluciones de ese polinomio, cuando lambda es igual a 0, por las soluciones de ese ecuación, el polinomio de la izquierda y nos va a quedar aquí con cómo está igualado cero, su polinomio con soluciones 0,
+
+829
+01:27:06.070 --> 01:27:13.070
+si encontramos los valores de lambda que se ascen en esta ecuación, esos son los valores propios de esta matriz H.
+
+830
+01:27:13.070 --> 01:27:32.590
+Y los vectores propios cumplen la siguiente comisión, si tenemos una matriz H, podemos decir que la matriz H es igual a la lambda que su valor propia asociada nos permita metantito.
+
+831
+01:27:32.590 --> 01:27:43.180
+Se puede ser un bolas ahorita, dejenme acuerdos, es como era exactamente, así ya me acuerde.
+
+832
+01:27:43.180 --> 01:28:06.570
+Son los valores propios y vamos a poner aquí una B, de H, también podemos se moturan las cosas que son los valores propios, los vectores propios, que o ejemectores, o hay que envectores.
+
+833
+01:28:06.570 --> 01:28:17.570
+Y los ejemectores tienen la misma la siguiente comisión, decimos que H, multiplicado por un ejemector, es igual a lambda multiplicado por ese vector.
+
+834
+01:28:17.570 --> 01:28:26.570
+Este ecución es significante, porque qué significa esto, acuerdes que H, multiplicado por B, estamos aplicando una transformación de B.
+
+835
+01:28:26.570 --> 01:28:40.570
+Entonces, aquí estamos diciendo la transformación que aplicamos a los puntos B, lo único que va a ser es que va a cambiar la escala del vector B, y como la va a cambiar por extrator A.
+
+836
+01:28:40.570 --> 01:28:49.570
+Qué significa eso, que si tenemos puntos en dos dimensiones, empezamos a que cada punto es un valor al cual podemos multiplicar.
+
+837
+01:28:49.570 --> 01:28:58.570
+Hay algunos puntos en este espacio y din mencionar que son los ejemectores, el cual al multiplicarlos por H, el vector no cambia.
+
+838
+01:28:58.570 --> 01:29:08.680
+Lo único que va a cambiar, bueno, es que lambda es un valor escalar, es que se va a ser más grande o se va a ser más chiquito, y eso son los valores propios.
+
+839
+01:29:08.680 --> 01:29:18.680
+Entonces, contenedemos una matriz, la podemos caracterizar mucho con funciones matriz a partir de encontrar sus valores propios y sus vectores propios.
+
+840
+01:29:18.680 --> 01:29:26.680
+Esto va a ser fundamental cuando veamos reducción de din mencionaridad, no tienen que entender cómo se calculan estas son las opciones que definen esto.
+
+841
+01:29:26.680 --> 01:29:39.680
+Es un polinovió, siempre que hay que resolverlo, esto es una acuación, esta acusión de la tristeza resuelve fácilmente utilizando la escabral mundial básica, pero no tiene que hacer lo sé, desesas cosas las asilladas computadora por nosotros.
+
+842
+01:29:39.680 --> 01:29:54.680
+Por ejemplo, es importante que entienden hace concepto, que una matriz tiene valores propios y tiene vectores propios y que sus vectores y vectores propios son cosas que se asocian a la matriz y que nos damos información útila acerca de ella.
+
+843
+01:29:54.680 --> 01:29:59.680
+Cuando la matriz es cuadrada, con los vectores propios, eso no se puede hacer con la matriz cuadrada.
+
+844
+01:30:00.000 --> 01:30:07.840
+Por parte de la matriz es simétrica, tenemos la garantía de que los propios van a ser
+
+845
+01:30:07.840 --> 01:30:11.920
+números reales, no van a ser ni más imaginares o cosas extrañas, luego no se horrifican
+
+846
+01:30:11.920 --> 01:30:12.920
+poco la vida.
+
+847
+01:30:12.920 --> 01:30:19.140
+Bueno, hay otra propiedad que tiene que hacer positivas en definidas, pero bueno, son unos
+
+848
+01:30:19.140 --> 01:30:20.300
+importantes.
+
+849
+01:30:20.300 --> 01:30:22.100
+¿Qué es esta?
+
+850
+01:30:22.100 --> 01:30:23.740
+En qué es una cosa que vamos a hacer.
+
+851
+01:30:23.740 --> 01:30:28.780
+Y el descomponer los matriz es H, valores propios y vectores propios, es algo que llamamos
+
+852
+01:30:28.780 --> 01:30:36.390
+como análisis espectral y nos lleva al método que estamos viendo ahorita espectral.
+
+853
+01:30:36.390 --> 01:30:42.090
+Entonces, regresamos aquí, decidimos agrupamiento espectral, de que esté que eso, donde
+
+854
+01:30:42.090 --> 01:30:46.950
+decimos las matrices, podemos calcular sus valores propios y vectores propios, y son
+
+855
+01:30:46.950 --> 01:30:47.950
+cantidades importantes.
+
+856
+01:30:47.950 --> 01:30:50.950
+Tenemos la siguiente.
+
+857
+01:30:50.950 --> 01:30:52.590
+Tenemos un grafo de similitud.
+
+858
+01:30:52.590 --> 01:30:58.750
+Un grafo de similitud, w, es básicamente un matriz de n por n, semérica, que es como
+
+859
+01:30:58.750 --> 01:31:04.590
+la que les explique hace un momento cuando decíamos que teníamos un grafo, ¿no?
+
+860
+01:31:04.590 --> 01:31:06.750
+Tenemos un grafo y esto sería una matriz.
+
+861
+01:31:06.750 --> 01:31:12.250
+Aquí es el matriz de similitud, pero bueno, es pensar que es una matriz donde tenemos
+
+862
+01:31:12.250 --> 01:31:17.830
+el relacionado relacionado a cada punto de un nuevo, con otro punto de otro lado.
+
+863
+01:31:17.830 --> 01:31:20.670
+¿Un grafo de similitud?
+
+864
+01:31:20.670 --> 01:31:22.070
+w, lo llamamos.
+
+865
+01:31:23.070 --> 01:31:28.830
+Hay que haber, sino más cercanos, si hay que haber, sino más cercanos, el valor, la
+
+866
+01:31:28.830 --> 01:31:32.790
+ordenada w, j, de similitud, va a ser uno.
+
+867
+01:31:32.790 --> 01:31:37.110
+Esta regla, la explica es básicamente la misma que explica en acá.
+
+868
+01:31:37.110 --> 01:31:43.510
+Si hay una estrada de presina vecinda, decimos que va a ser uno, si la diferencia que tenemos
+
+869
+01:31:43.510 --> 01:31:48.350
+aquí es menor que un cierto valor epsilon, que es la definición de esto.
+
+870
+01:31:48.350 --> 01:31:53.150
+O sea, que tenemos ahorita, tenemos todas las distan, todos los puntos, hacemos también
+
+871
+01:31:53.150 --> 01:32:01.030
+una definición de una estrada de similitud, epsilon como antes, y decimos si x y x j están
+
+872
+01:32:01.030 --> 01:32:06.750
+dentro de una vez sin dá, vamos a ponerle que ese valor va a ser uno.
+
+873
+01:32:06.750 --> 01:32:12.430
+Y el núcleo gauciano de la ordenada y j, va a ser esto, que es como la exponencia
+
+874
+01:32:12.430 --> 01:32:14.430
+negativa de la diferencia.
+
+875
+01:32:14.430 --> 01:32:19.980
+Esta es básicamente como la institución, valores de la distribución norma.
+
+876
+01:32:19.980 --> 01:32:24.820
+Hay una cosa, ejemplo, el grado de cada nodo, donde el grado de cada nodo va a ser la
+
+877
+01:32:24.820 --> 01:32:33.180
+sumatoria de los valores w, que están asociados a él, se fijan su sumatoria de j, entonces
+
+878
+01:32:33.180 --> 01:32:37.540
+para todos los valores w y j que tenemos acá, esa va a ser la sumatoria.
+
+879
+01:32:37.540 --> 01:32:42.180
+Eso básicamente es como sumarle un renlón o una columna, si sumamos el renlón, todos
+
+880
+01:32:42.180 --> 01:32:48.060
+los valores en el renlón y nos va a dar este número.
+
+881
+01:32:48.060 --> 01:32:53.580
+Entonces, lo que estamos haciendo aquí, lo que estamos haciendo es que estamos construyendo
+
+882
+01:32:53.580 --> 01:33:07.000
+una matriz que vamos a llamar w, tenemos una matriz w, que va a tener una serie de valores
+
+883
+01:33:07.000 --> 01:33:12.040
+y cada valor está asociada a un punto, tenemos que el punto, cuando se muestra que este es
+
+884
+01:33:12.040 --> 01:33:17.120
+el punto a, el punto b, el punto c, el punto d, el punto b, el punto c, el punto
+
+885
+01:33:17.120 --> 01:33:23.720
+d, entonces si a y b son vecinos, o sea, la vecindad de a con respecto a b es vecino,
+
+886
+01:33:23.720 --> 01:33:27.760
+vamos a marcar un uno, para cada columna le vamos a marcar un uno, si estamos cerca de
+
+887
+01:33:27.760 --> 01:33:28.760
+su vecino.
+
+888
+01:33:28.760 --> 01:33:33.440
+Entonces, va a ser una matriz que tiene que ser una matriz un étrica obviamente, donde
+
+889
+01:33:33.440 --> 01:33:38.320
+aquellos vecinos seronos y si no le vamos a marcar, asignar un valor numérico, que va
+
+890
+01:33:38.320 --> 01:33:43.470
+a ser menor que uno, que es con esta otra formula que teníamos aquí.
+
+891
+01:33:43.470 --> 01:33:49.270
+Entonces, construyamos una matriz w, donde marcamos uno en los puntos que sean los coordenadas
+
+892
+01:33:49.270 --> 01:33:57.190
+y j, que sean iguales, menores a esta cosa, y para que a ver nuevo calculamos una cosa
+
+893
+01:33:57.190 --> 01:34:02.150
+que se llama un grado, que básicamente sería la sumatoria de todos los fengrones.
+
+894
+01:34:02.150 --> 01:34:09.150
+Eso lo podríamos visualizar como que hay un grado a esta matriz, le ponemos una columna
+
+895
+01:34:09.150 --> 01:34:18.750
+extra que está aquí, que se va a llamar grado, y lo que va a tener esta encadimiento de este
+
+896
+01:34:18.750 --> 01:34:20.470
+vector es la sumatoria de este reglón.
+
+897
+01:34:20.470 --> 01:34:26.230
+La sumatoria de los valores de este reglón va a estar aquí, la sumatoria, esto va a ser
+
+898
+01:34:26.230 --> 01:34:40.630
+igual a la sumatoria de w de cero, como la sobre y, como y, esta es la sumatoria de sobre
+
+899
+01:34:40.630 --> 01:34:51.470
+y de omega, bueno, aquí va a ser uno, que sería de 2 sobre y, esta es la sumatoria en y de w de
+
+900
+01:34:51.470 --> 01:34:55.430
+3, y así sucesivamente, ¿no?
+
+901
+01:34:55.430 --> 01:35:00.750
+Entonces básicamente tenemos esta matriz, que la w le llenamos como se muestra ya, si
+
+902
+01:35:00.750 --> 01:35:04.990
+están conectados, le ponemos uno, y si no le ponemos una extra valor de w, que no es
+
+903
+01:35:04.990 --> 01:35:10.630
+exactamente uno, y consumimos esta matriz que se llama el grado, donde la sumatoria de cada
+
+904
+01:35:10.630 --> 01:35:11.630
+reglón.
+
+905
+01:35:11.630 --> 01:35:15.830
+Como si metríamos que también no podemos hacer fuera de todo las columnas, pero bueno,
+
+906
+01:35:15.830 --> 01:35:16.830
+eso no es el debate.
+
+907
+01:35:18.930 --> 01:35:30.770
+Permíteme un segundo, permíteme un segundo porque tengo que atender algo.
+
+908
+01:35:30.770 --> 01:36:08.700
+Entonces, regresamos a las láminas, y en la placia, en la placia no sería básicamente
+
+909
+01:36:08.700 --> 01:36:17.300
+esta, bueno, aquí la calcula como el grado de cada nodo y esta es esta de y esa matriz
+
+910
+01:36:17.300 --> 01:36:21.220
+de mayúscula sería la matriz diagonal con de 1 de, ¿no?
+
+911
+01:36:21.220 --> 01:36:26.880
+Entonces eso básicamente lo que significa es que ya que tenemos esta, a esta, a esta
+
+912
+01:36:26.880 --> 01:36:38.610
+vetora, aquí le llaman el vector de, y entonces que está formado por de 1 de 2 de 3,
+
+913
+01:36:38.610 --> 01:36:50.810
+de 4 y de 5, nos dicen aparte que hay una matriz que se llama de que va a ser formado
+
+914
+01:36:50.810 --> 01:36:54.370
+con los valores de este vector que tenemos esta.
+
+915
+01:36:54.370 --> 01:36:59.330
+Eso básicamente significa esto, que tenemos nuestra matriz W, que es de tamaño de N por
+
+916
+01:36:59.330 --> 01:37:12.030
+N, N por N, perdón, N por N y tenemos un vector, una matriz de que va a estar formado
+
+917
+01:37:12.030 --> 01:37:21.930
+por la diagonal de las, de es que calculamos ahí, que ha regrado y entonces básicamente
+
+918
+01:37:21.930 --> 01:37:25.770
+eso va a ser con una matriz diagonal que significa que son una matriz cuadrada, también
+
+919
+01:37:25.770 --> 01:37:40.000
+de N por N, donde aquí vamos a tener aquí de 1 de 2 de 3, así hasta de N y todo el más
+
+920
+01:37:40.000 --> 01:37:41.000
+más de 3.
+
+921
+01:37:41.000 --> 01:37:49.600
+Entonces ya que tenemos esas dos cantidades calculadas, lo que pasa es que se define esta
+
+922
+01:37:49.600 --> 01:37:56.640
+cosa, la placiano va a ser la diferencia de D menos W o una versión normalizada de
+
+923
+01:37:56.640 --> 01:38:03.640
+la placiano, es la identidad menos de a la menos 1,5 multiplicada por W por D a la
+
+924
+01:38:03.640 --> 01:38:05.080
+menos 1,5.
+
+925
+01:38:05.080 --> 01:38:13.920
+La ráez cuadrada de una matriz diagonal es fácil, porque es como se dice, es simplemente
+
+926
+01:38:13.920 --> 01:38:19.280
+la ráez cuadrada de los elementos que están en la diagonal, en ese caso es menos 1,5,
+
+927
+01:38:19.280 --> 01:38:26.160
+y esta formula lo que significaría sería lo siguiente, si tenemos una matriz D, decimos
+
+928
+01:38:26.160 --> 01:38:38.800
+que si este D de a la menos 1,5 sería algo así como una matriz que tendríamos 1 entre
+
+929
+01:38:38.800 --> 01:38:56.170
+Ráez de D 1, 1 entre Ráez de D 2 y ese es precisamente hasta 1 entre Ráez de D N.
+
+930
+01:38:56.170 --> 01:39:00.010
+Pero básicamente esto es una cosa en la cual estamos normalizando, es que es un poquito
+
+931
+01:39:00.010 --> 01:39:04.210
+como es el matriz diagonal es muy simple hacer eso, sino que no es una matriz diagonal,
+
+932
+01:39:04.210 --> 01:39:07.970
+tenemos que tener un valorismo de inversión de la matriz para escalar la inversa y
+
+933
+01:39:07.970 --> 01:39:11.890
+los escalaréis cuadrada que se utilizan 3 de el volimo, pero en este caso como es un
+
+934
+01:39:11.890 --> 01:39:19.400
+matriz diagonal la solución es muy fácil y nos queda esta forma, la ráez cuadrada de
+
+935
+01:39:19.400 --> 01:39:24.520
+esta forma es esta forma, entonces cuál idea detrás de esta construcción de estas
+
+936
+01:39:24.520 --> 01:39:29.640
+cosas de esta matriz W y este vector de calcular los gravos y a partir de los gravos calcular
+
+937
+01:39:29.640 --> 01:39:34.680
+esa matriz de esa cadera de la ráez cuadrada es que un buen englubamiento corta pocas
+
+938
+01:39:34.680 --> 01:39:39.520
+aristas, que nos referimos a eso, se recuerdan que cuando estamos viendo decíamos que
+
+939
+01:39:39.520 --> 01:39:44.240
+pudíamos cortar, cuando queríamos agrupar, cuando estamos agrupando nuestros datos,
+
+940
+01:39:44.240 --> 01:39:50.520
+eso de manera implícita lo que significa es que estamos permitiendo en regreso acá,
+
+941
+01:39:50.520 --> 01:39:59.550
+significa que tenemos esto y que cuando hacemos un englubamiento estamos cortando
+
+942
+01:39:59.550 --> 01:40:05.230
+entre esas cosas, entonces lo que me están diciendo aquí es que un buen englubamiento
+
+943
+01:40:05.230 --> 01:40:10.550
+corta pocas aristas o hayarices que tienen un peso pequeño entre grupos y deja grupos
+
+944
+01:40:10.550 --> 01:40:16.030
+de tamaño razonable, este problema de corte, la razón de corte o el nombre de cortes
+
+945
+01:40:16.030 --> 01:40:21.510
+no es un problema enepedificil, es un problema complejo y su relacción continua se resuelve
+
+946
+01:40:21.510 --> 01:40:26.990
+con los vetores propios de él, entonces un problema de grafos que se hace a partir de
+
+947
+01:40:26.990 --> 01:40:33.350
+los vetores propios que son los que les comentaba hace un momento, entonces la idea como
+
+948
+01:40:33.350 --> 01:40:39.070
+lo plantean es que si tenemos para un vetor F cualquiera que pretende ser RN, en nombre
+
+949
+01:40:39.070 --> 01:40:44.670
+de misiones que tienen el RN, podemos decir que F transpuesta por L por F que es el aplaciano
+
+950
+01:40:44.670 --> 01:40:52.380
+que habíamos calculado antes, se puede expresar de esta manera, tiene que ser mayor que
+
+951
+01:40:52.380 --> 01:40:57.980
+ser, si LFL es pequeño, si los dos conectados tienen valores parecidos, este valor es pequeño,
+
+952
+01:40:57.980 --> 01:41:01.740
+si los valores computados tienen un valor de pasillos, si el grafo tiene que componir
+
+953
+01:41:01.740 --> 01:41:06.900
+con exas con valor propio cero y tiene multiplicidad acá, esos vetores propios son los indicadores
+
+954
+01:41:06.900 --> 01:41:12.180
+de cada componente, si los grupos están casi esconentados, los caprimoros vetores propios
+
+955
+01:41:12.180 --> 01:41:17.960
+son casi indicadores en este espacio los grupos quedan separados, entonces el algoritmo
+
+956
+01:41:17.960 --> 01:41:25.260
+que se base en esto es construimos la W y la el e simétrica, tomamos los vetores propios
+
+957
+01:41:25.260 --> 01:41:31.540
+o geometores de la el e simétrica con valores propios más pequeños, eso es cuando tenemos
+
+958
+01:41:31.540 --> 01:41:38.260
+una matriz a cada matriz de cada invenciones para generar cada vectores propios y cada
+
+959
+01:41:38.260 --> 01:41:43.020
+valores propios, cada valor propio es asociado un vector propio, entonces lo que nos
+
+960
+01:41:43.020 --> 01:41:48.900
+aniciéndote es que acule todos los valores propios de la matriz y agarran los que son los
+
+961
+01:41:48.900 --> 01:41:53.460
+que tienen valores propios más pequeños, que es algo diferente a lo que vamos a ver cuando
+
+962
+01:41:53.460 --> 01:42:01.580
+vamos a especiar y luego normalizamos los grupos, esos cabalores nos va a dar una matriz
+
+963
+01:42:01.580 --> 01:42:07.900
+que va a ser ya no de n por n si no va a ser de n por k y normalizamos las filas de u y las
+
+964
+01:42:07.900 --> 01:42:17.440
+agrupamos usando caméries, lo que nos da esto es que nos permite este tipo de agrupaciones,
+
+965
+01:42:17.440 --> 01:42:23.720
+todos los puntos que están aquí se fiquen formar un grafo, hay un grafo que está aquí
+
+966
+01:42:23.720 --> 01:42:30.080
+suyacente, donde se han realizado las relaciones entre los directores y funciona muy bien para separar
+
+967
+01:42:30.080 --> 01:42:37.070
+esos dos grupos, el grafo de 10 vecinos no tiene listas entre círculos y tiene los componentes
+
+968
+01:42:37.070 --> 01:42:45.270
+con exas, aquí nosotros vemos la brecha después de 2, básicamente la distancia después
+
+969
+01:42:45.270 --> 01:42:52.940
+de 2 hay un cambio importante, vemos el valor vector propio 1 y el vector propio 2 como se
+
+970
+01:42:52.940 --> 01:43:00.570
+agrupan los datos, que es el prohibición de los datos y cuando ocurre una brecha
+
+971
+01:43:00.570 --> 01:43:18.760
+espectral es cuando eso sugiere que hay un valor de k definido, se que tenemos los valores
+
+972
+01:43:18.760 --> 01:43:23.760
+propios de esta cosa y tenemos el índice de es y vemos que después de 2 es cuando ocurre
+
+973
+01:43:23.760 --> 01:43:29.520
+un cambio y entonces eso nos indica que esos dos valores, después tenemos que agarrar
+
+974
+01:43:29.520 --> 01:43:38.700
+los valores más pequeños y en ese caso los valores más pequeños van a ser 1 y 2,
+
+975
+01:43:38.700 --> 01:43:43.220
+es cuando ocurre el primer cambio, busco hacia arriba, con los ordenamos por orden, vemos
+
+976
+01:43:43.220 --> 01:43:48.780
+que aquí es prácticamente lo que son estos y después ya hay un cambio y esto nos indica
+
+977
+01:43:48.780 --> 01:43:58.190
+que aquí podemos cortar, eso que significa que estamos trabajando con una relación de valores
+
+978
+01:43:58.190 --> 01:44:03.190
+que teníamos de k por k originalmente y cuando hacemos el análisis con los valores propios
+
+979
+01:44:03.190 --> 01:44:08.030
+decimos a solo los que tienen dos valores propios, estamos reduciendo un valor a 2 a k,
+
+980
+01:44:08.030 --> 01:44:11.630
+que no hace el número de clases que no hace casos seria 2, de que no se quiere que
+
+981
+01:44:11.630 --> 01:44:17.630
+es una cosa, k, entonces ya no tenemos que definir, yo sé que es un poco complicado entender
+
+982
+01:44:17.630 --> 01:44:22.190
+lo que está viendo porque hay que entender un montón de cosas, pero es un método elegante,
+
+983
+01:44:22.190 --> 01:44:29.070
+es bonito, pero para entender efectamente cómo funciona se requiere un poco más de análisis
+
+984
+01:44:29.070 --> 01:44:34.190
+que no nos da tiempo en esta maestría, tiene la ventaja de que trabaje con el abrimon
+
+985
+01:44:34.190 --> 01:44:38.030
+de la flora mundial que permite causar adectores y valores propios, pero los matrices pueden
+
+986
+01:44:38.030 --> 01:44:43.610
+ser muy grandes, puede ser que tengamos muchísimos valores y eso nos puede causar un poco
+
+987
+01:44:43.610 --> 01:44:51.750
+de problemas, en las ventajas que tiene este método de agrupamiento espectral es que funciona
+
+988
+01:44:51.750 --> 01:44:56.510
+para proponos con mexos como todos los métodos que hemos visto el día de hoy, sirve con cualquier
+
+989
+01:44:56.510 --> 01:45:01.550
+medida de similitud, incluso sin coordenadas, grafos redes sociales, o sea podemos utilizar datos
+
+990
+01:45:01.550 --> 01:45:05.550
+que no sean valores métricos, sino este está conectado con este, está conectado con
+
+991
+01:45:05.550 --> 01:45:11.430
+este, porque no nos importa tanto la distancia sino la conectidad que hay entre esos elementos,
+
+992
+01:45:11.430 --> 01:45:15.230
+entonces podrían servir cualquier cosa que se pueda representar con un grafo, donde
+
+993
+01:45:15.230 --> 01:45:20.830
+podemos decir hay una instancia de algo que está conectada, que en relación con otra,
+
+994
+01:45:20.830 --> 01:45:25.390
+que se puede relacionar con un grafo, el ejemplo típico son los grafos, cuando nos grafas
+
+995
+01:45:25.390 --> 01:45:30.790
+la herramienta para un arresocial, por ejemplo, árboles geneológicos, árboles, ¿por qué
+
+996
+01:45:30.790 --> 01:45:36.870
+tipo de errores se puede utilizar este método y la método, la ventaja es que no es oriente
+
+997
+01:45:36.870 --> 01:45:43.990
+a la elección, la limitación es que la brecha nos permite un valor de K, pero hay que fijarlo,
+
+998
+01:45:43.990 --> 01:45:50.350
+no detectar ruido, cada punto que hay en algún grupo no es posible distinguir entre las cosas
+
+999
+01:45:50.350 --> 01:45:56.630
+en ruido y no, y de ese es sensible a la construcción del grafo, ¿no? ¿De cómo se construyo el graf?
+
+1000
+01:45:56.630 --> 01:46:10.020
+Y la descompusión en valores propios es una algoritmo que 10 de orden en étrubica,
+
+1001
+01:46:10.020 --> 01:46:15.820
+con mantirian densas, con grafos dispersos de vecinos, si extremos de escenas de miles de puntos,
+
+1002
+01:46:15.820 --> 01:46:20.700
+esa cosa puede ser lo que sea más costoso, ¿no? El costo computacional es muy alto,
+
+1003
+01:46:21.420 --> 01:46:28.220
+sin embargo, ahora días que tenemos GPUs y las cosas, la gente que tiene dinero para hacer esto,
+
+1004
+01:46:28.220 --> 01:46:33.980
+no es tan terrible, no es tan terriblemente costoso el calcular ese tipo de cosas,
+
+1005
+01:46:33.980 --> 01:46:39.620
+los algoritmos para el roguido de un mérico es para calcular valores propios y vectores
+
+1006
+01:46:39.620 --> 01:46:45.700
+propios de matrices grandes, muy grandes, son sumamente como se dice, sumamente fiscientes,
+
+1007
+01:46:46.260 --> 01:46:51.180
+incluso muchas veces esas matrices tenemos muchos datos por época conectidad en ellos y lo que
+
+1008
+01:46:51.180 --> 01:46:57.580
+generan son matrices que son matrices dispersas, donde tenemos un millón y 100 mil datos,
+
+1009
+01:46:57.580 --> 01:47:01.980
+un 20 mil datos, posiblemente son allá conexiones entre algunos miles de ellos,
+
+1010
+01:47:01.980 --> 01:47:07.340
+entonces el problema se puede simplificar mucho cuando se una matrices dispersa, entonces sí,
+
+1011
+01:47:07.340 --> 01:47:11.860
+es costoso el algoritmo para calcular esos valores propios y vectores propios, pero
+
+1012
+01:47:12.660 --> 01:47:17.540
+usualmente si no hay mucha adecuidad de los datos, no hay mucha conectividad entre todos los datos,
+
+1013
+01:47:17.540 --> 01:47:29.040
+lo podemos reducir el problema algo mucho más simple, pero esto me gustaría verlo ya
+
+1014
+01:47:29.040 --> 01:47:34.480
+la clase que entra, es un resumen de todo lo que hemos visto ahorita, vamos a dejarlo hasta aquí y
+
+1015
+01:47:34.480 --> 01:47:40.320
+la clase que entra vamos a ver, de hecho, términos normales de cómo ser comparar todo ese tipo de cosas y
+
+1016
+01:47:40.320 --> 01:47:46.360
+vamos a practicar cerca del mini proyecto 1, ¿te acuerdas? Si no hay dudas o hay alguna duda que tengan
+
+1017
+01:47:46.360 --> 01:47:56.910
+una ciudad, una duda, una vanita levantada, no, no es una plaza, sin gracias, no hay dudas, creo,
+
+1018
+01:47:56.910 --> 01:48:02.910
+todo está bien, pues si no es todo, nos vemos en los demos el jueves, que sería la última sesión
+
+1019
+01:48:02.910 --> 01:48:09.590
+de este módulo de la unidad de cómo se llama, de algoritmos de agrupación,
+
+1020
+01:48:09.590 --> 01:48:15.030
+y empezaremos el jubianas, empecemos con una botema que son reducción de dinación alidad,
+
+1021
+01:48:15.990 --> 01:48:23.330
+parece el último tema que tenemos de agrupación, el jueves tenemos la última sesión de
+
+1022
+01:48:23.330 --> 01:48:36.570
+agrupación de clostre, muy bien, pues muchas gracias, nada más, soy viendo comentarios viejos que
+
+1023
+01:48:36.570 --> 01:48:42.010
+has crecido el epitencializado para discriminar los pizeles, bueno básicamente si alguien
+
+1024
+01:48:42.010 --> 01:48:48.850
+tiene alguna cosa, el código, las que yo les enseña los papers, se los puedo compartir,
+
+1025
+01:48:48.850 --> 01:48:53.770
+les puede crear en la página algún tipo de repositorio donde pueda poner algunas de los papers,
+
+1026
+01:48:53.770 --> 01:49:01.410
+si hay interesa pueden se meter ahí a social o saber qué tal están, nada más, muy bien,
+
+1027
+01:49:01.410 --> 01:49:05.570
+se esté de baños en las ocho, si nos prolongamos un poquito más tarde porque llegu un poquito tarde,
+
+1028
+01:49:05.570 --> 01:49:11.690
+pero bueno, que es todo, nos vemos entonces el próximo, nos vemos el próximo jueves,
+
+1029
+01:49:11.690 --> 01:49:17.970
+voy a dejar de grabar, gracias, a lo que nos vemos, gracias, gracias, gracias,
