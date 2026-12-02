@@ -3,8 +3,11 @@
 *.mov
 *.mkv
 *.avi
+*.m4a
 archivo-videos/
 grabaciones/
+z-chat-*.txt
+z-transcripcion-*.txt
 z-asistente/procesamiento-temporal/
 z-asistente/archivos-temporales/
 

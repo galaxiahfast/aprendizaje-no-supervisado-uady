@@ -9,6 +9,12 @@ Las grabaciones de **Aprendizaje No Supervisado no están alojadas en el reposit
 - el **21 de noviembre de 2026** se confirmó otro envío de grabaciones al correo;
 - las clases se realizan por Zoom, pero no se publicó en el grupo una carpeta permanente de grabaciones.
 
+## Copias descargadas y organizadas
+
+Ya están guardadas localmente las grabaciones de las **sesiones 1 a 6**, dentro de la carpeta correspondiente a cada clase en `unidades-materia`. Cada una contiene video, audio y chat; las primeras tres incluían subtítulos originales y para las sesiones 4 a 6 se generó una transcripción local.
+
+El [índice local](z-asistente/archivo-de-videos.md) muestra fechas, duración aproximada y carpeta. Los archivos multimedia y chats permanecen excluidos de GitHub.
+
 ## Cómo localizarlas
 
 1. Entrar al correo institucional UADY usado para la materia.

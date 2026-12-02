@@ -1,17 +1,20 @@
 # Tareas y prácticas
 
-## Laboratorios públicos disponibles
+## Laboratorios descargados
 
-El repositorio oficial contiene notebooks para:
+[Abrir la lista compacta de notebooks](practicas-clase/lista-practicas.md).
 
-- k-medias y umbralización de imágenes;
-- agrupamiento jerárquico;
-- modelos de mezclas gaussianas;
-- agrupamiento por densidad y espectral;
-- validación de agrupamientos;
-- PCA.
+| Práctica | Tema | Guía |
+| ---: | --- | --- |
+| 1 | k-medias y segmentación de imagen | [Abrir](practicas-clase/practica-01-k-medias/guia-practica-01.md) |
+| 2 | Agrupamiento jerárquico | [Abrir](practicas-clase/practica-02-agrupamiento-jerarquico/guia-practica-02.md) |
+| 3 | Mezclas gaussianas | [Abrir](practicas-clase/practica-03-mezclas-gaussianas/guia-practica-03.md) |
+| 4 | Métodos de densidad y espectral | [Abrir](practicas-clase/practica-04-densidad-y-espectral/guia-practica-04.md) |
+| 5 | Validación de agrupamientos | [Abrir](practicas-clase/practica-05-validacion-de-agrupamientos/guia-practica-05.md) |
+| 6 | PCA | [Abrir](practicas-clase/practica-06-pca/guia-practica-06.md) |
+| 7 | PCA práctico y kernel PCA | [Abrir](practicas-clase/practica-07-pca-practico-y-kernel/guia-practica-07.md) |
 
-Se pueden descargar o abrir en Colab desde la [página oficial del curso](https://cursosfmat.github.io/Aprendizaje_No_Supervisado/).
+Los notebooks son copias del material público del profesor. Antes de estudiar o entregar, conviene usar **Reiniciar y ejecutar todo** para comprobar que no dependen del estado previo del kernel.
 
 ## Entregables
 

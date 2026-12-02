@@ -3,10 +3,12 @@
 ## Estado de la materia
 
 - Inicio confirmado: **17 de noviembre de 2026**.
-- Última sesión publicada por el profesor: **sesión 7, análisis de componentes principales (PCA)**.
+- Última sesión publicada por el profesor: **sesión 8, PCA práctico y PCA con kernel**.
 - Unidad actual: **reducción de dimensionalidad**.
 - Primera unidad completada: **algoritmos de agrupamiento**.
 - Entregable publicado: **Miniproyecto 1 — Agrupamiento (30 %)**.
+- Grabaciones locales organizadas: **sesiones 1 a 6**.
+- Presentaciones y laboratorios organizados: **sesiones 1 a 8**.
 
 ## Enlaces principales
 
@@ -23,6 +25,8 @@
 | [proyectos-materia](proyectos-materia/resumen-proyectos.md) | Estado de los tres miniproyectos. |
 | [programa y calendario](programa-y-calendario-aprendizaje-no-supervisado.md) | Las 14 sesiones y su ponderación. |
 | [grabaciones y accesos](grabaciones-y-accesos.md) | Dónde se reciben las grabaciones. |
+
+Dentro de cada carpeta de clase están el resumen, los apuntes y la presentación. En las sesiones 1 a 6 también se guardaron localmente video, audio, chat y transcripción cuando estaba disponible.
 
 `z-asistente` queda reservado para herramientas, fuentes temporales y notas de procesamiento. No hace falta entrar ahí para estudiar.
 

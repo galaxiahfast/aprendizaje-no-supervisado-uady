@@ -13,6 +13,15 @@ Repositorio personal para organizar apuntes, prácticas y proyectos de la materi
 | [Proyectos](proyectos-materia/resumen-proyectos.md) | Seguimiento de los tres miniproyectos. |
 | [Grabaciones](grabaciones-y-accesos.md) | Dónde las comparte el profesor y cómo localizarlas. |
 
+## Material disponible
+
+- Presentaciones y apuntes de las **sesiones 1 a 8**.
+- Siete laboratorios oficiales con una guía breve para cada práctica.
+- Enunciado, datos y lista de control del **Miniproyecto 1**.
+- Grabaciones de las sesiones 1 a 6 organizadas localmente; los archivos multimedia y chats están excluidos de GitHub.
+
+Empieza por el [resumen de unidades](unidades-materia/resumen-unidades.md) o por la [guía del Miniproyecto 1](proyectos-materia/miniproyecto-01-agrupamiento/resumen-miniproyecto-01.md).
+
 ## Fuentes oficiales
 
 - [Página del curso](https://cursosfmat.github.io/Aprendizaje_No_Supervisado/)

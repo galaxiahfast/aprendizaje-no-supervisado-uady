@@ -1,0 +1,4521 @@
+WEBVTT
+
+1
+00:00:06.220 --> 00:00:09.220
+Vamos a continuar la grabación.
+
+2
+00:00:09.220 --> 00:00:12.220
+Ya estamos grabando, perdón, vamos a comenzar.
+
+3
+00:00:12.220 --> 00:00:15.220
+Tenemos un pequeño problema de audio y yo no los puedes escuchar en este momento,
+
+4
+00:00:15.220 --> 00:00:18.220
+pero para parecer lo sé si no pueden escuchar.
+
+5
+00:00:18.220 --> 00:00:22.220
+Entonces, lo que me quieren preguntar tengo abierto el chat bien grande.
+
+6
+00:00:22.220 --> 00:00:25.220
+Cualquier cosa levanten me la mano y...
+
+7
+00:00:25.220 --> 00:00:26.220
+Ábleme y...
+
+8
+00:00:26.220 --> 00:00:30.220
+Pregútemme algo, yo lo voy a leer, nada más para que de registro de lo que está ocurriendo.
+
+9
+00:00:30.220 --> 00:00:33.220
+Y vamos a continuar.
+
+10
+00:00:33.220 --> 00:00:37.220
+El día dudas, lo que me utilizo hasta ahorita,
+
+11
+00:00:37.220 --> 00:00:49.180
+algo que quieran checar, lo que no hay nada, todo está bien.
+
+12
+00:00:49.180 --> 00:00:51.180
+Entonces, si no hay nada vamos a continuar.
+
+13
+00:00:51.180 --> 00:00:54.180
+O vamos a continuar viendo...
+
+14
+00:00:54.180 --> 00:01:03.180
+O vamos a continuar viendo un tema que se le conoce como el método de mezclas de gaussiadas.
+
+15
+00:01:03.180 --> 00:01:08.180
+Pero antes de continuar dejenme ver porque hay gente que está llegando a la sala de espera.
+
+16
+00:01:08.180 --> 00:01:15.180
+Quiero desafimiar la sala de espera para que todos puedan entrar y no tenga yo que estar atingiendo a eso.
+
+17
+00:01:15.180 --> 00:01:17.180
+Permiterme un segundo.
+
+18
+00:01:17.180 --> 00:01:24.770
+Ya desafimiar la sala de espera, ya todos deben poder entrar.
+
+19
+00:01:24.770 --> 00:01:34.310
+Para los cuatro que ya están sacando de venir, ya podemos comenzar.
+
+20
+00:01:34.310 --> 00:01:36.310
+Ya no hemos visto nada aún.
+
+21
+00:01:36.310 --> 00:01:44.310
+Vamos a empezar a ver el tema del día de hoy, que es el método de gaussiadas.
+
+22
+00:01:45.310 --> 00:01:54.310
+O modelos de mezclas de gaussiadas, gmms gaussian, gaussian mission model o modelos de mezclas de gaussiadas.
+
+23
+00:01:54.310 --> 00:02:04.310
+Este tema que vamos a ver hoy es un tema que es muy muy similar al método de caméries de caméries.
+
+24
+00:02:04.310 --> 00:02:10.310
+Pero que tiene una componente muy interesante, que la componente está en que vamos a ocupar,
+
+25
+00:02:10.310 --> 00:02:12.310
+es un método probabilístico.
+
+26
+00:02:12.310 --> 00:02:17.310
+El método de caméries es un algoritmo, que simplemente particiona un método muy computacional,
+
+27
+00:02:17.310 --> 00:02:25.310
+en términos de que el modelado que se hace del sistema lo más matemático es que calculamos promedios de clases
+
+28
+00:02:25.310 --> 00:02:29.310
+y hacemos una partición de conjunto de datos en clases.
+
+29
+00:02:29.310 --> 00:02:38.310
+En este método lo que se asume es que cuando vamos a sumir que cada uno de los modelos que tenemos,
+
+30
+00:02:38.310 --> 00:02:46.690
+cada uno de los clases que nosotros tenemos lo podemos modelar como una distribución gaussian.
+
+31
+00:02:46.690 --> 00:02:52.690
+Y entonces vamos a pasar rápidamente a la parte de...
+
+32
+00:02:52.690 --> 00:02:56.690
+Vamos a acordar a su poquito de que son las distribuciones gaussianas antes de continuar.
+
+33
+00:02:56.690 --> 00:02:59.690
+¿Se acuerdan las distribuciones gaussianas?
+
+34
+00:02:59.690 --> 00:03:03.690
+Por un interuvieron algún momento en la carrera o en la preparatoria,
+
+35
+00:03:03.690 --> 00:03:12.690
+es una distribución que en una forma de esta tenemos una x que dependía de un amigo que era el promedio
+
+36
+00:03:12.690 --> 00:03:15.690
+y dependía de una sigma que era una tensión estándar.
+
+37
+00:03:15.690 --> 00:03:24.690
+Y la formula de la distribución gaussiana era algo así como uno entre...
+
+38
+00:03:24.690 --> 00:03:44.940
+Uno entre raíz de 2p entre sigma por e a la menos x menos mu al cuadrado entre sigma cuadrado.
+
+39
+00:03:44.940 --> 00:03:50.940
+Creo que el primer día a la primera vez que tuvimos escribimos esta formula y esa parte de que se acuerdan la escribir
+
+40
+00:03:51.940 --> 00:03:56.940
+ese 1 entre raíz 2p por sigma es el factor de normalización.
+
+41
+00:03:56.940 --> 00:03:59.940
+Eso nos asegura que la integral de esta...
+
+42
+00:03:59.940 --> 00:04:03.940
+que se integramos esta función, el área de la mejor acurva sea igual a 1.
+
+43
+00:04:03.940 --> 00:04:07.940
+Y por lo tanto sea una distribución de probabilidad.
+
+44
+00:04:07.940 --> 00:04:09.940
+Una función de distribución de probabilidad.
+
+45
+00:04:09.940 --> 00:04:15.940
+Entonces la forma que toma la gaussiana es una cosa que se acurva la corva gaussiana,
+
+46
+00:04:15.940 --> 00:04:20.940
+la campana, una campana que tiene una forma más o menos.
+
+47
+00:04:20.940 --> 00:04:29.940
+Tenemos aquí el valor promedio y tenemos la varianza que es...
+
+48
+00:04:29.940 --> 00:04:36.940
+La varianza es una estadística que calculamos que no dice que tan dispersa esta...
+
+49
+00:04:36.940 --> 00:04:39.940
+Están los datos que pretenden senar esa población, ¿no?
+
+50
+00:04:40.940 --> 00:04:42.940
+Esa distribución gaussiana.
+
+51
+00:04:42.940 --> 00:04:45.940
+No dice que tan ancha es una...
+
+52
+00:04:45.940 --> 00:04:47.940
+que tan ancha es nuestra campana.
+
+53
+00:04:47.940 --> 00:04:55.940
+De una regla impírica es que el 99% en 98% del área de la corva ocurre...
+
+54
+00:04:55.940 --> 00:04:59.940
+esto es sigma, una distancia de sigma está aquí.
+
+55
+00:04:59.940 --> 00:05:07.630
+Y si hacemos una distancia de 3 sigma que sería algo así,
+
+56
+00:05:07.630 --> 00:05:16.630
+3 sigma para acá y 3 sigma para acá y 3 sigma...
+
+57
+00:05:16.630 --> 00:05:20.630
+Están oscubriendo el 99% del área de la corva.
+
+58
+00:05:20.630 --> 00:05:24.630
+Eso es lo que la gente de calidad lo menciona cuando habla de...
+
+59
+00:05:24.630 --> 00:05:26.630
+de que tiene que ser...
+
+60
+00:05:26.630 --> 00:05:27.630
+No sé, lo utiliza la...
+
+61
+00:05:27.630 --> 00:05:29.630
+Yo digo que la gente dice 6 sigma,
+
+62
+00:05:29.630 --> 00:05:34.630
+básicamente la va a parar bajo la corva de una institución normal o una gaussiana,
+
+63
+00:05:34.630 --> 00:05:37.630
+es el 99% nos cubre con 3 sigma.
+
+64
+00:05:37.630 --> 00:05:40.630
+Pero eso no hace ni por tan...
+
+65
+00:05:40.630 --> 00:05:43.630
+Por tan, esto está aquí en la MIU, nos dice dónde es la centrada...
+
+66
+00:05:43.630 --> 00:05:47.630
+a esa campana de gauss y las sigma no dice que tan abiertes de la campana.
+
+67
+00:05:47.630 --> 00:05:50.630
+Si es una MIU que tiene una sigma grande,
+
+68
+00:05:50.630 --> 00:05:54.630
+si tuvieramos otra distribución gaussiana que es una sigma pequeña,
+
+69
+00:05:54.630 --> 00:05:59.630
+también sería una distribución, pero sería quizás algo mucho más...
+
+70
+00:05:59.630 --> 00:06:02.630
+mucho más empinado, ¿no?
+
+71
+00:06:02.630 --> 00:06:04.630
+Sería una cosa como este.
+
+72
+00:06:04.630 --> 00:06:06.630
+Vaya, digo como el feo, pero...
+
+73
+00:06:06.630 --> 00:06:08.630
+que denle sería algo así como esto.
+
+74
+00:06:08.630 --> 00:06:10.630
+El área bajo la corva sería 1,
+
+75
+00:06:10.630 --> 00:06:13.630
+pero los datos están más concentrados en cerca.
+
+76
+00:06:13.630 --> 00:06:16.630
+En este caso decíamos que se tendría una sigma 2,
+
+77
+00:06:16.630 --> 00:06:20.630
+podríamos decir que esta negra tiene una sigma 1,
+
+78
+00:06:20.630 --> 00:06:22.630
+y en este caso,
+
+79
+00:06:22.630 --> 00:06:26.630
+sigma 2 es menor que sigma 1.
+
+80
+00:06:26.630 --> 00:06:27.630
+Mientras más pequeñas es la sigma,
+
+81
+00:06:27.630 --> 00:06:30.630
+más concentrados están los datos cerca del centro,
+
+82
+00:06:30.630 --> 00:06:32.630
+la gente que luego estudia,
+
+83
+00:06:32.630 --> 00:06:34.630
+insertir un red dice bueno,
+
+84
+00:06:34.630 --> 00:06:36.630
+es que menos insertir un red cuando tienes una sigma pequeñita,
+
+85
+00:06:36.630 --> 00:06:40.630
+porque la distribución, la dispersión de los datos es menor.
+
+86
+00:06:40.630 --> 00:06:43.630
+Pero bueno, esas son cosas importantes, esto.
+
+87
+00:06:43.630 --> 00:06:47.630
+Esto, esta distribución normal,
+
+88
+00:06:47.630 --> 00:06:49.630
+esta distribución gaussiana,
+
+89
+00:06:49.630 --> 00:06:52.630
+depende de los parámetros, depende del promedio,
+
+90
+00:06:52.630 --> 00:06:55.630
+y depende de la desresión estándar.
+
+91
+00:06:55.630 --> 00:06:57.630
+Y la desresión...
+
+92
+00:06:57.630 --> 00:07:00.630
+Y ahora, podríamos esas cantidades,
+
+93
+00:07:00.630 --> 00:07:07.630
+bueno, nosotros tenemos que el promedio de X
+
+94
+00:07:07.630 --> 00:07:10.630
+sería igual a...
+
+95
+00:07:10.630 --> 00:07:12.630
+Vamos a venir caso en izquierda,
+
+96
+00:07:12.630 --> 00:07:15.630
+porque estamos trabajando con distribuciones de discreto,
+
+97
+00:07:15.630 --> 00:07:18.630
+pero podemos describir lo que es como la somatoria
+
+98
+00:07:18.630 --> 00:07:22.630
+desde I igual a I hasta I,
+
+99
+00:07:22.630 --> 00:07:24.630
+no tenemos N datos,
+
+100
+00:07:24.630 --> 00:07:27.630
+aquí va uno entre N
+
+101
+00:07:27.630 --> 00:07:30.630
+y tenemos aquí X de I,
+
+102
+00:07:30.630 --> 00:07:34.630
+donde X de I es cada miembro de conjunto de X,
+
+103
+00:07:34.630 --> 00:07:43.070
+decimos que X de I pertenece a un conjunto de valores reales,
+
+104
+00:07:43.070 --> 00:07:49.070
+a junto de I pertenece a X,
+
+105
+00:07:49.070 --> 00:07:53.070
+tal que X pertenece a conjunto de los reales,
+
+106
+00:07:53.070 --> 00:08:01.070
+y podemos decir que X es igual a X1,
+
+107
+00:08:01.070 --> 00:08:05.070
+como a X2, como puntos tuyos, como a X,
+
+108
+00:08:05.070 --> 00:08:09.070
+tenemos un conjunto de valores que se manquen.
+
+109
+00:08:09.070 --> 00:08:12.070
+Y el promedio, pues es básicamente esto.
+
+110
+00:08:12.070 --> 00:08:15.070
+En este caso, cuando estamos trabajando con esto,
+
+111
+00:08:15.070 --> 00:08:17.070
+nosotros estamos hablando con...
+
+112
+00:08:17.070 --> 00:08:21.070
+Asunimos que cada una de sus valores es una muestra sobre un espacio de valores,
+
+113
+00:08:21.070 --> 00:08:25.070
+no es una descripción completa de todos los valores posibles que pueden haber.
+
+114
+00:08:25.070 --> 00:08:29.070
+Realmente decimos que estamos trabajando con una población extraída
+
+115
+00:08:29.070 --> 00:08:32.070
+y una distribución de probabilidad, que asubimos que es normal,
+
+116
+00:08:32.070 --> 00:08:35.070
+y eso es importante, porque cuando definimos la varianza,
+
+117
+00:08:35.070 --> 00:08:38.070
+la varianza, que se define como sigma cuadrada,
+
+118
+00:08:38.070 --> 00:08:43.660
+es así que calcula como I, I,
+
+119
+00:08:43.660 --> 00:08:46.660
+entre N minus I,
+
+120
+00:08:46.660 --> 00:08:52.660
+por I igual a I hasta N,
+
+121
+00:08:52.660 --> 00:08:58.660
+de X y minus mu,
+
+122
+00:08:58.660 --> 00:09:00.660
+al cuadrado.
+
+123
+00:09:00.660 --> 00:09:02.660
+En el menos 1,
+
+124
+00:09:02.660 --> 00:09:07.660
+es porque estamos... decimos que estamos extrayendo valores de muestras,
+
+125
+00:09:07.660 --> 00:09:09.660
+de... son los valores que tenemos datos,
+
+126
+00:09:09.660 --> 00:09:12.660
+son extraídos de una distribución,
+
+127
+00:09:12.660 --> 00:09:14.660
+pero no es toda la distribución,
+
+128
+00:09:14.660 --> 00:09:15.660
+entonces, ahí no es algo,
+
+129
+00:09:15.660 --> 00:09:19.660
+es un tema que se explica, como ven extraística,
+
+130
+00:09:19.660 --> 00:09:22.660
+entonces, es que es una entre N minus 1.
+
+131
+00:09:22.660 --> 00:09:24.660
+Como se asiene su número grande,
+
+132
+00:09:24.660 --> 00:09:28.660
+la diferencia entre 1 y entre 1 entre N minus 1,
+
+133
+00:09:28.660 --> 00:09:30.660
+bueno, una entre N y una entre N minus 1,
+
+134
+00:09:30.660 --> 00:09:33.660
+es inuscular realmente una significativa.
+
+135
+00:09:33.660 --> 00:09:36.660
+Es significativo, y es importante considerarlo cuando volvamos de N este,
+
+136
+00:09:36.660 --> 00:09:38.660
+que yo se tenemos un valor de 10 o 20,
+
+137
+00:09:38.660 --> 00:09:41.660
+pero si dividir entre 19 o 20,
+
+138
+00:09:41.660 --> 00:09:45.660
+puede afectar una significada,
+
+139
+00:09:45.660 --> 00:09:49.660
+importante, pero no es realmente tan... tan tan tan tan difícil,
+
+140
+00:09:49.660 --> 00:09:52.660
+tan peligroso que pongamos con la entre N y N minus 1,
+
+141
+00:09:52.660 --> 00:09:54.660
+no me la paráctica.
+
+142
+00:09:54.660 --> 00:09:55.660
+Pero bueno, entonces, ¿no es que metr...
+
+143
+00:09:55.660 --> 00:09:59.660
+esa es la distribución normal que nosotros tenemos?
+
+144
+00:09:59.660 --> 00:10:01.660
+Y como habíamos dicho,
+
+145
+00:10:01.660 --> 00:10:02.660
+como hemos visto antes,
+
+146
+00:10:02.660 --> 00:10:06.660
+esta distribución normal depende de dos parámetros,
+
+147
+00:10:06.660 --> 00:10:09.660
+que es la media y la varianza,
+
+148
+00:10:09.660 --> 00:10:12.660
+permiten el metrante,
+
+149
+00:10:12.660 --> 00:10:14.660
+la media y la varianza,
+
+150
+00:10:14.660 --> 00:10:16.660
+que la media nos dice dónde es asentrado,
+
+151
+00:10:16.660 --> 00:10:19.660
+y la varianza que tan ancha es nuestra distribución normal.
+
+152
+00:10:19.660 --> 00:10:24.660
+Bien, ahora la parte interesante es que esta distribución normal se anan,
+
+153
+00:10:24.660 --> 00:10:26.660
+también puede ocuparse si x nos malores,
+
+154
+00:10:26.660 --> 00:10:29.660
+que a la vez en ese caso x pertenece a un conjunto de reales,
+
+155
+00:10:29.660 --> 00:10:32.660
+un conjunto de los reales,
+
+156
+00:10:32.660 --> 00:10:34.660
+números reales,
+
+157
+00:10:34.660 --> 00:10:38.660
+pero puede hacer un conjunto de otros números que no sean reales,
+
+158
+00:10:38.660 --> 00:10:41.660
+y no sean porque los factores con un conjunto de datos,
+
+159
+00:10:41.660 --> 00:10:44.660
+que es lo que solamente vamos a encontrar aquí.
+
+160
+00:10:44.660 --> 00:10:47.660
+Hasta aquí todos vamos bien.
+
+161
+00:10:47.660 --> 00:10:50.660
+Alguien que me diga si no, un dedito.
+
+162
+00:10:50.660 --> 00:10:52.660
+Sí, profe, todo bien.
+
+163
+00:10:52.660 --> 00:11:00.020
+Sí, sí lo escuchamos todo bien.
+
+164
+00:11:00.020 --> 00:11:02.020
+Sí, lo escuchamos todo bien.
+
+165
+00:11:02.020 --> 00:11:04.020
+Sí, lo escuchamos todo bien.
+
+166
+00:11:04.020 --> 00:11:06.020
+Sí, lo escuchamos todo bien.
+
+167
+00:11:06.020 --> 00:11:09.020
+Entonces, ¿contramos más de una variable?
+
+168
+00:11:09.020 --> 00:11:12.020
+Nosotros tenemos lo siguiente.
+
+169
+00:11:12.020 --> 00:11:17.020
+La distribución normal, cuando nos tenemos más de una variable,
+
+170
+00:11:17.020 --> 00:11:21.810
+esta en exclusiva que sebre en mi cala muy fea,
+
+171
+00:11:21.810 --> 00:11:25.810
+tenemos x donde esta x ya va a ser un vector,
+
+172
+00:11:25.810 --> 00:11:28.810
+va a emprender de un valor promedio que yo no voy a usar la nube,
+
+173
+00:11:28.810 --> 00:11:34.810
+si uno que usa x barra para referirme a esta x,
+
+174
+00:11:34.810 --> 00:11:36.810
+voy a ponerle también medio cursiva,
+
+175
+00:11:36.810 --> 00:11:38.810
+x barra que sería el valor promedio,
+
+176
+00:11:38.810 --> 00:11:43.810
+y un valor sigma.
+
+177
+00:11:43.810 --> 00:11:47.810
+Voy a ponerle, vamos, es una sigma,
+
+178
+00:11:47.810 --> 00:11:50.810
+comparitos aquí, indicando que es,
+
+179
+00:11:50.810 --> 00:11:52.810
+para no reforzar su funer con la sumatoria,
+
+180
+00:11:52.810 --> 00:11:55.810
+que es el equivalente a la variable.
+
+181
+00:11:55.810 --> 00:11:59.810
+Entonces, tenemos que esto aquí es el vector promedio,
+
+182
+00:11:59.810 --> 00:12:07.300
+vector promedio, y esto que tenemos aquí,
+
+183
+00:12:07.300 --> 00:12:17.100
+es la matriz de covariance.
+
+184
+00:12:17.100 --> 00:12:29.200
+En este caso, decimos que es un vector de dimensiones.
+
+185
+00:12:29.200 --> 00:12:39.010
+Decimos, en este caso, que x tendrá a x,
+
+186
+00:12:39.010 --> 00:12:46.380
+tal que como lo puse en la página anterior,
+
+187
+00:12:49.660 --> 00:12:56.280
+una cosa de esas cosas, esta media fea como lo puse ahí.
+
+188
+00:12:56.280 --> 00:13:01.280
+Vamos a decir que x tendrá a x,
+
+189
+00:13:01.280 --> 00:13:04.280
+está dentro de x, no que está dentro de tu pretén,
+
+190
+00:13:04.280 --> 00:13:07.280
+si lo que está en x,
+
+191
+00:13:07.280 --> 00:13:14.280
+tal que x tendrá a conjunto de los reales de dimensiones
+
+192
+00:13:14.280 --> 00:13:19.980
+y es igual a un conjunto que tendrá aquí,
+
+193
+00:13:20.980 --> 00:13:24.980
+x1, x2, igual que antes,
+
+194
+00:13:24.980 --> 00:13:30.980
+hasta x, tenemos un conjunto de devectores,
+
+195
+00:13:30.980 --> 00:13:34.980
+de devectores y cada uno de esos vectores tiene de dimensiones.
+
+196
+00:13:34.980 --> 00:13:37.980
+Cuando tenemos esto, la matriz de covariance,
+
+197
+00:13:37.980 --> 00:13:39.980
+la decesa que tenemos aquí,
+
+198
+00:13:39.980 --> 00:13:42.980
+las escribimos de una manera estimulada
+
+199
+00:13:42.980 --> 00:13:44.980
+de la que vimos antes, tenemos que esto va a ser uno,
+
+200
+00:13:44.980 --> 00:13:46.980
+entre la raíz cuadrada,
+
+201
+00:13:46.980 --> 00:13:48.980
+aquí van a cambiar las cosas,
+
+202
+00:13:48.980 --> 00:14:02.990
+aquí va a ser 2 pi a la de entre 2 por sigma,
+
+203
+00:14:02.990 --> 00:14:08.990
+por el determinante de sigma a la 1,5,
+
+204
+00:14:08.990 --> 00:14:10.990
+sino que no hay que borrar los socialamos.
+
+205
+00:14:10.990 --> 00:14:14.990
+Por el exponencial de menos 1,5,
+
+206
+00:14:14.990 --> 00:14:16.990
+que aquí es la forma que vimos visto otro día,
+
+207
+00:14:16.990 --> 00:14:18.990
+que debíamos decir que lo que estaba aquí arriba,
+
+208
+00:14:18.990 --> 00:14:20.990
+era la distancia de bajar a la no,
+
+209
+00:14:20.990 --> 00:14:32.990
+que sería x menos x barra multiplicado por la matriz sinma inversa,
+
+210
+00:14:32.990 --> 00:14:35.990
+entre la monféria de esa inversión,
+
+211
+00:14:35.990 --> 00:14:37.990
+a la menos 1 multiplicado,
+
+212
+00:14:37.990 --> 00:14:39.990
+ahí es esta respuesta,
+
+213
+00:14:39.990 --> 00:14:45.990
+por x menos x barra.
+
+214
+00:14:46.990 --> 00:14:50.990
+Habíamos visto que esto de que arriba es básicamente el mid,
+
+215
+00:14:50.990 --> 00:14:54.990
+la potencia, al valor al que estamos elevando la e,
+
+216
+00:14:54.990 --> 00:14:57.990
+es exactamente el mismo que estábamos viendo acá,
+
+217
+00:14:57.990 --> 00:15:02.990
+que tenemos en la página anterior,
+
+218
+00:15:02.990 --> 00:15:05.990
+esto que era x menos 1 cuadrada entre sigma cuadrada
+
+219
+00:15:05.990 --> 00:15:10.990
+y habíamos visto que ese x menos 1 y traspuesta por x menos 1,
+
+220
+00:15:10.990 --> 00:15:14.990
+es como si fuera x menos x barra traspuesta por x menos x barra,
+
+221
+00:15:14.990 --> 00:15:17.990
+lo mismo que la elevación al cuadrado,
+
+222
+00:15:17.990 --> 00:15:18.990
+el de aquí lo me lo vió,
+
+223
+00:15:18.990 --> 00:15:22.990
+y que la sigma a la menos 1 es como estar dividiendo entre la matriz de covarianza.
+
+224
+00:15:22.990 --> 00:15:28.990
+Esta es la fórmula de la distribución normal de dimensiones
+
+225
+00:15:28.990 --> 00:15:31.990
+que es la parte que nos interesa.
+
+226
+00:15:31.990 --> 00:15:34.990
+Pero vamos a ver cómo se calcula esta distribución normal,
+
+227
+00:15:34.990 --> 00:15:36.990
+que son valores.
+
+228
+00:15:36.990 --> 00:15:39.990
+La x barra, o sea, los dos astributos parámetros,
+
+229
+00:15:39.990 --> 00:15:41.990
+definen la distribución normal, que es la medida y la varianza,
+
+230
+00:15:41.990 --> 00:15:44.990
+y la matriz de covarianza,
+
+231
+00:15:44.990 --> 00:15:46.990
+se definen de la siguiente manera,
+
+232
+00:15:46.990 --> 00:15:50.990
+x barra va a ser igual a 1 entre n,
+
+233
+00:15:50.990 --> 00:15:53.990
+pero entre la mi, que en el minuto lo está usando,
+
+234
+00:15:53.990 --> 00:16:02.990
+un tren por la sumatoria de i igual a 1 hasta n de x de l.
+
+235
+00:16:02.990 --> 00:16:05.990
+Es exactamente lo mismo,
+
+236
+00:16:05.990 --> 00:16:08.990
+nada más que ahora estamos sumando lectores,
+
+237
+00:16:08.990 --> 00:16:11.990
+y los que nos estamos dividiendo entre unas calarcas,
+
+238
+00:16:11.990 --> 00:16:13.990
+multiplicando por la escala que es una entre n,
+
+239
+00:16:13.990 --> 00:16:15.990
+por lo que estamos dividiendo entre n.
+
+240
+00:16:15.990 --> 00:16:17.990
+La matriz de covarianza, por otro lado,
+
+241
+00:16:17.990 --> 00:16:20.990
+se calcula de la siguiente manera.
+
+242
+00:16:20.990 --> 00:16:23.990
+La matriz de covarianza, de la distribución,
+
+243
+00:16:23.990 --> 00:16:26.990
+lo vamos a definir de la siguiente manera.
+
+244
+00:16:26.990 --> 00:16:29.990
+Igual que antes va a ser 1 entre n e menos 1
+
+245
+00:16:29.990 --> 00:16:35.990
+por la sumatoria de i igual a 1 hasta n de y,
+
+246
+00:16:35.990 --> 00:16:38.990
+y aquí son de las cosas bienvenidas y un poco diferentes.
+
+247
+00:16:38.990 --> 00:16:55.270
+Aquí van a ser x y menos x barra por x y menos x barra.
+
+248
+00:16:55.270 --> 00:17:01.280
+Traspuestas.
+
+249
+00:17:01.280 --> 00:17:05.280
+En este caso, x y menos x barra y x y menos x barra,
+
+250
+00:17:05.280 --> 00:17:20.850
+acordemos que x y como x barra son lectores columbe.
+
+251
+00:17:20.850 --> 00:17:25.850
+Podemos decir, por ejemplo, que x es igual a un vector,
+
+252
+00:17:25.850 --> 00:17:28.850
+que tiene la forma a b,
+
+253
+00:17:28.850 --> 00:17:32.850
+podemos decir que x barra,
+
+254
+00:17:32.850 --> 00:17:38.850
+si tienen la forma que sería pq,
+
+255
+00:17:38.850 --> 00:17:41.850
+que es igual al promedio.
+
+256
+00:17:41.850 --> 00:17:44.850
+Entonces, lo que estamos haciendo aquí,
+
+257
+00:17:44.850 --> 00:17:56.880
+podemos decir que esto nos va a quedar como a menos p por b menos q,
+
+258
+00:17:56.880 --> 00:18:13.160
+multiplicado por a menos p como b menos q.
+
+259
+00:18:13.160 --> 00:18:15.160
+Vamos a hacer lo más simple esto,
+
+260
+00:18:15.160 --> 00:18:18.160
+y vamos a hacer una de las cosas más simples.
+
+261
+00:18:18.160 --> 00:18:22.630
+Voy a pasar a la siguiente página.
+
+262
+00:18:22.630 --> 00:18:28.040
+Vamos a poner que hayamos quedado que x,
+
+263
+00:18:28.040 --> 00:18:31.040
+x menos x y menos x barra.
+
+264
+00:18:31.040 --> 00:18:36.020
+Bueno, vamos a ponerle x, x menos x barra.
+
+265
+00:18:36.020 --> 00:18:39.020
+Ahora, si voy a buscar una reducción, x menos x barra,
+
+266
+00:18:39.020 --> 00:18:43.020
+lo podríamos escribir como x n,
+
+267
+00:18:43.020 --> 00:18:46.820
+como n.
+
+268
+00:18:46.820 --> 00:18:54.820
+Entonces, con escribimos x menos x barra por x menos x barra,
+
+269
+00:18:54.820 --> 00:19:06.130
+la respuesta, esto nos va a quedar algo como n por n por n.
+
+270
+00:19:06.130 --> 00:19:08.130
+Cuando multiplicamos eso,
+
+271
+00:19:08.130 --> 00:19:09.130
+hacemos renglón por columna,
+
+272
+00:19:09.130 --> 00:19:11.130
+nos va a quedar m cuadrada,
+
+273
+00:19:11.130 --> 00:19:16.130
+renglón por columna, nos va a quedar m n,
+
+274
+00:19:16.130 --> 00:19:20.130
+y en otro lado nos va a quedar m n otra vez,
+
+275
+00:19:20.130 --> 00:19:27.920
+nos va a quedar m por n y aquel lo queda n por n n cuadrada.
+
+276
+00:19:27.920 --> 00:19:31.920
+Cuando multiplicamos una matriz así,
+
+277
+00:19:31.920 --> 00:19:33.920
+bueno, hacemos una multiplicación,
+
+278
+00:19:33.920 --> 00:19:37.920
+esto que nos queda siempre va a ser una matriz simétrica.
+
+279
+00:19:37.920 --> 00:19:44.830
+Esto en los elementos que están fuera de la diagonal van a ser iguales,
+
+280
+00:19:44.830 --> 00:19:46.830
+los elementos que no hay a diagonal pueden ser iguales,
+
+281
+00:19:46.830 --> 00:19:47.830
+pero pueden ser diferentes,
+
+282
+00:19:47.830 --> 00:19:50.830
+pero que están fuera de la diagonal van a ser diferentes.
+
+283
+00:19:50.830 --> 00:19:51.830
+Y como la matriz de covarianza,
+
+284
+00:19:51.830 --> 00:19:53.830
+es un montón de sumatorias como esas,
+
+285
+00:19:53.830 --> 00:19:56.830
+porque aquí podemos decir que será x de y,
+
+286
+00:19:56.830 --> 00:19:57.830
+x de y, para cada y,
+
+287
+00:19:57.830 --> 00:20:00.830
+vamos a tener una matriz como esta,
+
+288
+00:20:00.830 --> 00:20:04.830
+donde abre una m, y n, y n, y n, y le ponemos y,
+
+289
+00:20:04.830 --> 00:20:07.830
+si quieren aquí, para que vean que para cada valor de y
+
+290
+00:20:07.830 --> 00:20:09.830
+que tengamos en los conjuntos datos,
+
+291
+00:20:09.830 --> 00:20:11.830
+vamos a aprender una matriz como estas,
+
+292
+00:20:11.830 --> 00:20:14.830
+y si se llamamos muchas matrices semétricas,
+
+293
+00:20:14.830 --> 00:20:17.830
+lo que vamos a tener al final es una matriz simétrica.
+
+294
+00:20:17.830 --> 00:20:24.260
+Y ahora viene la parte interesante de por qué eso es importante,
+
+295
+00:20:24.260 --> 00:20:27.260
+porque me pide los tiempos explicándoles esto,
+
+296
+00:20:27.260 --> 00:20:31.260
+porque al final de cuentas, cuando nosotros construimos una matriz de covarianza,
+
+297
+00:20:31.260 --> 00:20:34.260
+la manera, 3 de covarianza,
+
+298
+00:20:34.260 --> 00:20:36.260
+la podemos escribir de la siguiente manera.
+
+299
+00:20:36.260 --> 00:20:39.260
+Vamos a mostrar en un caso donde de,
+
+300
+00:20:39.260 --> 00:20:42.260
+es igual a 2, tenemos 2 dimensiones
+
+301
+00:20:42.260 --> 00:20:45.260
+y tenemos, no es la matriz de covarianza.
+
+302
+00:20:45.260 --> 00:20:49.260
+Si nuestra matriz de covarianza va a tomar la siguiente forma.
+
+303
+00:20:49.260 --> 00:20:52.260
+Por un lado, aquí nos va a quedar,
+
+304
+00:20:52.260 --> 00:20:56.570
+sigma 1 al cuadrado,
+
+305
+00:20:56.570 --> 00:20:59.570
+que aquí nos va a quedar una cantidad que se llama,
+
+306
+00:20:59.570 --> 00:21:03.570
+ro 1, 2, por sigma 1,
+
+307
+00:21:03.570 --> 00:21:09.570
+sigma 2, y esta nos va a quedar aquí una ro 1,
+
+308
+00:21:09.570 --> 00:21:12.570
+2, sigma 1, sigma 2,
+
+309
+00:21:12.570 --> 00:21:16.570
+porque son semétricas y aquí nos va a quedar,
+
+310
+00:21:16.570 --> 00:21:19.570
+sigma 2 al cuadrado.
+
+311
+00:21:19.570 --> 00:21:28.340
+Ok, esta ro que tenemos aquí,
+
+312
+00:21:28.340 --> 00:21:34.340
+1, 2, las sigma 1, sigma 2 son básicamente las,
+
+313
+00:21:34.340 --> 00:21:41.340
+como se dice, la disresión estándar con los spectroleg x,
+
+314
+00:21:41.340 --> 00:21:43.340
+con el primer eje,
+
+315
+00:21:43.340 --> 00:21:45.340
+y las sigma 2 es con respecto al segundo eje.
+
+316
+00:21:45.340 --> 00:21:47.340
+Es que le podré ser delas lleno.
+
+317
+00:21:47.340 --> 00:21:49.340
+Si empezamos con eso son,
+
+318
+00:21:49.340 --> 00:21:51.340
+que tenemos variantes son x y,
+
+319
+00:21:51.340 --> 00:21:53.340
+podríamos poner aquí uno,
+
+320
+00:21:53.340 --> 00:21:55.340
+podríamos poner x y,
+
+321
+00:21:55.340 --> 00:21:57.340
+sin ver de 2, poner y, decir que es la variante de la barra de la eje,
+
+322
+00:21:57.340 --> 00:21:59.340
+y son la variante de la barra de la eje.
+
+323
+00:21:59.340 --> 00:22:02.340
+Y esta ro 1, 2, se le conoce con un factor de correlación,
+
+324
+00:22:02.340 --> 00:22:07.740
+factor de correlación.
+
+325
+00:22:07.740 --> 00:22:16.650
+Entre 1 y 2 significa que pertenece a la subtro de correlación
+
+326
+00:22:16.650 --> 00:22:19.650
+entre los datos del nLs,
+
+327
+00:22:19.650 --> 00:22:21.650
+y el primer dato, el segundo dato,
+
+328
+00:22:21.650 --> 00:22:22.650
+para toda la distribución,
+
+329
+00:22:22.650 --> 00:22:25.650
+o para todos los datos que tenemos en nuestro conjunto de datos.
+
+330
+00:22:25.650 --> 00:22:33.650
+Los factores de correlación pertenece no viven en el intervalo de menos 1,
+
+331
+00:22:33.650 --> 00:22:37.650
+hasta 1, son valores que no pueden ser mayores o menores que bueno.
+
+332
+00:22:37.650 --> 00:22:40.650
+Y la interpretación que tiene un factor de correlación
+
+333
+00:22:40.650 --> 00:22:43.650
+nos dice que están correlacionadas,
+
+334
+00:22:43.650 --> 00:22:45.650
+están dos variantes.
+
+335
+00:22:45.650 --> 00:22:47.650
+Que tenemos por correlacionadas?
+
+336
+00:22:47.650 --> 00:22:53.650
+Si tenemos una variable que cuando tenemos una variable roja,
+
+337
+00:22:53.650 --> 00:22:56.650
+que crece de esta manera,
+
+338
+00:22:56.650 --> 00:22:58.650
+era roja para bueno, que no negra,
+
+339
+00:22:58.650 --> 00:23:00.650
+contamos una variable negra que crece de esta manera,
+
+340
+00:23:00.650 --> 00:23:04.650
+y tenemos quizás otra variable que cuando esta crece,
+
+341
+00:23:04.650 --> 00:23:07.650
+la otra también crece, quizás no es la misma razón,
+
+342
+00:23:07.650 --> 00:23:08.650
+pero crece igual,
+
+343
+00:23:08.650 --> 00:23:10.650
+podríamos decir que hay una correlación,
+
+344
+00:23:10.650 --> 00:23:13.650
+cuando una variable crece,
+
+345
+00:23:13.650 --> 00:23:14.650
+la otra también crece.
+
+346
+00:23:14.650 --> 00:23:16.650
+Estos son los sus conjuntos de datos,
+
+347
+00:23:16.650 --> 00:23:17.650
+si tenemos que nuestros datos,
+
+348
+00:23:17.650 --> 00:23:18.650
+mientras un valor crece,
+
+349
+00:23:18.650 --> 00:23:20.650
+el otro también crece,
+
+350
+00:23:20.650 --> 00:23:23.650
+decimos que si crecen perfectamente,
+
+351
+00:23:23.650 --> 00:23:26.650
+decimos que el factor de correlación,
+
+352
+00:23:26.650 --> 00:23:27.650
+perdón, no la cima,
+
+353
+00:23:27.650 --> 00:23:30.650
+el factor de correlación va a ser igual a u.
+
+354
+00:23:30.650 --> 00:23:36.540
+Si cuando tenemos otro dos variables,
+
+355
+00:23:36.540 --> 00:23:38.540
+que cuando una crece,
+
+356
+00:23:38.540 --> 00:23:41.540
+la otra de crece,
+
+357
+00:23:41.540 --> 00:23:43.540
+decimos que hay una anticorrelación,
+
+358
+00:23:43.540 --> 00:23:46.540
+cuando una crece, la otra de crece.
+
+359
+00:23:47.540 --> 00:23:53.540
+Y entonces nos va a quedar aquí que la roa va a ser igual a menzu.
+
+360
+00:23:53.540 --> 00:23:55.540
+Y por último,
+
+361
+00:23:55.540 --> 00:23:59.540
+podríamos tener otra función,
+
+362
+00:23:59.540 --> 00:24:01.540
+otra función,
+
+363
+00:24:02.540 --> 00:24:05.540
+que cuando una hace una cosa,
+
+364
+00:24:05.540 --> 00:24:09.540
+la otra hace otra cosa que no tiene nada que ver con la primera.
+
+365
+00:24:09.540 --> 00:24:12.540
+No hay ninguna forma de decir que una estrada correlación,
+
+366
+00:24:12.540 --> 00:24:13.540
+nada con la otra,
+
+367
+00:24:13.540 --> 00:24:15.540
+y cuando eso ocurre,
+
+368
+00:24:15.540 --> 00:24:20.540
+decimos que la correlación otra vez sobre una cima,
+
+369
+00:24:20.540 --> 00:24:25.100
+hay que borrar la correlación de esa.
+
+370
+00:24:27.350 --> 00:24:30.350
+Decimos en este caso que la correlación es igual a c.
+
+371
+00:24:30.350 --> 00:24:32.350
+Si uno es que están no correlación nada,
+
+372
+00:24:32.350 --> 00:24:34.350
+o con la correlación es igual a c.
+
+373
+00:24:35.350 --> 00:24:36.350
+¿De acuerdo?
+
+374
+00:24:36.350 --> 00:24:38.350
+Bien.
+
+375
+00:24:38.350 --> 00:24:39.350
+Entonces,
+
+376
+00:24:39.350 --> 00:24:41.350
+si lo regresamos,
+
+377
+00:24:41.350 --> 00:24:44.350
+vamos a ver precisamente que es el material de correlación,
+
+378
+00:24:44.350 --> 00:24:47.350
+que habíamos dibujado hace ratito,
+
+379
+00:24:47.350 --> 00:24:56.360
+donde teníamos esto igual a cima 1,
+
+380
+00:24:56.360 --> 00:25:00.360
+roo 1, 2, cima 1, 2,
+
+381
+00:25:00.360 --> 00:25:04.360
+cima 2,
+
+382
+00:25:04.360 --> 00:25:07.360
+cima 1, roo 1, 2,
+
+383
+00:25:07.360 --> 00:25:10.360
+y cima 2 para el cuadrado, y es terminar al cuadrado.
+
+384
+00:25:10.360 --> 00:25:16.860
+Esto lo que nos está describiendo es la forma y la orientación
+
+385
+00:25:16.860 --> 00:25:19.860
+de los datos que tenemos.
+
+386
+00:25:20.860 --> 00:25:22.860
+Cuando la matriz sigma,
+
+387
+00:25:22.860 --> 00:25:28.100
+cuando la matriz sigma,
+
+388
+00:25:28.100 --> 00:25:31.100
+es igual a la identidad,
+
+389
+00:25:31.100 --> 00:25:34.100
+1, 0, 0, 1,
+
+390
+00:25:34.100 --> 00:25:39.100
+entonces nuestros datos tienen la misma varianza
+
+391
+00:25:39.100 --> 00:25:45.820
+y no hay una correlación correlación.
+
+392
+00:25:45.820 --> 00:25:47.820
+Si dibujáramos nuestros datos,
+
+393
+00:25:47.820 --> 00:25:50.820
+nuestros datos quedarían como valores
+
+394
+00:25:50.820 --> 00:25:56.820
+que están ocurriendo a una misma distancia del centro
+
+395
+00:25:56.820 --> 00:26:00.820
+y que básicamente es con un circulo.
+
+396
+00:26:00.820 --> 00:26:02.820
+Toda la distancia está aquí,
+
+397
+00:26:02.820 --> 00:26:05.820
+es forma en un circulo perfecto,
+
+398
+00:26:05.820 --> 00:26:07.820
+es como el que dibujé, bueno,
+
+399
+00:26:07.820 --> 00:26:09.820
+más bonito, no tiene chiquotes,
+
+400
+00:26:09.820 --> 00:26:11.820
+parece un circulo,
+
+401
+00:26:11.820 --> 00:26:14.820
+ponga a pesar que eso es un circulo.
+
+402
+00:26:14.820 --> 00:26:17.820
+Creo que se puede dibujar circulos con esta cosa, ¿no?
+
+403
+00:26:17.820 --> 00:26:19.820
+No vas para dibujar algo,
+
+404
+00:26:19.820 --> 00:26:23.420
+se puede probá, ¿no?
+
+405
+00:26:23.420 --> 00:26:25.420
+La mítame,
+
+406
+00:26:25.420 --> 00:26:27.420
+porque queremos cómo cortar esto.
+
+407
+00:26:27.420 --> 00:26:29.420
+Podemos esos circulos, lo que lo más bonito,
+
+408
+00:26:29.420 --> 00:26:31.420
+significa que esto funciona como cien.
+
+409
+00:26:31.420 --> 00:26:33.420
+Como habíamos visto hace rato,
+
+410
+00:26:33.420 --> 00:26:38.560
+si tuvieramos que la sigma fuera
+
+411
+00:26:38.560 --> 00:26:43.770
+de que le pusieramos, por ejemplo,
+
+412
+00:26:43.770 --> 00:26:45.770
+2 y de que le pusieramos 1,
+
+413
+00:26:45.770 --> 00:26:47.770
+de que fuera 0, 0,
+
+414
+00:26:47.770 --> 00:26:51.770
+significa que la varianza a lo largo del eje 1
+
+415
+00:26:51.770 --> 00:26:54.770
+es 2 veces más grande que la varianza que leje 2.
+
+416
+00:26:54.770 --> 00:26:57.770
+Que significa que va a ser una disegución,
+
+417
+00:26:57.770 --> 00:26:59.770
+que va a ser así.
+
+418
+00:26:59.770 --> 00:27:01.770
+Bueno, le puse más de los veces,
+
+419
+00:27:01.770 --> 00:27:03.770
+vamos a pensar si esto de aquí es 1,
+
+420
+00:27:03.770 --> 00:27:05.770
+vamos a pensar que esos sería 2,
+
+421
+00:27:05.770 --> 00:27:09.770
+sería una distribución que pasaría,
+
+422
+00:27:09.770 --> 00:27:11.770
+otra vez lo dibuja de más,
+
+423
+00:27:11.770 --> 00:27:16.490
+ahora pues sí,
+
+424
+00:27:16.490 --> 00:27:19.490
+y los datos estarían distribuidos en esta región.
+
+425
+00:27:19.490 --> 00:27:26.940
+Si tenemos por otro lado,
+
+426
+00:27:27.940 --> 00:27:34.620
+una sigma que es igual a 1,
+
+427
+00:27:34.620 --> 00:27:36.620
+1, 1, 1, 1,
+
+428
+00:27:36.620 --> 00:27:38.620
+significa que la correlación es 1.
+
+429
+00:27:38.620 --> 00:27:40.620
+Bueno, más que no sea 1, 1, 1, 1,
+
+430
+00:27:40.620 --> 00:27:43.620
+porque si no lo he ocurrido esto,
+
+431
+00:27:43.620 --> 00:27:46.620
+vamos a pensar que sea 1, 2,
+
+432
+00:27:46.620 --> 00:27:48.620
+1, la viven a de hace rato,
+
+433
+00:27:48.620 --> 00:27:51.620
+vamos a poner que sea 2, 1,
+
+434
+00:27:51.620 --> 00:27:56.620
+y aquí que sea 1, 1, 1.
+
+435
+00:27:56.620 --> 00:27:58.620
+En este caso,
+
+436
+00:27:58.620 --> 00:28:00.620
+la distribución donde el eje,
+
+437
+00:28:00.620 --> 00:28:01.620
+el primer eje,
+
+438
+00:28:01.620 --> 00:28:03.620
+es dos veces más grande que el segundo eje,
+
+439
+00:28:03.620 --> 00:28:05.620
+y están correlacionados.
+
+440
+00:28:05.620 --> 00:28:07.620
+Eso de que están correlacionados,
+
+441
+00:28:07.620 --> 00:28:09.620
+implica lo siguiente,
+
+442
+00:28:09.620 --> 00:28:12.620
+implica que ahora nuestra distribución,
+
+443
+00:28:12.620 --> 00:28:15.620
+cuando el valor, un valor de datos crezca,
+
+444
+00:28:15.620 --> 00:28:17.620
+el otro valor de datos,
+
+445
+00:28:17.620 --> 00:28:18.620
+también va a que sea.
+
+446
+00:28:18.620 --> 00:28:21.620
+Que significa que va a ser una distribución,
+
+447
+00:28:21.620 --> 00:28:25.620
+que está orientada en esta dirección,
+
+448
+00:28:25.620 --> 00:28:32.280
+y que básicamente nos va a dar una elipse,
+
+449
+00:28:32.280 --> 00:28:33.280
+una elipsoide,
+
+450
+00:28:33.280 --> 00:28:35.280
+que tiene esta forma.
+
+451
+00:28:35.280 --> 00:28:42.180
+¿Qué pasaría cierto,
+
+452
+00:28:42.180 --> 00:28:45.180
+en vez de que fuera 1,
+
+453
+00:28:45.180 --> 00:28:50.180
+tuvieramos una que fuera igual a 2, 1,
+
+454
+00:28:50.180 --> 00:28:52.180
+1, 1,
+
+455
+00:28:52.180 --> 00:28:53.180
+menos 1.
+
+456
+00:28:53.180 --> 00:28:57.030
+Vamos a dibujar la de color verde.
+
+457
+00:28:57.030 --> 00:28:58.030
+¿Cómo creen que sería esta?
+
+458
+00:28:58.030 --> 00:29:00.030
+Escribelo en el chat,
+
+459
+00:29:00.030 --> 00:29:03.030
+o, ¿jabla en la vericia esto lo soy?
+
+460
+00:29:03.030 --> 00:29:06.030
+Si ven, si los hablan y no los digo,
+
+461
+00:29:06.030 --> 00:29:09.030
+seguimos otra buena otra manera.
+
+462
+00:29:09.030 --> 00:29:14.450
+¿Aguien?
+
+463
+00:29:14.450 --> 00:29:19.650
+¿Qué forma tendría esa?
+
+464
+00:29:19.650 --> 00:29:30.280
+Cuando x crece,
+
+465
+00:29:30.280 --> 00:29:32.280
+la y de crece.
+
+466
+00:29:32.280 --> 00:29:34.280
+Cuando leje 1 crece,
+
+467
+00:29:34.280 --> 00:29:36.280
+el eje 2 de crece.
+
+468
+00:29:36.280 --> 00:29:47.950
+Sí, será un elipsoide con correlacion agativa,
+
+469
+00:29:47.950 --> 00:29:49.950
+nos dice este refaio de la mador,
+
+470
+00:29:49.950 --> 00:29:54.950
+pero como crees como dibujarías esa correlacion,
+
+471
+00:29:54.950 --> 00:29:56.950
+¿cómo cuelce la orientación del elipso?
+
+472
+00:30:02.770 --> 00:30:10.560
+no sería similar pero como rotada 90 grados
+
+473
+00:30:10.560 --> 00:30:20.580
+sería un elirse que estaría rotada 9 de grados porque 9 no vea muy bien 90 grados en
+
+474
+00:30:20.580 --> 00:30:27.120
+qué dirección positivos o negativos no bueno, romantic grados no sirve 90 grados no esta
+
+475
+00:30:27.120 --> 00:30:32.840
+esta que tenemos aquí está rotada 45 grados
+
+476
+00:30:32.880 --> 00:30:38.800
+si estos de aquí fueran seros voy a ponerle aquí con un color diferente azul si estos de aquí fueran
+
+477
+00:30:38.800 --> 00:30:53.140
+001 esa sería una matriz de eso tendría una cosa que sería más o menos así sería un elirse
+
+478
+00:30:53.140 --> 00:30:58.340
+más o menos así estirada doble de ancho que doble de alto y acostada con al podemos que la
+
+479
+00:30:58.340 --> 00:31:03.420
+correlación es uno cuando van a x también van a y en este caso la correlación es de 40 y sin
+
+480
+00:31:03.420 --> 00:31:10.060
+curada rotadas 135 con el respecto al eje horizontal o menos 45 grados también este josec
+
+481
+00:31:10.060 --> 00:31:22.120
+lo dice rotada 135 con el respecto al eje horizontal sería una cosa como esta nos quedaría una elirse
+
+482
+00:31:22.120 --> 00:31:37.290
+que estaría rotada más o menos así que son 45 grados se dicen todas esas elirse que estoy
+
+483
+00:31:37.290 --> 00:31:44.890
+dibujando están dibujadas 100 centradas en el centro de la imagen en el centro en el su centro
+
+484
+00:31:44.890 --> 00:31:51.410
+ocurre en el centro del mar de los sumaco referencia y es porque conocarculamos la matriz de covarianza
+
+485
+00:31:51.410 --> 00:31:58.130
+siempre deseamos x menos mu ese x menos mu es básicamente mueve los datos al centro y luego
+
+486
+00:31:58.130 --> 00:32:04.330
+hace el completo entonces nos queda algo con este entonces le fijen lo que hace la correlación
+
+487
+00:32:04.330 --> 00:32:09.610
+de factorco relación que tenemos ahí nos dice cuál es el cuál es la relación que tanto crece
+
+488
+00:32:09.610 --> 00:32:23.020
+la x y la y la y eso nos define la orientación de nuestra matriz cuando tenemos
+
+489
+00:32:24.780 --> 00:32:29.780
+voy a tener unos datos que nos van a ser centrados maquíense que tenemos aquí
+
+490
+00:32:30.780 --> 00:32:36.580
+nuestro marco referencia y vamos a dibujar un conjunto de datos que tenemos aquí en el espacio
+
+491
+00:32:36.900 --> 00:33:00.140
+podemos pensar que esto cabrié en una llipse que tendríamos esto aquí la pregunta la otra parte
+
+492
+00:33:00.140 --> 00:33:08.670
+del elipse habíamos que esto que la sigma de esta matriz de covarianza sería igual a lo minónica
+
+493
+00:33:09.670 --> 00:33:22.070
+sigma 1 ro 1 2 sigma 1 sigma 2 este es el cuadrado por ro 1 2 sigma 1 sigma 2 y eso sería
+
+494
+00:33:22.070 --> 00:33:30.910
+sigma 2 al cuadrado y se decision lo que tenemos acá es que si proyectaramos todos sus datos al
+
+495
+00:33:30.910 --> 00:33:37.270
+eje x esta proyección de todos los datos o sea que le quitamos la segunda coordenada y los dibujaramos
+
+496
+00:33:37.270 --> 00:33:43.790
+esos datos aquí sobre el eje x os quedan que todos los datos aparecen y hay que ser que algunos
+
+497
+00:33:43.790 --> 00:33:55.520
+un poco encima de los pero básicamente en la proyección en x que tendríamos eso que tendríamos
+
+498
+00:33:55.520 --> 00:34:03.400
+aquí sería por eso diría con la varianza de u es la disterción de los datos en nos
+
+499
+00:34:03.400 --> 00:34:10.160
+tocamos la es como si fuera que hubiera una causiana esa es la discusión tiene una datos de causiana
+
+500
+00:34:10.160 --> 00:34:18.280
+y la revisión de esa causiana en x sería una cosa como esta y si la proyectaramos estos datos en
+
+501
+00:34:18.280 --> 00:34:32.020
+y esos datos estarían proyectadas acá entonces se fijan que esos datos que tenemos acá responderían
+
+502
+00:34:32.020 --> 00:34:40.940
+a una causiana un ídimensional que está proyectada acá y el centro de nuestro valor aquí es
+
+503
+00:34:40.940 --> 00:34:46.420
+hay un centro que ocurre aquí hay un centro que ocurre acá y que llegará a un centro el proyectado
+
+504
+00:34:46.420 --> 00:34:55.590
+en x y esto lo proyectamos en y es básicamente el mismo y este espacio que tenemos acá sería
+
+505
+00:34:55.590 --> 00:35:02.550
+las sigmas corregionaria las sigmas no es que esa región miras x os esta es la como se dice esta
+
+506
+00:35:02.550 --> 00:35:08.670
+gráfica de hecho está medio más no me gusta que no me gustere extra quedaban con esa idea porque
+
+507
+00:35:09.630 --> 00:35:25.270
+tan tan tan tito porque no es que esta región mida sea el sigmas cuadrado sino que la dispersión
+
+508
+00:35:25.270 --> 00:35:34.920
+que estamos miniendo aquí o sea que tan espero que estamos datos corresponde a corresponde a esto
+
+509
+00:35:34.920 --> 00:35:42.640
+o sea la dispersión de esta de esta proyectana aquí que tenemos sería es que los preguntas siempre
+
+510
+00:35:42.640 --> 00:35:48.920
+es el mismo centro siempre en cuando calculamos esto de Rodrigo que me descubre el mar de la mano es
+
+511
+00:35:48.920 --> 00:35:55.220
+la pregunta que tienes la de siempre es el mismo centro si o sea ese centro rojo que tenemos aquí
+
+512
+00:35:55.220 --> 00:36:01.780
+el proyectarlo para abajo va a ser la proyección de la como coordenada x del centro se han
+
+513
+00:36:01.780 --> 00:36:08.260
+fritado en aquí lo coordenada uno de la coordenada uno de ese lo se han fritando aquí y acá la ponemos
+
+514
+00:36:12.660 --> 00:36:21.990
+no sé si era tu pregunta y no sé si la respondí Rodrigo para mí también lo segundo
+
+515
+00:36:29.300 --> 00:37:07.110
+a alguien tú permite mi segundo Rodrigo se me escuchas ok perfecto entonces pero que sigue
+
+516
+00:37:07.110 --> 00:37:11.990
+respondiendo pregunta ya no me fijé si todo se movió aquí de una manera extraño
+
+517
+00:37:13.670 --> 00:37:28.550
+permitan ahí y esta bien esto básicamente es el idea la matriz de covarianza lo que hace es que nos
+
+518
+00:37:28.550 --> 00:37:33.750
+describe esto toda la región es que tiene que irisantes a esta matriz de covar a centro de esta
+
+519
+00:37:33.750 --> 00:37:41.910
+matriz de covarianza el centro de los datos va a tener la forma de un elirse y de hecho es
+
+520
+00:37:41.910 --> 00:37:46.870
+curioso porque de hecho este coceín de aquí se parece mucho a la ecuación de un elirse,
+
+521
+00:37:46.870 --> 00:37:50.950
+pensemos en la ecuación de un elirse, esta ecuación de el elirse esta ecuación de un elirse
+
+522
+00:37:50.950 --> 00:38:03.190
+se entra en el centro sería x cuadrada entre a cuadrada más y cuadrada entre v cuadrada es igual
+
+523
+00:38:03.910 --> 00:38:10.470
+si si buscamos esto podamos sumar esas dos cosas pues pasamos los los cuestiones de un lado para
+
+524
+00:38:10.470 --> 00:38:21.190
+otro y esto es igual escribir v por x cuadrada más a de cuadrada por x cuadrada más a cuadrada por
+
+525
+00:38:21.190 --> 00:38:29.150
+quien cuadrada es igual a cuadrada menos por b cuadrada perdón y esto no puede quedar como b
+
+526
+00:38:29.150 --> 00:38:38.030
+cuadrada por x cuadrada más a cuadrada por y cuadrada menos a cuadrada por b cuadrada es igual a
+
+527
+00:38:38.030 --> 00:38:48.780
+cero y este coceín se puede componer si lo ponemos en una forma matricial se puede componer en una
+
+528
+00:38:48.780 --> 00:39:08.020
+matriz que tiene la forma x como y como cuadrada de cuadrada y las partes que están fuera del cuadrado
+
+529
+00:39:11.140 --> 00:39:15.540
+las podríamos ponerla sacado, cuán chiste este acercó es que pueden poner una matriz
+
+530
+00:39:15.540 --> 00:39:19.820
+esa matriz a un elirse pero no quiero meter el más inventario esto no o sea esta forma de un
+
+531
+00:39:20.340 --> 00:39:25.260
+loco se los traigo, no quiero saber lo aquí, pero precisamente de esta situación vamos a
+
+532
+00:39:25.260 --> 00:39:31.180
+escribir la ecuación de el elirse la podemos escribir con ecuación simétrica que tiene a
+
+533
+00:39:31.180 --> 00:39:42.500
+veces una matriz simétrica como esta, todas las cónicas, las círculos, los elipses, las parábolas
+
+534
+00:39:42.500 --> 00:39:47.180
+en dos dimensiones se pueden escribir con una matriz como estas, cuando tenemos más dimensiones
+
+535
+00:39:47.900 --> 00:39:53.980
+lo que va a pasar si tenemos una de tres por tres significa que nuestra matriz de covarianza va a
+
+536
+00:39:53.980 --> 00:40:01.860
+ser una cosa donde tengamos aquí sigma 1 al cuadrado y luego sigma 2 al cuadrado y luego muchos
+
+537
+00:40:01.860 --> 00:40:12.380
+muchos hasta sigma en el cuadrado, aquí tenemos rho 1 2 por sigma 1 sigma 2 y aquí tendríamos rho 1 2 por
+
+538
+00:40:12.380 --> 00:40:30.100
+sigma 1 sigma 2 y aquí tendríamos rho sería 1 3 por sigma 1 sigma 3 y aquí también sería
+
+539
+00:40:30.100 --> 00:40:41.640
+rho 1 3 por sigma 1 sigma 3 y así sucesivamente, hasta que hace último regla tendríamos rho 1 n por
+
+540
+00:40:41.640 --> 00:40:57.840
+sigma 1 sigma n y así sucesivamente hasta que dé una matriz simétrica no n por sigma 1 sigma n y entonces
+
+541
+00:40:57.840 --> 00:41:04.560
+en múltiples dimensiones eso nos define el elipses en múltiples dimensiones y el elipses son lo que es la
+
+542
+00:41:04.560 --> 00:41:12.120
+forma de los datos, vamos a ver las láminas donde quizás vamos a ver eso un poquito con van a
+
+543
+00:41:12.120 --> 00:41:20.040
+ver unos dibujos mejores hechos que los que hablan, entonces vamos a pasar las láminas, lo que vamos a
+
+544
+00:41:20.040 --> 00:41:24.080
+ver ahorita vamos a continuar con la agenda de la sesión que me habría explicado el mar de
+
+545
+00:41:24.080 --> 00:41:30.040
+covarianza porque es importante pero ya ahorita vamos a seguirnos con las láminas, tenemos primero que
+
+546
+00:41:30.040 --> 00:41:36.840
+en la agenda de las de las de las sesiones que vamos a ver el disponipamiento probabilístico y
+
+547
+00:41:36.840 --> 00:41:43.200
+asignaciones suaves vamos a explicar el algoritmo de esperanza, maximización, expectation, maximización
+
+548
+00:41:43.200 --> 00:41:50.240
+en ese inglés, expectation es la esperanza y maximización es que queremos maximizar la
+
+549
+00:41:50.240 --> 00:41:54.680
+aparación de las que se lo habramos hablar de tipos de matriz de covarianza, eso de tipos de
+
+550
+00:41:54.680 --> 00:42:02.160
+matriz de covarianza es una civilificación que se utiliza para ese seqtlen, más relacionado con
+
+551
+00:42:02.160 --> 00:42:08.440
+el software que estamos utilizando no es necesariamente el esténismo, tienen que ver con el, con
+
+552
+00:42:08.440 --> 00:42:12.840
+cada varios tipos de matriz de covarianza, bueno, sí, varios tipos, pero no es muy relevante para
+
+553
+00:42:12.840 --> 00:42:18.640
+otras cosas, es más que nada, con la forma que usamos el algoritmo, tenemos un pario de dos
+
+554
+00:42:18.640 --> 00:42:24.080
+modelos de selección para que podemos utilizar para utilizar este algoritmo y por último tenemos
+
+555
+00:42:24.080 --> 00:42:30.000
+el laboratorio que es como lo mismo que hicimos las siones anteriores, primero vimos que medios,
+
+556
+00:42:30.000 --> 00:42:39.000
+la sesión anterior vimos con la com noticia o agrupación de datos y ahora vamos a ver mezcla de
+
+557
+00:42:39.000 --> 00:42:47.260
+nueve de los dos diarios, en la agrupamiento probabilístico, tenemos aquí dos funciones, dos
+
+558
+00:42:47.260 --> 00:42:54.300
+los mismos datos agrupados por dos suces, la que está en izquierda tenemos los datos que se agruparon
+
+559
+00:42:54.300 --> 00:43:02.020
+utilizando el algoritmo de camédias, si se fijan únicamente hay una x en el centro de
+
+560
+00:43:02.020 --> 00:43:09.180
+cada cúmulo y ese x es el promedio y que se suma aquí, se suma que todos estos datos son
+
+561
+00:43:09.180 --> 00:43:20.890
+datos s, si no hay dos palabras, lo que tenemos ahí, o sea algo como esto, tenemos una distribución de
+
+562
+00:43:20.890 --> 00:43:31.770
+puntos que quizás forman una x así, tenemos otros datos de puntos que quizás están distribuidos de
+
+563
+00:43:31.770 --> 00:43:40.860
+esa manera así y tenemos otro conjunto de puntos que en los amarillos no se muy bien más,
+
+564
+00:43:40.860 --> 00:43:48.420
+no con rosa, que tiene una distribución así es conjo y estamos asumiendo que este conjunto
+
+565
+00:43:48.420 --> 00:43:56.420
+de puntos es una gase, conozamos camédios, tengo que pasar camédios en el modelo de cada conjunto de datos
+
+566
+00:43:56.420 --> 00:44:03.900
+como un promedio, entonces que va a pasar que cada conjunto de datos que está aquí va a ser un
+
+567
+00:44:03.900 --> 00:44:16.160
+promedio, como está en el ejemplo que vimos allá, permitanme un segundo, voy a coquear eso,
+
+568
+00:44:16.160 --> 00:44:42.360
+hay que irse, vamos a dejarlo así mejor y en un momento en el momento de esta manera,
+
+569
+00:44:43.080 --> 00:45:01.400
+hay que irse, aquí tenemos el mismo dato, entonces el caso que teníamos acá, de arriba son los datos
+
+570
+00:45:01.400 --> 00:45:07.240
+que nosotros tenemos, pero en el caso que tenemos acá es que esos datos de aquí que pretenden cien
+
+571
+00:45:07.240 --> 00:45:12.240
+al azul pero clasificados como, ya lo que pasa que hacemos cuando camédios, camédios dice bueno,
+
+572
+00:45:12.240 --> 00:45:17.880
+no se es el centro y como su distancia glidiana, los lugares que son equilistantes, un instancia glidiana,
+
+573
+00:45:17.880 --> 00:45:29.840
+todo en esa forma, entonces estamos ajustando datos que tienen forma de un elirse, que son una,
+
+574
+00:45:29.840 --> 00:45:35.320
+o que tienen una variación más importante como si fueran que pretenden cien al nascos a una esfera
+
+575
+00:45:35.320 --> 00:45:41.400
+cercana, en vez de pretender cien al sobresteak, es una curva como una elirse, los utilizamos una
+
+576
+00:45:41.400 --> 00:45:46.280
+que aparece en una esfera, lo que hace la lisa de enba, lo que hacemos con, como delamos como una
+
+577
+00:45:46.280 --> 00:45:53.960
+gauciana multidimensional es que la medición, la la la usar a la matriz de covarianza nos permite
+
+578
+00:45:53.960 --> 00:46:01.920
+de una mejor manera ajustar el modelo a los datos y, huelga, está dicho, es que en el segundo caso,
+
+579
+00:46:01.920 --> 00:46:11.160
+en el caso de la mezcla de gaucianas, que es, que es que tenemos acá la metrica, si queramos la
+
+580
+00:46:11.160 --> 00:46:16.800
+metrica dentro de este modelo, es una metrica que es una metrica usando la distancia de
+
+581
+00:46:16.800 --> 00:46:21.840
+el majano, que es su distancia de majano a los puntos que pretende que están en la que están en
+
+582
+00:46:21.840 --> 00:46:27.680
+la misma curva de nivel o a la misma en este elirse, son equilistantes aunque aquí parece que están
+
+583
+00:46:27.680 --> 00:46:34.440
+más lejos que otros, y entonces el ajuste a los datos que tenemos en ese conjunto es mucho mejor
+
+584
+00:46:34.440 --> 00:46:39.320
+que el ajuste a los datos que tenemos en este punto, que asesume que todos los puntos que
+
+585
+00:46:39.320 --> 00:46:45.960
+no de los esféricos, como un círculo, y exceso que el, al modelar con una gauciana, con una
+
+586
+00:46:45.960 --> 00:46:55.760
+discusión gauciana, los datos ajustan mejor a nuestros datos, la mezcla de gaucianas aprende
+
+587
+00:46:55.760 --> 00:47:00.600
+la forma de cada grupo, estos son las cips, también aquí hay una cosa que hay que tener mucho cuidado
+
+588
+00:47:00.600 --> 00:47:06.320
+porque nuestros datos puede ser que no sean elirse, puede ser que sean una forma completamente
+
+589
+00:47:06.320 --> 00:47:13.360
+diferente, como las erraduras encontradas que vimos de clase pasada, pero de cierto modo te da
+
+590
+00:47:13.360 --> 00:47:18.620
+más flexibilidad si el modelar los datos como elipse, porque te permite modelar cosas
+
+591
+00:47:18.620 --> 00:47:23.480
+estiradas, y así, entonces puede que una clase eventualmente la modelamos como un junto
+
+592
+00:47:23.480 --> 00:47:29.360
+impedado por pedazos de varios otros modelos, una jerarquización de modelos, que son muy bien
+
+593
+00:47:29.360 --> 00:47:36.360
+con el método de como se llama agrupamiento, pero nada más, entonces la idea está en que
+
+594
+00:47:36.360 --> 00:47:42.880
+las gaucianas, con los modelamos gaucianas en vez de hacer asferas de ser secridiana, usamos
+
+595
+00:47:42.880 --> 00:47:47.080
+uno de los gaucianos y el modelo gauciano, asumimos que las distancias son como las
+
+596
+00:47:47.080 --> 00:47:53.360
+erraduras de majana, y los datos ajustan a comprar mi bien. La otra diferencia importante
+
+597
+00:47:53.360 --> 00:48:02.360
+que tenemos en ese método de canedios es que en canedios cada elemento que tenía
+
+598
+00:48:02.360 --> 00:48:07.520
+cada dato que teníamos lo asignamos en el clases, este dato pertenece a la clase 1, este
+
+599
+00:48:07.520 --> 00:48:13.120
+otro dato pertenece a la clase 2, y así cada uno de esos casos pertenecía una clase
+
+600
+00:48:13.120 --> 00:48:18.680
+empatadora. Como aquí tenemos modelos probabilisticos, lo que realmente estamos calculando
+
+601
+00:48:18.680 --> 00:48:23.640
+ya no es una permanencia dura, sino que estamos diciendo que nuestro dato de aquí tiene
+
+602
+00:48:23.640 --> 00:48:32.680
+un 70% de pertenecer, tiene un punto 7% de pertenecer a la clase verde, tienen punto
+
+603
+00:48:32.680 --> 00:48:41.360
+28% de pertenecer a la clase naranja y tiene un 0,02% de pertenecer a la clase azul.
+
+604
+00:48:41.360 --> 00:48:46.440
+Entonces la suma de las probabilidades por las cae camiembros que tenemos en la clase,
+
+605
+00:48:46.440 --> 00:48:51.600
+eventualmente nos va a dar uno siempre la probabilidad de cada punto, lo que calculamos para cada
+
+606
+00:48:51.600 --> 00:48:56.000
+punto es cuere de probabilidad de que pertenezca a cada una de las clases siguientes.
+
+607
+00:48:56.000 --> 00:49:04.640
+Entonces si tenemos un dato, en canedios tenemos un dato que estaba a la misma distancia de
+
+608
+00:49:04.640 --> 00:49:08.760
+dos clases, pues realmente podría quedar en una o podría quedar en otra, pero eso no
+
+609
+00:49:08.760 --> 00:49:12.600
+es una cosa que no quedaba registrado, que podría ser la pertenencia, podría ser
+
+610
+00:49:12.600 --> 00:49:14.960
+igualmente probable en un caso o en otro.
+
+611
+00:49:14.960 --> 00:49:24.280
+En hace caso como lo que calculamos son como si se son probabilidades, puede quedar que
+
+612
+00:49:24.280 --> 00:49:28.080
+un dato tenemos más información, no hacemos buena esa data está en la frontera entre
+
+613
+00:49:28.080 --> 00:49:32.760
+dos distribuciones y podremos ignorarlo o podremos ser algo con él.
+
+614
+00:49:32.760 --> 00:49:38.560
+Estoy viendo la pregunta que hace este Enrique Perez, creo que si lo mencioné, pero la
+
+615
+00:49:38.560 --> 00:49:42.380
+vez que ha usado la de Gauciana utilizamos el tránsito en más ramal sinternamente,
+
+616
+00:49:42.380 --> 00:49:47.320
+estrictamente si no, ahora te lo explico, ahora te vamos a ver por qué.
+
+617
+00:49:47.320 --> 00:49:50.880
+Si es como que la utiliza de internamente, de hecho lo ha suberrita en las láminas, pero
+
+618
+00:49:50.880 --> 00:49:53.280
+vamos a explicar un poquito cómo es que se hace eso.
+
+619
+00:49:53.280 --> 00:49:58.300
+Lo que pasa es que cuando tienes una resolución Gauciana y quieres ser ese tipo de cosas
+
+620
+00:49:58.300 --> 00:50:03.400
+de calcular la esperanza, lo que se utiliza es una estimadora de máxima verosimilitud
+
+621
+00:50:03.400 --> 00:50:10.400
+en ese caso, es el logarismo de una gauciana y el logarismo de una gauciana es la distancia
+
+622
+00:50:10.400 --> 00:50:12.400
+más a la novice normalizada.
+
+623
+00:50:12.400 --> 00:50:19.120
+Pero sí, así, pero no se habla así, creo que aquí no lo mencionan en las láminas,
+
+624
+00:50:19.120 --> 00:50:23.560
+no se menciona que son explícidamente de la semaja novice.
+
+625
+00:50:23.560 --> 00:50:31.000
+Entonces, quedó claro a tu pregunta Enrique, se le fue unito pregunta, ¿cómo se vamos
+
+626
+00:50:31.000 --> 00:50:35.340
+a explorar un poquito más de esto, un poquito más adelante?
+
+627
+00:50:35.340 --> 00:50:39.860
+Bien, seguimos los supuestos y prítitos de camédias, es que los grupos enesfericos,
+
+628
+00:50:39.860 --> 00:50:46.660
+eso es distancia clidiana, todos los puntos que son equilistantes al centro de la clase
+
+629
+00:50:46.660 --> 00:50:51.500
+forman una sera o círculos, si son dos dimensiones, una sera, si son tres dimensiones,
+
+630
+00:50:51.500 --> 00:50:56.420
+una sera y percera en ene dimensiones.
+
+631
+00:50:56.420 --> 00:51:00.340
+Los grupos de los tamaños, la varianza estimular, hace unos que la sera no hay varianza,
+
+632
+00:51:00.340 --> 00:51:04.340
+no hay una distribución de varianza estimular y las inaciones dura.
+
+633
+00:51:04.340 --> 00:51:08.340
+Cada punto pertenece a un solo grupo, aunque se en la frontera.
+
+634
+00:51:08.340 --> 00:51:11.340
+Qué es lo que fue la diferencia con la mezcla de gauceanas?
+
+635
+00:51:11.340 --> 00:51:15.340
+Cada grupo tiene su propia comérea, y los solicas con cualquier orientación.
+
+636
+00:51:15.340 --> 00:51:20.340
+Cada grupo tiene su propio peso, grupos de tamaños pueden ver grupos pequeños,
+
+637
+00:51:20.340 --> 00:51:24.020
+pueden ver grupos grandes, o sea, la varianza puede ser variada entre grupos y las
+
+638
+00:51:24.020 --> 00:51:30.020
+inaciones suave, no se asina una pertenencia dura de un dato a una clase,
+
+639
+00:51:30.020 --> 00:51:35.020
+sino que se asina una probabilidad, probabilidad de que pertenezca un grupo o a otro,
+
+640
+00:51:35.020 --> 00:51:37.020
+a una clase o a otra.
+
+641
+00:51:37.020 --> 00:51:41.020
+Eventualmente, este modelo de densidad que se calcula, porque se estimase,
+
+642
+00:51:41.020 --> 00:51:47.020
+se encuentra una cual es el modelo de densidad de la distribución,
+
+643
+00:51:47.020 --> 00:51:51.020
+nos puede servir para detectar en normalías que es algo que vamos a ver en la unidad tres.
+
+644
+00:51:51.020 --> 00:51:58.610
+Aquí nos habla de la formula que escribi yo hace ratito,
+
+645
+00:51:58.610 --> 00:52:06.080
+creo que no me equivoqué, no está bien, la distribución de x dado,
+
+646
+00:52:06.080 --> 00:52:10.080
+aquí le pone el nío y sigma y la propiedad x barra, pero es lo mismo,
+
+647
+00:52:10.080 --> 00:52:15.080
+la más cambiada la notación, y aquí tenemos una distribución esferica,
+
+648
+00:52:15.080 --> 00:52:19.080
+que es básicamente cuando la martiriclovarianza es una martiriciebona,
+
+649
+00:52:19.080 --> 00:52:23.080
+y las firmas son iguales todos.
+
+650
+00:52:24.080 --> 00:52:29.080
+Una martiriciebona es cuando los elementos afuera de la diagonal son igual a cero,
+
+651
+00:52:29.080 --> 00:52:32.080
+es una correlación, con la correlación de igual a cero,
+
+652
+00:52:32.080 --> 00:52:35.080
+pero los valores en la diagonal pueden ser diferentes,
+
+653
+00:52:35.080 --> 00:52:41.080
+cuando el caso que teníamos dos para x uno para y el y hace rapo, pues aquí está.
+
+654
+00:52:41.080 --> 00:52:47.080
+Y una completa puede que se que tenga que los valores en la diagonal pueden ser diferentes
+
+655
+00:52:47.080 --> 00:52:51.080
+y los elementos fuera de la diagonal son diferentes de cero,
+
+656
+00:52:51.080 --> 00:52:54.080
+y eso es un valor diferente de cero, como tiene un componente de correlación,
+
+657
+00:52:54.080 --> 00:52:58.080
+van a unificar la orientación de los datos.
+
+658
+00:52:58.080 --> 00:53:03.080
+Las curvas del nivel son delipses, los ejes son los vectores propios,
+
+659
+00:53:03.080 --> 00:53:06.080
+que solo vamos a hacer adelante cuando veamos pesea,
+
+660
+00:53:06.080 --> 00:53:10.080
+los vectores propios son los ejem vectores y ejem vectores de la martiriciebona
+
+661
+00:53:10.080 --> 00:53:14.080
+y su largo esferpocional al raíz de los valores propios.
+
+662
+00:53:14.080 --> 00:53:18.080
+También eso tiene que vamos a ver mucho más detalle cuando veamos
+
+663
+00:53:18.080 --> 00:53:21.080
+qué es lo que les da en el año de los oscurate,
+
+664
+00:53:21.080 --> 00:53:24.080
+o si quieres ver, o si quieres ver.
+
+665
+00:53:24.080 --> 00:53:29.080
+Aquí no tiene que ver que no hay nada, sino como ya os he visto.
+
+666
+00:53:29.080 --> 00:53:32.840
+Es como si nos vamos a ver, pero lo que haría,
+
+667
+00:53:32.840 --> 00:53:36.840
+es como si fuera de los grupos que los los hayan presionado肉.
+
+668
+00:53:36.840 --> 00:53:38.280
+Tieno un mismo valor deferente,
+
+669
+00:53:38.280 --> 00:53:42.840
+lo que digan, lo que prensa es que los nuevos en el validation de los valores
+
+670
+00:53:42.840 --> 00:53:45.840
+lo tienen en el ejemplo que tiene que ver.
+
+671
+00:53:45.840 --> 00:53:51.320
+elegimos un componente, el set de 1k, por eso que tenemos k clases,
+
+672
+00:53:51.320 --> 00:53:58.120
+entonces elegimos una set en particular y que tengo una probabilidad, la p es la probabilidad de una clase,
+
+673
+00:53:58.120 --> 00:54:04.840
+llamamos p de k. Se genera un valor que pertenezca,
+
+674
+00:54:04.840 --> 00:54:10.600
+es cuantro un valor x que pertenezca a esa estiguisa en probabilidad con mi uz y sin más z,
+
+675
+00:54:11.160 --> 00:54:21.250
+¿qué pasó? ¿qué pasa cuando dos nubes encuentran? Pues puede pasar de que haya puntos que sean cuando se encuentran,
+
+676
+00:54:21.250 --> 00:54:32.650
+cuando hay una intersección, podría de perder de la forma, pero si dos curvas de nivel de dos matrices sin
+
+677
+00:54:32.650 --> 00:54:37.090
+intersectan, puede ser que depende de la forma. Para intermino,
+
+678
+00:54:37.090 --> 00:54:41.770
+exesfera únicamente distancia en la nobis, si sería una cosa así,
+
+679
+00:54:41.770 --> 00:54:47.130
+si dos pertenecen a la misma nivel, sería diferente, pero contemos múltiples clases,
+
+680
+00:54:47.130 --> 00:54:51.930
+puede ser que cada una de las clases de forma de manera diferente del espacio,
+
+681
+00:54:51.930 --> 00:54:57.570
+sino la analogía que les decía que era como una de formación del espacio, que hacía la masa,
+
+682
+00:54:57.570 --> 00:55:03.330
+que hacía este, pasaron nubes cuando, sin inspiró para hacer eso, decía que su idea era que cada
+
+683
+00:55:03.330 --> 00:55:12.330
+distribución o cada conjunto de datos modificaba el espacio metrico. En este caso, lo que pasa
+
+684
+00:55:12.330 --> 00:55:17.450
+cuando se encuentran si dos segundos que pueden estar en la frontera, que son inquisentes,
+
+685
+00:55:17.450 --> 00:55:22.930
+entre dos distribuciones, y en ese caso, de domínvo, si fuera una causa, si hay dos que estar en la
+
+686
+00:55:22.930 --> 00:55:29.090
+gaseana, pues va a significar que van a tener una probabilidad de 0.5 de una o 5.0 de la otra.
+
+687
+00:55:29.650 --> 00:55:35.130
+Si dos, si tenemos un dato que se encuentra su probabilidad de pertenecer una clase 0.5 y de
+
+688
+00:55:35.130 --> 00:55:45.360
+pertenecer otra clase 0.5, pues es equilistante y no sabemos a cuán pertenez, sería como, bueno, aquí,
+
+689
+00:55:45.360 --> 00:55:51.080
+que va muy serio en mi dibujo, quizás no podemos ver mejor en la ilustración que tenemos en la
+
+690
+00:55:51.080 --> 00:55:59.360
+laminaca. En este caso, por ejemplo, aquí tenemos este lince, vamos a poner que este lince
+
+691
+00:55:59.360 --> 00:56:07.440
+punteada en la que ahorro vea a la figura de naranja, es una distancia y vamos a poner que
+
+692
+00:56:07.440 --> 00:56:11.600
+este lince punteada es la misma distancia con la expector de esta distribución. Entonces,
+
+693
+00:56:11.600 --> 00:56:19.200
+es un punto que caiga la intersección de estas dos, va a ser, ¿cómo se dice? va a ser equilistante y
+
+694
+00:56:19.200 --> 00:56:23.360
+va a tener la probabilidad de 0.5, bueno, va a haber un cachito que va a estar corresponde a
+
+695
+00:56:23.360 --> 00:56:29.320
+esta, pero si fuera un licimiento de distribuciones, un punto que caiga en este punto, o en este
+
+696
+00:56:29.320 --> 00:56:35.840
+punto, tendría exactamente una distribucia, una probabilidad de 0.5. Si estuvieron poquito más adentro,
+
+697
+00:56:35.840 --> 00:56:39.480
+tendría mayor probabilidad de pertenecer a la X, si estuvieron poquito más afuera,
+
+698
+00:56:39.480 --> 00:56:43.080
+tendría más probabilidad de pertenecer a la naranja, si estuvieron poquito más afuera,
+
+699
+00:56:43.080 --> 00:56:54.320
+pertenecería a la verde, pero si cae en este punto o en este punto, la probabilidad es igual,
+
+700
+00:56:54.320 --> 00:56:59.280
+por que intersección, asumiendo que esta es el ni punteada y esa es el ni punteada,
+
+701
+00:56:59.280 --> 00:57:03.720
+representa la misma probabilidad con la expector de naranja y con la expector a la verde.
+
+702
+00:57:03.720 --> 00:57:17.150
+Exactamente, va a ser la más cercana con la expector a su distancia y es un detalle que vamos
+
+703
+00:57:17.150 --> 00:57:21.990
+sobre esta masa adelante, porque eso es su distancia y es que cada siempre, cuando calculamos la
+
+704
+00:57:21.990 --> 00:57:28.270
+sancia en más ara novis, no es entre puntos, es entre un punto y un cumulo y un tren punto y otro
+
+705
+00:57:28.270 --> 00:57:35.190
+cumulo. Y claro a quién, como tiene matriz de cooperidad de diferencia, cada uno mide su distancia
+
+706
+00:57:35.190 --> 00:57:40.590
+de manera independiente. Ahora, vamos a ver cómo se lo suele ver. Vamos a ver porque la distancia
+
+707
+00:57:40.590 --> 00:57:44.630
+en más ara novis, si queremos modalar eso como distancias, la pura distancia en más ara novis
+
+708
+00:57:44.630 --> 00:57:50.830
+no nos va a servir y tenemos una cosa que lo dice en más ara no, una cosa que lo dice en
+
+709
+00:57:50.830 --> 00:57:56.350
+más ara novis normalizada, que casi nadie usa en la literatura, pero bueno, voy a continuar
+
+710
+00:57:56.350 --> 00:58:02.150
+Rodrigo. La pregunta de Andrés, ¿qué pasa? Si un punto tiene la probabilidad de tener
+
+711
+00:58:02.150 --> 00:58:06.950
+nada más de una clase, pues básicamente es que no sabes a cuál pertenece, pues ignorarlo,
+
+712
+00:58:06.950 --> 00:58:14.610
+pues decir que pertenece una, porque tenés la otra y nada más. El segundo dibujo anterior
+
+713
+00:58:14.610 --> 00:58:19.770
+de la forma, pues básicamente es que pertenezcan, que estén en la misma, la forma, o sea,
+
+714
+00:58:19.770 --> 00:58:24.970
+esas elizas que se dibujan en las gráficas son los puntos que son equilistantes a la clase.
+
+715
+00:58:24.970 --> 00:58:32.090
+Entonces, a la forma y ¿qué tan lejos se encuentren de la foto? No, iban esos puntos, esos
+
+716
+00:58:32.090 --> 00:58:35.490
+puntos que tienen la probabilidad de tener sea más de una clase, no tienen un punto
+
+717
+00:58:35.490 --> 00:58:39.970
+atípico, es un punto en el cual tenemos el certidumbre y no sabemos. Un punto atípico,
+
+718
+00:58:39.970 --> 00:58:44.010
+sean los puntos que están muy lejos de cualquier probabilidad, como este punto,
+
+719
+00:58:44.010 --> 00:58:50.010
+nada, en la baja que está aquí, que no parece que no partenese al núcleo que está aquí,
+
+720
+00:58:50.010 --> 00:58:54.250
+o que esas alguno de estos que están aquí perdidos son puntos que son atípicos.
+
+721
+00:58:54.250 --> 00:58:59.890
+Los puntos atípicos son puntos que no, que, al quizás, los asignamos a una clase,
+
+722
+00:58:59.890 --> 00:59:09.760
+pero no son muy representativos de la clase. Pero, pregunta Miguel, ¿qué ha ya
+
+723
+00:59:09.760 --> 00:59:16.120
+dos marcas tal forma que una X y Y, que pueden incluir, pertenecen a ambas clases,
+
+724
+00:59:16.120 --> 00:59:21.680
+no que pertenecen a ambas clases, no tienen que pertenecen a una clase o pertenecen,
+
+725
+00:59:21.680 --> 00:59:26.800
+es igualmente probable que pertenecen a una o que pertenecen a la otra, pero no se considera
+
+726
+00:59:26.800 --> 00:59:29.920
+el caso de que pueden pertenecen a ambas clases.
+
+727
+00:59:29.920 --> 00:59:42.340
+¿Más bien? No pertenecen a ninguna de las dos, sino que quedan en el punto mérvino.
+
+728
+00:59:42.340 --> 00:59:47.020
+Hay algunas, hay unas formas de ser este tipo de cosas que se utiliza mucho de soft computing,
+
+729
+00:59:47.020 --> 00:59:53.340
+de otras métricas, donde sí se consideren esos casos de que una cosa pertenezca a dos veces
+
+730
+00:59:53.340 --> 00:59:59.980
+o no pertenezca el caso de ese caso es sincero y doble, ahí es lo de modelos.
+
+731
+01:00:00.000 --> 01:00:05.360
+probabilísquico si no tiene otra fórum, yo no va a enterme con eso, donde si tiene mucho sentido
+
+732
+01:00:05.360 --> 01:00:10.720
+la pregunta que hace Miguel, pero en este caso no es tanto eso, en este caso si dos puntos
+
+733
+01:00:10.720 --> 01:00:16.120
+están equilistantes decimos que si es probabilidad y solo dos hay dos clases decimos que su
+
+734
+01:00:16.120 --> 01:00:19.480
+probabilidad es igual y puede obtener cualquiera de los dos.
+
+735
+01:00:19.480 --> 01:00:27.560
+Es muy curioso porque y eso es un ejercicio que se da una vez, cuando nosotros dibujamos,
+
+736
+01:00:27.560 --> 01:00:37.560
+que nosotros calculamos funciones de distribuciones de más aranoves y calculamos las fronteras,
+
+737
+01:00:37.560 --> 01:00:44.040
+que esos interesantes lo veamos rápidamente acá, puede pasar a esa dibujar.
+
+738
+01:00:44.040 --> 01:00:55.040
+Cuando tenemos dos distribuciones, vamos a expresar que tenemos aquí una distribución de color
+
+739
+01:00:55.040 --> 01:01:07.730
+rojo y tenemos otra distribución de color naranja que va a estar acá.
+
+740
+01:01:07.730 --> 01:01:29.220
+Son dos distribuciones, cada una tiene un centro que es el valor promedio de los valores y tenemos
+
+741
+01:01:29.220 --> 01:01:34.500
+su matriz de covarianza, que es la matriz de covarianza, modela la sora.
+
+742
+01:01:34.500 --> 01:01:40.100
+No vamos a pensar que esta es una distancia de uno de ese centro y vamos a pensar que en este
+
+743
+01:01:40.100 --> 01:01:44.900
+caso este es una distancia de uno de este centro.
+
+744
+01:01:44.900 --> 01:01:51.820
+Conteníamos camedios y teníamos una clase que estaba aquí, tenemos una clase roja por
+
+745
+01:01:51.820 --> 01:01:57.780
+ejemplo, una clase roja que estaba aquí, puede dibujar una línea de visoria aquí nada más,
+
+746
+01:01:57.780 --> 01:02:05.300
+tenemos una clase roja aquí y teníamos una clase naranja acá, tenemos una clase verde
+
+747
+01:02:05.300 --> 01:02:14.300
+acá, de esos camedios, que medias, siempre me regañan porque digo camedios y escamedias.
+
+748
+01:02:14.300 --> 01:02:18.940
+Habíamos hecho que tenemos tres clases por esto, al dividir el espacio y decimos bueno,
+
+749
+01:02:18.940 --> 01:02:23.300
+este entre este y este hay un punto intermedio que está aquí y eso nos va a dar una línea
+
+750
+01:02:23.300 --> 01:02:24.300
+que divide esto entonces.
+
+751
+01:02:24.300 --> 01:02:28.740
+Entre este y esta hay un punto intermedio que está aquí y si una línea perpendicular eso nos va
+
+752
+01:02:28.740 --> 01:02:34.020
+a dar una cosa como esa y entre este hay un punto medio que está aquí y esto que teníamos
+
+753
+01:02:34.020 --> 01:02:38.340
+aquí era un diagrama de boronol.
+
+754
+01:02:38.340 --> 01:02:42.860
+Cuando nosotros tenemos, es el caso de cami, cami, cami, cami, cami, de unicamente tenemos
+
+755
+01:02:42.860 --> 01:02:50.980
+los centroides y asumimos que todas las distancias son esfericas.
+
+756
+01:02:50.980 --> 01:02:55.740
+Somimos que todas las distancias son esfericas.
+
+757
+01:02:55.740 --> 01:02:59.860
+La distancia de uno, una distancia de uno, una distancia de uno, toda la distancia son iguales.
+
+758
+01:02:59.860 --> 01:03:06.340
+Cuando tenemos una disemusión normal, se utiliza y se hace más a la no vis, si nosotros
+
+759
+01:03:06.340 --> 01:03:12.460
+calculamos así como hacemos aquí, así calculo la línea, esta línea que tenemos aquí,
+
+760
+01:03:12.460 --> 01:03:17.340
+esa línea que tenemos aquí, esa línea, son todos los puntos que son equidistantes
+
+761
+01:03:17.340 --> 01:03:19.340
+entre esta y esta.
+
+762
+01:03:19.340 --> 01:03:22.980
+Esa línea que está aquí, son todos los puntos que son equidistantes entre esta clase
+
+763
+01:03:22.980 --> 01:03:24.380
+y esta clase.
+
+764
+01:03:24.380 --> 01:03:28.500
+Todos los puntos son equidistantes entre ahí está y esta, esa es esta línea y hay un único
+
+765
+01:03:28.500 --> 01:03:33.300
+punto que es equidistante a las tres.
+
+766
+01:03:33.300 --> 01:03:40.820
+Si nosotros hicieramos esto, acá en los dimensiones, la confianza de esto como sostenible
+
+767
+01:03:40.820 --> 01:03:46.740
+ifses, lo que nos queda es una curva que es así y el de la curva es una hyperbola,
+
+768
+01:03:46.740 --> 01:03:47.740
+otra córrica.
+
+769
+01:03:47.740 --> 01:03:58.320
+No tiene mucha relación con lo que estamos viendo ahorita, pero es una cosa que ocurre.
+
+770
+01:04:02.240 --> 01:04:04.320
+¿Cómo sería probar con más clases?
+
+771
+01:04:04.320 --> 01:04:06.560
+¿A qué no hacían tu pregunta Andrés?
+
+772
+01:04:06.560 --> 01:04:07.560
+¿Cómo es esa pregunta?
+
+773
+01:04:07.560 --> 01:04:17.650
+¿Os aprobar con tres, cuatro, cinco, seis clases?
+
+774
+01:04:17.650 --> 01:04:49.750
+Bueno, si tenemos, si tenemos un punto que tiene una probabilidad, probar con más clases,
+
+775
+01:04:49.750 --> 01:04:54.510
+si posiblemente si tuvieramos más clases, habría puntos que tengan la medida probabilidad
+
+776
+01:04:54.510 --> 01:04:58.510
+y podríamos que al tercerer clase no dice que es más probable que sea esa.
+
+777
+01:04:58.510 --> 01:05:03.670
+Es una opción, pero más bien yo no creo que sea una, que encontrar puntos que son
+
+778
+01:05:03.670 --> 01:05:05.670
+igualmente probables.
+
+779
+01:05:05.670 --> 01:05:12.830
+No es una cosa mala, o sea, es simplemente que no sabemos ese punto acuado a ser clasificado,
+
+780
+01:05:12.830 --> 01:05:17.230
+puede ser que nuestras nubes gauceanes a los sumueves gauceanes realmente en la vida
+
+781
+01:05:17.230 --> 01:05:24.350
+reales intercerten y no pasa nada, realmente, más que nada que tratar de lidiar como lidiar
+
+782
+01:05:24.350 --> 01:05:29.310
+con ese certidumble, podríamos meterle más clases y podrían resolver el problema,
+
+783
+01:05:29.310 --> 01:05:36.150
+pero no necesariamente es una buena cosa, ¿no?
+
+784
+01:05:36.150 --> 01:06:01.720
+¿No preguntan desde que continuemos?
+
+785
+01:06:01.720 --> 01:06:05.680
+Sí, creo que el comentario que se ven es verdad, se refería a los clases y probar
+
+786
+01:06:05.680 --> 01:06:08.440
+con más clases, con más clases, sí, ya en temí.
+
+787
+01:06:08.440 --> 01:06:28.530
+No vas a les quiero mostrar un documento, lo mintan un segundo, este es un documento,
+
+788
+01:06:28.530 --> 01:06:33.850
+un artículo de concocher graphics donde hacen básicamente son, encuentran en ese caso
+
+789
+01:06:33.850 --> 01:06:38.930
+es para modelar objetos y lo que utilizan es que están creando, no sé si lo alcanzan
+
+790
+01:06:38.930 --> 01:06:43.250
+a ver, están viendo la pantalla todos esto que usted viendo yo, se ve una figura de
+
+791
+01:06:43.250 --> 01:06:48.250
+una, creo que lo ven desde milo, por lo que no tiene brazos, pero se fijan lo que hacen
+
+792
+01:06:48.250 --> 01:06:54.990
+es que modelan los perfis y en los dimensiones con algo que podría ser un modelo, su
+
+793
+01:06:54.990 --> 01:07:00.310
+modelo de los gaucianos he hecho y es una aplicación de esto utilizar modelos gaucianos
+
+794
+01:07:00.310 --> 01:07:10.560
+para modelar figuras terdimensionales complejas, que en este caso es una aplicación.
+
+795
+01:07:10.560 --> 01:08:03.440
+Había otro ejemplo, también similar en esto, lo mintan en segundo, pero lo mintan en
+
+796
+01:08:03.440 --> 01:08:45.170
+segundo, les quiero mostrar algo, porque no lo os dan el sueño, si es como un mapa
+
+797
+01:08:45.170 --> 01:08:53.230
+de brunois, pero utilizando, lo que están comentando ahorita, en brunois no tiene aplicaciones
+
+798
+01:08:53.230 --> 01:08:57.170
+muy específicas, pero en general, como les digo en para muchas, lo que comentamos en
+
+799
+01:08:57.170 --> 01:09:03.410
+otro día, tenemos aplicaciones generales y generales, en este caso siempre la estancia
+
+800
+01:09:03.410 --> 01:09:09.170
+majano novis, la estancia de brunois, está muy amarrados a estancia clídeanas y también
+
+801
+01:09:09.170 --> 01:09:13.890
+con son sus estancia majano novis, podemos encontrar puntos que sean equilistantes. Les
+
+802
+01:09:13.890 --> 01:09:20.890
+voy a mostrar un programa que ha dicho hace años, que gráficaba ese tipo de fronteras
+
+803
+01:09:20.890 --> 01:09:27.810
+que había entre casos de majano novis, pero no lo pude compilar, entonces no se los puede
+
+804
+01:09:27.810 --> 01:09:33.590
+enseñar, pero se les enseño la clase que entra.
+
+805
+01:09:33.590 --> 01:10:03.070
+Remitan muy tan pito, ha básicamente 5, 3 un ejemplo, esto básicamente es con la distribución
+
+806
+01:10:03.070 --> 01:10:09.790
+normal, si están viendo la pantalla, porque tenemos aquí es una distribución clídeana
+
+807
+01:10:09.790 --> 01:10:14.670
+y aquí tenemos una distribución de majano novis, los datos son exactamente los mismos,
+
+808
+01:10:14.670 --> 01:10:20.990
+pero vemos aquí los puntos, el punto 4 y el punto 8 están muy lejos de la centro
+
+809
+01:10:20.990 --> 01:10:25.630
+de la distribución, esto es lo que tendríamos con camionios por ejemplo, ya que tenemos
+
+810
+01:10:25.630 --> 01:10:32.070
+que el 8 y el 9 que estaban antes fuera, en realidad cuando consideramos la forma de los datos,
+
+811
+01:10:32.070 --> 01:10:38.230
+utilizamos distancia de majano novis, los datos se cobran mucho más a esto, no?
+
+812
+01:10:38.230 --> 01:10:45.910
+Esa era un ejemplo de una gráfica, donde aquí vemos esto, tenemos una distribución
+
+813
+01:10:45.910 --> 01:10:51.310
+de majano novis, una distribución gauciana que está aquí, otra distribución, que está
+
+814
+01:10:51.310 --> 01:10:57.870
+acá con traselipses, lo que está en color azul es la distancia de cada punto en la imagen
+
+815
+01:10:57.950 --> 01:11:05.710
+al cómo se dice a cada una de las distribuciones y esta línea que vemos aquí sería como el punto,
+
+816
+01:11:05.710 --> 01:11:11.830
+el punto que distante a más distribuciones y vemos no lo veamos de aquí, pero esto
+
+817
+01:11:11.830 --> 01:11:17.030
+que está aquí es la parte de una parábola, debe haber otro ejemplo aquí,
+
+818
+01:11:17.030 --> 01:11:28.750
+esos otros ejemplo también donde esta línea blanca representa la distancia de una parábola,
+
+819
+01:11:28.750 --> 01:11:34.870
+es otro ejemplo, tiene un parábola de una hiperbola, tiene dos distribuciones y vemos
+
+820
+01:11:34.870 --> 01:11:40.030
+aquí como sería la fica, esta línea son los puntos que son equilistantes a más distribuciones.
+
+821
+01:11:40.030 --> 01:11:47.910
+Con ese en este punto y este punto son equilistantes a más clases, este punto y este punto
+
+822
+01:11:47.910 --> 01:11:53.070
+ser equilistante a más clases y esto es y a medio, todos los puntos que estén en el
+
+823
+01:11:53.070 --> 01:11:57.110
+color largo de esta línea blanca son puntos que van a ser equilistantes a más clases.
+
+824
+01:11:57.110 --> 01:12:05.120
+Ahora se le tiramos de boronol y no lo vas a hacer, bien, vamos a seguir con las
+
+825
+01:12:05.120 --> 01:12:18.950
+amenazas, eso lo hemos visto, esto es bueno, el método que tenemos aquí es eligen
+
+826
+01:12:18.950 --> 01:12:27.590
+componente, se genera una x que es asociada a esta distribución, el propósito de esta distribución
+
+827
+01:12:28.590 --> 01:12:34.870
+y como no observamos, se decide que hay una forma de que la probabilidad de x es que puede
+
+828
+01:12:34.870 --> 01:12:39.950
+calcular esta línea, para cada una de las clases tomando cuenta de la probabilidad pdk,
+
+829
+01:12:39.950 --> 01:12:46.990
+la probabilidad k, evaluando a la distribución normal para el mismo punto, pero para
+
+830
+01:12:46.990 --> 01:12:54.280
+distribución es diferente, con de pdk es mayor que acero, el asomatorio de las pdk es igual a 1,
+
+831
+01:12:54.280 --> 01:13:02.200
+eso es la cada distribución va a ser la sumatoria para cada una clases va a ser igual a 1 y nada más.
+
+832
+01:13:02.200 --> 01:13:10.530
+La realidad de la probabilidad de que el componente k haya generado x, es utilizamos a
+
+833
+01:13:10.530 --> 01:13:17.930
+forú, donde tenemos la probabilidad de que z de y pertenezca la clase k dado x, se calcula de
+
+834
+01:13:17.930 --> 01:13:26.430
+esta manera, esto esteremo de valles y esta gama y es la responsabilidad de cada componente k
+
+835
+01:13:26.430 --> 01:13:31.150
+sobre punto i, el asomatorio de todas las gamas, esto es como la probabilidad que le estamos
+
+836
+01:13:31.150 --> 01:13:36.110
+asinando a cada uno y es la probabilidad de que el punto i pertenezca la clase k, es lo que estamos
+
+837
+01:13:36.110 --> 01:13:40.830
+excediendo aquí, esta forma que parece una gama, pero no sé cómo se llama esa letra grega,
+
+838
+01:13:40.830 --> 01:13:46.030
+significa que la probabilidad de que el elemento y de nuestros datos pertenezca la clase k,
+
+839
+01:13:46.030 --> 01:13:52.190
+la suma de todas las probabilidades de cada data i van a ser siempre igual a 1 y lo calculamos
+
+840
+01:13:52.910 --> 01:13:58.350
+con esto, es una sinas y lo suave, en vez de tener un vector de clase, se pertenece la 1 a la 2,
+
+841
+01:13:58.350 --> 01:14:05.150
+la 3 a la 1 a la 2, la que sea, aquí tenemos vectores de números reales que nos van a decir,
+
+842
+01:14:07.390 --> 01:14:12.110
+para cada data vamos a tener un conjunto de cada valor y de probabilidad que van a ser asociados,
+
+843
+01:14:13.070 --> 01:14:20.030
+para cada valor i vamos a tener una referencia de pertenencia diciendo este pertenece a este,
+
+844
+01:14:20.190 --> 01:14:29.120
+sino que pertenece a este otro, este Rafael Amador compartió una figura en el chat,
+
+845
+01:14:29.120 --> 01:14:33.920
+es muy interesante, este Rodrigo, pero en Rodrigo que me nascorre a la compartió,
+
+846
+01:14:36.080 --> 01:14:42.880
+básicamente son muchas distribuciones y sacan el que vamos a llamar, donde la sacan las dibujas
+
+847
+01:14:42.880 --> 01:14:58.240
+de tu o le encontraras en alguna parte, más o menos así, no sé si los colores y le interacciones
+
+848
+01:14:58.240 --> 01:15:02.400
+y no se en el que hay algo, imagino que quedan en las curvas que tienen, se hayas como una curva de nivel,
+
+849
+01:15:02.400 --> 01:15:07.360
+pero si es algo así, si puede demostrar fácilmente tengo un documento el que les queremos
+
+850
+01:15:07.360 --> 01:15:14.160
+mostrar donde se enseña la clase que entra, donde se muestra donde se lesza a la formula que se sumelirse,
+
+851
+01:15:14.160 --> 01:15:18.800
+pero practicamos mejor la clase que entra para terminar de ver esto de los negocios.
+
+852
+01:15:20.960 --> 01:15:26.800
+La pregunta que me cien hace rato, de si está más cerca o no, tiene mucho que ver con esto,
+
+853
+01:15:26.800 --> 01:15:34.560
+en este caso tenemos dos distribuciones, tenemos una distribución P1 y P2, que van a
+
+854
+01:15:34.560 --> 01:15:41.200
+igual hacer 0.5 son equidistantes y tenemos dos distribuciones, una distribución que tiene un promedio 0
+
+855
+01:15:41.200 --> 01:15:49.120
+y una sigma igual a 1, y otra que tiene un promedio 4 y una sigma igual a 2 al cuadrado.
+
+856
+01:15:49.760 --> 01:15:52.800
+En este caso es un idimensional, es un ejemplo en una sola indención.
+
+857
+01:15:53.760 --> 01:15:59.520
+Entonces si nosotros hacemos esto, esta formula que tenemos aquí, de y 1 dado 2,
+
+858
+01:16:00.000 --> 01:16:08.680
+es básicamente esa misma formula que tenemos aquí, tenemos x1 por N2 0 1,
+
+859
+01:16:08.680 --> 01:16:15.160
+es básicamente esto que tenemos acá arriba y aquí abajo tenemos la sumatoria de las 2,
+
+860
+01:16:15.720 --> 01:16:23.080
+y nos dice que será 0.31. En este caso, x2 está la misma distancia con ambas medias,
+
+861
+01:16:23.160 --> 01:16:29.080
+por el componente ancho es más responsable 0.79 contra 0.31.
+
+862
+01:16:30.120 --> 01:16:42.060
+En este caso, lo que estamos viendo aquí es que el punto x está la misma distancia,
+
+863
+01:16:44.360 --> 01:16:50.120
+pero si comparamos las distancias por un lado va a ser 0.31 y por otro lado tiene
+
+864
+01:16:50.120 --> 01:16:58.250
+el complemento que 0.69, entonces que significa que ese punto pertenece a la probabilidad 1,
+
+865
+01:16:58.250 --> 01:17:05.690
+la probabilidad azul. Si fuera acá medios con una probabilidad de ser una distancia de ser 0.5,
+
+866
+01:17:05.690 --> 01:17:18.140
+sería un empate, sería exactamente lo mismo. Nada más, esta cosa viene la forma en que explicamos
+
+867
+01:17:18.140 --> 01:17:25.340
+esto es un poquito como la distancia de hasta vez de distancia de Mahan Novi, vamos a explicarles un
+
+868
+01:17:25.340 --> 01:17:39.480
+poquito como eso, porque sale eso. Vamos a suponer, tenemos de que atrasar como les digo
+
+869
+01:17:39.480 --> 01:17:57.720
+esta parte de aquí. Tenemos que leizar el Mahan Novi de x dada una x barra y una sigma,
+
+870
+01:17:57.720 --> 01:18:21.320
+igual a 1 entre 2p, perdón, esto es 0.0, n como x barra como la sigma, esto va a ser igual a 1 entre
+
+871
+01:18:21.320 --> 01:18:35.480
+2p, a la de entre 2, por el determinante de sigma de la tensa coberianza, raiz cuadrada, por e a la
+
+872
+01:18:35.480 --> 01:18:50.080
+menos 1, medio de x menos x barra, transpuesta por sigma a la menos 1 por x menos x barra. Entonces,
+
+873
+01:18:50.080 --> 01:18:53.840
+si hemos vuelto a la tensa de Mahan Novi, si hemos vuelto a la tensa de Mahan Novi, es básicamente esto
+
+874
+01:18:53.840 --> 01:18:59.800
+que está aquí, la tensa de Mahan Novi es al cuadrado, que es esta cosa que está aquí. Cuando tenemos,
+
+875
+01:18:59.800 --> 01:19:08.040
+conternos una sola distribución, vamos a sumar el caso unilinacional, como usan ahí, el caso unilinacional,
+
+876
+01:19:09.640 --> 01:19:14.800
+si tenemos una distribución que está aquí, yo tengo que es este centro y tiene cierta
+
+877
+01:19:14.800 --> 01:19:25.680
+varianza, esta distribución tiene un promedio mu y una varianza sigma, la distancia que tenemos de
+
+878
+01:19:25.680 --> 01:19:33.800
+cualquier punto, al centro de aquí lo podríamos estimar, como podemos estimarlo, la distancia,
+
+879
+01:19:36.320 --> 01:19:43.170
+utilizando la distancia Mahan Novi, si no hace caso la sigma, se le llevan a lo que sea, pero lo más
+
+880
+01:19:43.170 --> 01:19:49.170
+importante es que cuando tenemos dos distribuciones, que es el caso que gentlifican allá, puede que
+
+881
+01:19:49.170 --> 01:19:53.970
+es otra distribución que es mucho más compata que es a otra, mi pelo horrible es la distribución compata,
+
+882
+01:19:53.970 --> 01:20:01.050
+una distribución que es mucho más compata que la otra, entonces la pregunta que tenemos es, tengo un
+
+883
+01:20:01.050 --> 01:20:07.690
+punto aquí, a qué punto pertenece, a esta o a esta, el problema está en que conocemos de
+
+884
+01:20:07.690 --> 01:20:14.930
+la distancia Mahan Novi, la distancia que calculamos desde ese centro hasta acá, no la podemos comparar
+
+885
+01:20:14.930 --> 01:20:20.730
+una distancia que va desde el centro hasta acá, ese punto x que queremos averiguar, actuales el
+
+886
+01:20:20.730 --> 01:20:26.170
+más cercano, pero como la distancia Mahan Novi, lo usamos calculando esta sigma,
+
+887
+01:20:26.170 --> 01:20:32.850
+bueno, el caso multidimensional, y esto las hacemos calculando ese sigma 1, mi 1, y este es mi 2 y
+
+888
+01:20:32.850 --> 01:20:38.410
+hay una sigma 2, como las sigma afectan en la distribución, la distancia de aquí a que
+
+889
+01:20:38.410 --> 01:20:44.050
+anos compararme con la distancia de aquí hasta, y entonces para eso es ejemplo que están haciendo
+
+890
+01:20:44.050 --> 01:20:52.690
+aquí lo que se hace es que se utiliza la distancia de Mahan Novi normalizada, al cuadrado que es menos,
+
+891
+01:20:52.690 --> 01:21:02.450
+yo le pongo distancia normalizada, en Mahan Novi, ese menos vamos a quitarlo, no va a ir aún,
+
+892
+01:21:02.450 --> 01:21:15.100
+la distancia de Mahan Novi normalizada al cuadrado entre x, coma, x barra, coma, sigma,
+
+893
+01:21:15.100 --> 01:21:35.840
+va a ser igual al menos logarismo de n x, coma, x barra, coma, sin, y lo único de aquí es que
+
+894
+01:21:35.840 --> 01:21:40.400
+logarismo lo que va a hacer es que esta cosa que está aquí a la izquierda, el logarismo nos va a
+
+895
+01:21:40.400 --> 01:21:46.240
+titar al exponencial aquí, y esto que está aquí a la izquierda nos va a quedar en algo como lo
+
+896
+01:21:46.240 --> 01:21:54.920
+que sigue, nos proba poner el polo negro, el logarismo de 1 es 0, entonces va a quedar igual a
+
+897
+01:21:54.920 --> 01:22:02.520
+menos, el logarismo de 1 es 0, pero el logarismo de 1 razones lo de arriba, el arriba entre lo de abajo sería 1
+
+898
+01:22:02.520 --> 01:22:18.400
+entre menos el logarismo de 2 p entre 2 nos quedaría como de entre 2 multiplicado por logarismo de 2
+
+899
+01:22:18.400 --> 01:22:33.200
+p, menos 1, 1, 1, 1, 1, 1 por el logarismo del determinante de sigma, y luego esto nos quedaría
+
+900
+01:22:33.760 --> 01:22:49.760
+menos 1 medio de que le da más a la novi, al cuadrado x menos x barra por sigma a la menos 1 por x menos x barra.
+
+901
+01:22:49.760 --> 01:22:59.340
+Esta parte de aquí es lo que falta le da más a la novi, lo que pasa es que este menos todos negativos
+
+902
+01:22:59.340 --> 01:23:04.620
+excepto del 0, pero es 0 menos todo esto, entonces todos van a hacer valor negativos, porque
+
+903
+01:23:04.620 --> 01:23:09.780
+estamos negando aquí, por eso en la definición le ponemos este menos aquí, eso se va a convertir en
+
+904
+01:23:11.180 --> 01:23:22.220
+puros valores distintivos, este 1 medio multiplica a todo, podríamos sacar que, podríamos sacar el 1 medio
+
+905
+01:23:22.220 --> 01:23:27.420
+afuera, pero como es una constante que multiplica una distancia, realmente no nos afecta tanto,
+
+906
+01:23:27.420 --> 01:23:34.100
+podríamos ignorarlo y básicamente funcionando todo igual, pero esto que está aquí, esta cosa que
+
+907
+01:23:34.100 --> 01:23:39.380
+está aquí es lo que nos permite añadirle esos términos, nos permiten comparar una distribución
+
+908
+01:23:39.380 --> 01:23:46.020
+contra otra, y podemos hacer mis mismas justas, esos cuando lo hacemos, cuando lo estiricemos lo distancia
+
+909
+01:23:46.020 --> 01:23:52.560
+en la novi, en la forma probabilís que en la que se planteen el algoritmo, pues hace una
+
+910
+01:23:52.560 --> 01:23:57.120
+cosa un poquito diferente, aquí lo mencionan de que no se puede hacer, o sea, pareciera que esto es igual,
+
+911
+01:23:57.120 --> 01:24:03.960
+debiera hacerlo mismo, pero quiero demostrar que el área de una es más grande que la otra, es mucho,
+
+912
+01:24:03.960 --> 01:24:07.920
+hay mucho menos incertidumbre el azul, porque está más compártela sigma y por eso al final
+
+913
+01:24:07.920 --> 01:24:13.720
+de cuentas la probabilidad que pertenezca la 2, que es de ser punto 31, en el edad es una gran
+
+914
+01:24:13.720 --> 01:24:26.620
+probabilidad para la que está de color azul. El algoritmo, como sí, lo que queremos hacer es
+
+915
+01:24:26.620 --> 01:24:33.940
+se fijan aquí, estamos hablando de la sumatoria de los logarismos de las distribuciones normares,
+
+916
+01:24:33.940 --> 01:24:40.380
+el logarismo de una suma nos puede simplificar, que somos que la viene, no vamos a meter mucho con
+
+917
+01:24:40.380 --> 01:24:45.660
+esa orita, pero básicamente el algoritmo tiene que ver, es básicamente no hay una solución
+
+918
+01:24:45.660 --> 01:24:51.620
+en la lítica, es un tema que tenemos que explorar, tenemos que poder ver mínimo locales y la forma de
+
+919
+01:24:51.620 --> 01:24:56.060
+hacer esto es a través de un método iterativo, en el cual tenemos que ir a encontrar la moda
+
+920
+01:24:56.060 --> 01:25:02.380
+solución. El paso de la esperanza es que bueno vamos a calcular las probabilidades que pertenecen a
+
+921
+01:25:02.380 --> 01:25:10.060
+cada paso y ya que calculamos las probabilidades, que para cada dato pertenezca a cada clase, ya que
+
+922
+01:25:10.060 --> 01:25:17.620
+calculamos esas probabilidades lo que queremos es maximizar y eso es volvemos a calcular las probabilidades
+
+923
+01:25:17.620 --> 01:25:22.820
+a partir de los datos, que tenemos. Se fijan es lo mismo que teníamos en ca medios, en ca medios,
+
+924
+01:25:22.820 --> 01:25:29.820
+por un lado calculábamos, queda datos pertenecían a qué clases, que sería equivalente a eso, aquí
+
+925
+01:25:29.820 --> 01:25:36.500
+decimos qué probabilidades de asignamos de qué un dato pertenezca a cada clase y que asignamos
+
+926
+01:25:36.500 --> 01:25:43.380
+eso en ca medios, lo que es, en ca medios lo que hacíamos era que recalculábamos las clases,
+
+927
+01:25:43.380 --> 01:25:48.180
+calculamos el promedio, recalculamos el promedio de las clases, en este caso lo que recalculamos es
+
+928
+01:25:48.180 --> 01:25:52.700
+el promedio, se fijan aquí es como una ponderación en términos de las probabilidades que
+
+929
+01:25:52.700 --> 01:25:57.700
+ha dado calculado antes y esa es la formula que les mostre hace rato de cómo se calculaba la matriz
+
+930
+01:25:57.700 --> 01:26:04.940
+de covarias, no, ahí para cada dato vamos actualizando el valor promedio y la matriz de covarias
+
+931
+01:26:04.940 --> 01:26:13.460
+y el valor central es básicamente el que pertenece los que están aquí entre entre, es básicamente
+
+932
+01:26:13.460 --> 01:26:19.420
+lo mismo que tenemos en son dos pasos creativos que se ejecutan en ningún tiempo y que con los cuales
+
+933
+01:26:19.420 --> 01:26:25.980
+el algorithmus funciona, el algorithmo cuando comienza tenemos una iteración uno donde los datos
+
+934
+01:26:25.980 --> 01:26:33.020
+están así, es una clase verde, hay una clase en laanja y hay una clase muy grande azul que es
+
+935
+01:26:33.020 --> 01:26:40.860
+esto, después de correr algunas iteraciones el algorithmo hace eso se va convergiendo y eventualmente
+
+936
+01:26:40.860 --> 01:26:45.780
+en laanja se queda con la clase de acá el verde se queda con esta clase que está acá que
+
+937
+01:26:45.780 --> 01:26:52.460
+la atraviesa y el azul eventualmente después de moverte iteraciones con verse hacia esto,
+
+938
+01:26:57.620 --> 01:27:03.580
+entonces se fijan en son bastante iteraciones son noventa iteraciones pero el algorithmo se ajusta
+
+939
+01:27:03.580 --> 01:27:16.980
+muy bien a los datos porque funciona porque para cualquier distribución son los componentes debido
+
+940
+01:27:16.980 --> 01:27:26.750
+a esta desigualdad siempre va a ir evolucionando hacia una solución más estable, pero igual que
+
+941
+01:27:26.750 --> 01:27:34.550
+la técnica medios puede converger el sistema a una a un máximo local no semente a un global al igual
+
+942
+01:27:34.550 --> 01:27:45.120
+que la técnica, el último local es entonces una solución para esos máximos locales es probar
+
+943
+01:27:45.120 --> 01:27:50.840
+varias inicializaciones correr el algorithm igual que conocíamos con con caminidios probar varias
+
+944
+01:27:50.840 --> 01:28:07.780
+inicializaciones y alguna de ellas va a pagar, casar esto y en ese caso una que explica en el caso
+
+945
+01:28:07.780 --> 01:28:13.060
+de caminidias es un caso límite donde básicamente le está diciendo que cada la probabilidad tiene que ser
+
+946
+01:28:13.060 --> 01:28:21.460
+uno para uno y ser para los demás y que sería una forma como esto, como les decía hace rato el
+
+947
+01:28:21.460 --> 01:28:27.100
+paso es volver a la cienación al centro más cercana y la en ese paso de actualización de los
+
+948
+01:28:27.100 --> 01:28:32.860
+comienzos, queda es lo que les comento, lo que les comenté hace el momento, esto que les decía
+
+949
+01:28:32.860 --> 01:28:38.060
+tipo de matriz de covarianza tiene más que ver con la forma invocándose el algorithm utilizando
+
+950
+01:28:38.060 --> 01:28:46.740
+el saki lag, cuando nosotros utilizamos el algorithm de saki lag podemos decirle cómo queremos
+
+951
+01:28:46.740 --> 01:28:53.020
+que sean nuestras matrices de covarianza, cuando le hicimos estoérica, estamos diciendo que la
+
+952
+01:28:53.020 --> 01:29:01.580
+matriz de covarianza va a ser igual a una silma multiplicada por una matriz identidad, que
+
+953
+01:29:01.580 --> 01:29:09.140
+significa que va a ser una matriz identidad donde es lo mismo que una distancia euclidiana y la
+
+954
+01:29:09.140 --> 01:29:17.030
+silma es igual para todas las, para todas las tendencias, es una espera con un radio propio que
+
+955
+01:29:17.030 --> 01:29:25.400
+tiene un solo parámetro que es el cam, cuantas clases tenemos, si decimos que es una diagonal lo que
+
+956
+01:29:25.400 --> 01:29:30.920
+nosotros decimos es que la matriz silma es una matriz donde los elementos de la diagonal pueden ser
+
+957
+01:29:30.920 --> 01:29:36.480
+diferentes, siempre tienen que ser valores positivos, los son términos cuadraticos, pero los valores
+
+958
+01:29:36.480 --> 01:29:43.040
+de fuera de la diagonal no los definimos, que significa esto, va a ser una matriz, una delifce,
+
+959
+01:29:43.040 --> 01:29:48.920
+una delifsoide que va a ser paralelo, los ejes principales van a ser paralelo a los ejes, los que
+
+960
+01:29:48.920 --> 01:29:57.080
+está definiendo, los ejes están alineados, los ejes, son los ejes y en ese caso tenemos tantos parámetros,
+
+961
+01:29:57.080 --> 01:29:59.880
+el valor de cuantas clases y de distancia.
+
+962
+01:30:00.000 --> 01:30:10.230
+talles, básicamente, si vamos a hacerlo, pero vamos a asumir que todas las clases tienen la misma matriz
+
+963
+01:30:10.230 --> 01:30:18.480
+de, de cómo se llama, la misma matriz de correlación, básicamente todas las gèbises van a ser iguales,
+
+964
+01:30:18.480 --> 01:30:26.480
+van a hacer la misma orientación, ya pueden ser, pues es que no tengan cosas en la diagonal y las dimensiones crecen de
+
+965
+01:30:26.480 --> 01:30:33.480
+esa manera de por demás uno de entre dos y por último tenemos la fun donde básicamente cada clase tiene su propia
+
+966
+01:30:33.480 --> 01:30:40.480
+sigma que no es elementos en la matriz de conar, sino que tiene eso en la matriz completa y en ese caso las
+
+967
+01:30:40.480 --> 01:30:47.480
+célipses son de cualquier forma y significa que tiene más parámetros, esto de cada dos parámetros significa que
+
+968
+01:30:47.480 --> 01:30:53.980
+tanto tenemos que calcular o cuantos valores tenemos que calcular para esto, en el caso más simple es
+
+969
+01:30:53.980 --> 01:31:02.980
+spherical suerte tenemos que calcular cavalores, son así más casimas, te oca así más o camédios, en eso tenemos que caa por el
+
+970
+01:31:02.980 --> 01:31:14.810
+número de diagonales y va creciendo cada uno va creciendo un poco más y básicamente es una forma que podemos ser
+
+971
+01:31:14.810 --> 01:31:21.810
+pareciera que no queremos calcular tanto la más simple es esferica que es equivalente con recamédios y full es
+
+972
+01:31:21.810 --> 01:31:28.810
+básicamente el algoritmo completo, aquí vemos los mismos datos probados con diferentes datos como
+
+973
+01:31:28.810 --> 01:31:34.810
+utilizamos la spherical pues toda la vez como es fuera que a medio cada datos se modela como si
+
+974
+01:31:34.810 --> 01:31:45.380
+conocemos que sean matrices de diagonales, son matrices que son diagonales pero puede cambiar la escala, puede que se
+
+975
+01:31:45.380 --> 01:31:57.380
+fijan en ese caso, en las matrices puede tener un valor diferente de cada uno de ellas, puede que hay una
+
+976
+01:31:57.380 --> 01:32:05.380
+instaguste los datos a cada uno de los los clases, si tenemos el taller son todas las tienen la misma
+
+977
+01:32:05.380 --> 01:32:11.380
+distribución, parte tienen la misma orientación, se utiliza la forma de cada una de las célipses es igual y el
+
+978
+01:32:11.380 --> 01:32:22.360
+full que es el mejor, lo que hacemos aquí es que nos da esas inidiciones que tenemos, donde las datos o
+
+979
+01:32:22.360 --> 01:32:34.840
+las clases se acopran muy bien a los datos que tenemos, esto de Ari y Big son básicamente Big Yike, es que
+
+980
+01:32:34.840 --> 01:32:43.840
+hay dos formas de criterios para utilizar, esto es la veresibilidad máxima, nunca baja la
+
+981
+01:32:43.840 --> 01:32:49.840
+agregar componentes y eso es básicamente como le hacemos para penalizar, es una cosa interna
+
+982
+01:32:49.840 --> 01:32:55.840
+del algoritmo que no vamos a ver a mucho detalle pero a un criterio bayeceano es el Big Yum criterio
+
+983
+01:32:55.840 --> 01:33:06.240
+de Akaikken, es el Akaikken, penaliza más en cuanto en racénesa mayor igual que 8, es
+
+984
+01:33:06.240 --> 01:33:12.240
+desconcista en el suficientes datos el ggm de los verdaderos, está entre los ggm de datos, tiene el ggm de los
+
+985
+01:33:12.240 --> 01:33:18.240
+síntesis, el peter de AI es buscamos el mejor modelo para predecir datos nuevos, con muestras grandes
+
+986
+01:33:18.240 --> 01:33:23.240
+tienen el ggm más componentes y más útil se el objetivo es estimar la densidad, no contamos,
+
+987
+01:33:26.900 --> 01:33:35.900
+cuando nosotros utilizamos esto, en saquilera podemos utilizar ggm de dig o ggm de aik, que es para definir
+
+988
+01:33:35.900 --> 01:33:42.900
+el criterio con los datos de esto, eso va a ver lo vamos a ver más claro cuando veamos la el análisis de datos,
+
+989
+01:33:42.900 --> 01:33:48.900
+¿qué pasa cuando elegimos el tipo de calle, el tipo de covarianza que nosotros utilizamos?
+
+990
+01:33:49.900 --> 01:33:56.900
+pues este es el criterio de menores mejor, básicamente cuando datos sintéticos y la covarianza completa y vemos
+
+991
+01:33:56.900 --> 01:34:03.900
+lo que pasa cuando tenemos un número completo de componentes, cuando el número 3 es el número ideal y después
+
+992
+01:34:03.900 --> 01:34:21.150
+de eso las mediciones de BIC o AIC se estánca, hay casos donde hay modelos complejos donde quizás se
+
+993
+01:34:22.150 --> 01:34:31.490
+requieren más de una ggm para definir un modelo, un ejemplo podría ser el siguiente, imagínense
+
+994
+01:34:31.490 --> 01:34:41.030
+que tenemos una clase que son un montón de puntitos que están distribuidos de esta manera como un anillo,
+
+995
+01:34:41.030 --> 01:34:49.560
+los otros puntitos son puntitos que están definidos en el centro del área,
+
+996
+01:34:50.560 --> 01:34:59.560
+y como podemos hacer eso, si tenemos ca medios o digo gaussianas esta esta el ejemplo de ggm,
+
+997
+01:34:59.560 --> 01:35:12.190
+una ejemplo una posible solución sería que esta sea una clase y que hay una serie de cas muy grandes
+
+998
+01:35:12.190 --> 01:35:20.190
+que se coplen a esos datos y es una ventaja donde quizás cuando estamos en las clas de ggm
+
+999
+01:35:20.190 --> 01:35:24.190
+podemos usarme las de ggm de esta manera, podemos no ser una solución ideal,
+
+1000
+01:35:24.190 --> 01:35:31.190
+idealmente si era convertir esos datos a una representación logarínica el polar y en este caso
+
+1001
+01:35:31.190 --> 01:35:37.190
+quedaría dos clases definidos que pueden definir con un grupo muy claramente, pero en este caso
+
+1002
+01:35:37.190 --> 01:35:43.190
+pues lo que pasa es que requeríamos varias gaussianas para representar a esta cosa que es externo,
+
+1003
+01:35:43.190 --> 01:35:48.190
+entonces si en este caso pusieramos, encuentran el modelo de caméryos,
+
+1004
+01:35:48.190 --> 01:35:56.190
+dego de gm, utilizando uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve clases,
+
+1005
+01:35:56.190 --> 01:36:05.190
+podría habernos un resultado, que es un buen resultado en términos de que todos los datos pertenecen en la clase y están bien representados.
+
+1006
+01:36:05.190 --> 01:36:10.190
+Ya el darnos cuenta que cualquiera de las ocho gaussianas muradas,
+
+1007
+01:36:10.190 --> 01:36:15.190
+en realidad son todas las juntas pertenecen en la clase o a la misma que es una sola clase,
+
+1008
+01:36:15.190 --> 01:36:19.190
+es otra problema, pero esto es cierto modo nos podría resumir un problema.
+
+1009
+01:36:19.190 --> 01:36:26.190
+Nos queda poco tiempo y a son las de 50, no sé si que tengan dudas o quieren que remisemos algo en particular,
+
+1010
+01:36:26.190 --> 01:36:35.720
+lo que sigue de esto es la implementación de cómo hacer esto,
+
+1011
+01:36:35.720 --> 01:36:42.720
+vamos a seleccionar el modelo, todo ese tipo de cosas que ya hace una cosa que yo les digo que prueben los redes en casa,
+
+1012
+01:36:42.720 --> 01:36:50.130
+no sé si ya han probado los otros modelos con las con las con las con seman, con el iris,
+
+1013
+01:36:50.130 --> 01:36:55.130
+caméryos de iris, prueben esos ejemplos, pero hasta ahorita lo que hemos visto,
+
+1014
+01:36:55.130 --> 01:36:58.130
+lo importante que es lo importante que nos tenemos que quedar con esto,
+
+1015
+01:36:58.130 --> 01:37:06.130
+es de que gmm es su mismo que caméryas para utilizar únicamente el centroide y centro de los datos para modelar cada clase,
+
+1016
+01:37:06.130 --> 01:37:11.130
+utilizamos el centroide, su promedio y utilizamos también su matriz de coberianza.
+
+1017
+01:37:11.130 --> 01:37:16.130
+La matriz de coberianza nos permite que el modelo se ajuste mucho mejor a los datos,
+
+1018
+01:37:16.130 --> 01:37:22.130
+es una diferencia importante, el diferencia importante está en que la asignación ya no es dura,
+
+1019
+01:37:22.130 --> 01:37:30.130
+ya no decimos este dato pertenece a esta clase, sino que calculamos la probabilidad de quien data pertenezca a cada una de las clases.
+
+1020
+01:37:31.130 --> 01:37:37.130
+Para cada dato se tenemos que aclacas, calculamos que ha probado en diferentes y usualmente a las asignaciones decimos bueno,
+
+1021
+01:37:37.130 --> 01:37:40.130
+es que tenga la mayor probabilidad y es el que se queda con el dato.
+
+1022
+01:37:40.130 --> 01:37:44.130
+Y si hay datos que son equilistantes, pues son equilizantes y hasta ahí.
+
+1023
+01:37:44.130 --> 01:37:55.120
+Algo una otra pregunta en particular, preguntaba alguien, no hay un verfiiting con 90 iteraciones,
+
+1024
+01:37:55.120 --> 01:37:59.120
+realmente no lo que pasa está en que el crecimiento de esos datos,
+
+1025
+01:37:59.120 --> 01:38:05.120
+no podemos comparar, imagino que en cuando hubieron aplicaciones supervisadas,
+
+1026
+01:38:05.120 --> 01:38:11.120
+hubieron que cuando se sobreentren a una red puede haber oberfiiting, que los datos ajusten demasiado a esto.
+
+1027
+01:38:11.120 --> 01:38:22.120
+En este caso, yo creo que no, yo creo que los datos hace 90 iteraciones porque el algoritmo quizás amanza más despacito de lo que lo se hace en realidad.
+
+1028
+01:38:22.120 --> 01:38:26.120
+Me parece no ver tu malo grande, habría que ver los datos y como lo lograron.
+
+1029
+01:38:26.120 --> 01:38:32.120
+Yo en particular cuando utilizo KMM, yo hago una cosa muy curiosa,
+
+1030
+01:38:32.120 --> 01:38:35.120
+yo lo que hago es que yo implemento el algoritmo de Camedius.
+
+1031
+01:38:35.120 --> 01:38:44.120
+Y yo lo que hago es que hago el algoritmo de Camedius y lo dejo correr como Camedius 2 o 3 iteraciones.
+
+1032
+01:38:44.120 --> 01:38:49.120
+Ya que tengo 2 o 3 iteraciones, lo que empiezo es que si ocurriendo el algoritmo de Camedius,
+
+1033
+01:38:49.120 --> 01:38:56.120
+pero cambio en la métrica de Magalanobis y calculo, obviamente,
+
+1034
+01:38:56.120 --> 01:39:01.120
+tengo que ir calculando las covarianzas de cada conjunto de datos de cada iteración y cambio en la métrica de Magalanobis.
+
+1035
+01:39:01.120 --> 01:39:04.120
+No calculo probabilidades de que tienes que cada clase,
+
+1036
+01:39:04.120 --> 01:39:08.120
+lo sigo manejando como Camedius, el que esté más cerca es el bueno,
+
+1037
+01:39:08.120 --> 01:39:12.120
+pero utilizo una distancia de Magalanobis normalizada, no lo la convencional,
+
+1038
+01:39:12.120 --> 01:39:15.120
+sino no es una distancia de Magalanobis normalizada.
+
+1039
+01:39:15.120 --> 01:39:21.120
+Si quieren ese código que tengo ahí que usamos el otro día del mini Camedius,
+
+1040
+01:39:21.120 --> 01:39:26.120
+lo podemos modificar y lo podemos convertir en un algoritmo,
+
+1041
+01:39:26.120 --> 01:39:28.120
+los que le guste programar pueden hacerlo,
+
+1042
+01:39:28.120 --> 01:39:31.120
+sino yo lo voy a hacer todas maneras de los enseñones después,
+
+1043
+01:39:31.120 --> 01:39:35.120
+pero si aquí os sé que les guste programar, traten de compartir
+
+1044
+01:39:35.120 --> 01:39:38.120
+de crear esas cosas de manera...
+
+1045
+01:39:38.120 --> 01:39:41.120
+Bueno, de crear crear el algoritmo que haya eso.
+
+1046
+01:39:42.120 --> 01:39:44.120
+Nada más.
+
+1047
+01:39:44.120 --> 01:39:46.120
+¿Alguna pregunta en particular?
+
+1048
+01:39:46.120 --> 01:39:49.120
+¿Algo que quieran que revisemos?
+
+1049
+01:39:49.120 --> 01:39:53.120
+¿Por lo que la clase que entra ya va a estar en la audio funciona tan bien?
+
+1050
+01:39:53.120 --> 01:39:57.950
+Y nada más.
+
+1051
+01:39:57.950 --> 01:40:01.580
+Todo bien, siguen ahí.
+
+1052
+01:40:01.580 --> 01:40:17.720
+¿Cieco perfecto?
+
+1053
+01:40:17.720 --> 01:40:19.720
+¿Cieco? ¿Le pregunta qué se van?
+
+1054
+01:40:19.720 --> 01:40:23.720
+Dice si es mejor gmc-md, me gusta mejor,
+
+1055
+01:40:23.720 --> 01:40:28.720
+porque se acopla mejor a los datos, pero es más complejo el cómpio,
+
+1056
+01:40:28.720 --> 01:40:31.720
+porque tenemos que calcular el cómpio del sistema de Magalanobis,
+
+1057
+01:40:31.720 --> 01:40:34.720
+cada iteración hay que andar invirtiendo esa matriz.
+
+1058
+01:40:34.720 --> 01:40:39.720
+No es muy difícil invertirlas porque son matrices, como se dicen.
+
+1059
+01:40:39.720 --> 01:40:43.720
+Bueno, así es complejo, porque son matrices,
+
+1060
+01:40:43.720 --> 01:40:47.720
+como se dice, ¿saben que invertir es matriz cimetricas?
+
+1061
+01:40:47.720 --> 01:40:52.720
+La inversión no es gran costo y eso no les había dicho.
+
+1062
+01:40:52.720 --> 01:40:57.720
+El costo de usar el algoritmo de San Semájalanobis consiste
+
+1063
+01:40:57.720 --> 01:41:00.720
+recae en lo siguiente.
+
+1064
+01:41:00.720 --> 01:41:03.720
+Cuando nosotros queremos calcular la distracción de San Semájalanobis,
+
+1065
+01:41:03.720 --> 01:41:10.720
+hay un término que es el determinante de la matriz sigma alumere.
+
+1066
+01:41:11.720 --> 01:41:19.720
+Calcular el determinante de una matriz de una, dos, tres, cuatro dimensiones
+
+1067
+01:41:19.720 --> 01:41:21.720
+no es terribilemente costoso,
+
+1068
+01:41:21.720 --> 01:41:24.720
+pero cuando las dimensiones son 10, 20 o 30,
+
+1069
+01:41:24.720 --> 01:41:28.720
+calcular el determinante de manera convencional de una matriz de correlación
+
+1070
+01:41:28.720 --> 01:41:31.720
+es una cosa muy costosa, muy costosa.
+
+1071
+01:41:31.720 --> 01:41:37.720
+El algoritmo de definición naive o simple de calcular un determinante
+
+1072
+01:41:37.720 --> 01:41:42.720
+de la matriz que es el nivel de la matriz de San Semájalanobis.
+
+1073
+01:41:42.720 --> 01:41:47.720
+Si hay una cosa muy interesante y es que en el término de la matriz,
+
+1074
+01:41:47.720 --> 01:41:51.720
+en el término que nosotros teníamos que calcular,
+
+1075
+01:41:51.720 --> 01:41:54.720
+no teníamos que calcular ese determinante,
+
+1076
+01:41:54.720 --> 01:41:58.720
+sino la distancia normalizada era el logarismo de esta cosa.
+
+1077
+01:41:58.720 --> 01:42:00.720
+Y hay una cosa muy interesante,
+
+1078
+01:42:00.720 --> 01:42:04.720
+que si tenemos esta cosa de aquí, el logarismo del determinante de una matriz
+
+1079
+01:42:04.720 --> 01:42:07.720
+que calcular a partir de los valores propios,
+
+1080
+01:42:07.720 --> 01:42:10.720
+es una cosa muy más simple de calcular a partir de una matriz grande.
+
+1081
+01:42:10.720 --> 01:42:13.720
+Entonces hay formas para simplificar el cómputo de eso,
+
+1082
+01:42:13.720 --> 01:42:17.720
+lo parte más costosa, precisamente es que alculares el término de la distancia
+
+1083
+01:42:17.720 --> 01:42:22.720
+de Mahalanobis normalizada, pero para una cijla,
+
+1084
+01:42:22.720 --> 01:42:24.720
+me gusta mucho más.
+
+1085
+01:42:24.720 --> 01:42:27.720
+Si digo que mañana compartiera susiones del proyecto,
+
+1086
+01:42:27.720 --> 01:42:29.720
+mañana lo vamos a practicar,
+
+1087
+01:42:29.720 --> 01:42:33.720
+básicamente el mini proyecto vamos a agarrar un poco de código,
+
+1088
+01:42:33.720 --> 01:42:36.720
+pero eso quiero que practiquen trabajando con los ejemplitos que están ahí,
+
+1089
+01:42:36.720 --> 01:42:39.720
+no van a tener que programar, ni hacer algoritmos,
+
+1090
+01:42:39.720 --> 01:42:41.720
+siquiera menos quieren realmente hacerlo,
+
+1091
+01:42:41.720 --> 01:42:44.720
+pero básicamente vamos a carrar un conjunto de datos,
+
+1092
+01:42:44.720 --> 01:42:50.720
+y la mi lo que me importa es que demuestren que pueden tomar decisiones
+
+1093
+01:42:50.720 --> 01:42:53.720
+en base a qué tipo de modelo deben utilizar,
+
+1094
+01:42:53.720 --> 01:42:57.720
+qué tipo de técnica de deben utilizar,
+
+1095
+01:42:57.720 --> 01:43:00.720
+o pueden probar varias técnicas y hacer comparaciones
+
+1096
+01:43:00.720 --> 01:43:03.720
+y que las comparaciones que hayan tenido sentido.
+
+1097
+01:43:05.720 --> 01:43:07.720
+Sí, tengo lo que me recuerdas,
+
+1098
+01:43:07.720 --> 01:43:09.720
+mañana les debo decir que en qué consiste el mini proyecto.
+
+1099
+01:43:09.720 --> 01:43:13.840
+Algunos te preguntan a parte,
+
+1100
+01:43:13.840 --> 01:43:18.240
+Haron, pregunto de la mini proyecto, si es un proyecto va a ser eso,
+
+1101
+01:43:18.240 --> 01:43:21.240
+vamos a hacer un poquito lo que hemos estado haciendo ahorita.
+
+1102
+01:43:21.240 --> 01:43:24.240
+Bueno, ganes a los 100 de eso, ahorita no lo hemos visto en clase,
+
+1103
+01:43:24.240 --> 01:43:26.240
+que son los laboratorios con lo de Iris,
+
+1104
+01:43:26.240 --> 01:43:29.240
+pero no va a ser los datos de Iris, van a ser otros datos,
+
+1105
+01:43:29.240 --> 01:43:33.240
+y le de esta en qué podamos comparar las diferentes,
+
+1106
+01:43:33.240 --> 01:43:38.240
+técnicas o parámetros que hemos utilizado para compararnos.
+
+1107
+01:43:40.240 --> 01:43:42.240
+Se los va a dar conjunto de datos nuevos,
+
+1108
+01:43:42.240 --> 01:43:45.240
+les voy a decir, tengan este programa,
+
+1109
+01:43:45.240 --> 01:43:48.240
+hagan el análisis como,
+
+1110
+01:43:48.240 --> 01:43:54.240
+partir de esos datos y respondan ciertas preguntas acerca de qué es mejor o qué es peor,
+
+1111
+01:43:54.240 --> 01:43:59.240
+o qué creen que cuál es la mejor solución y cuplicar una cosa en ese sentido.
+
+1112
+01:43:59.240 --> 01:44:00.240
+Vamos a hacer.
+
+1113
+01:44:01.240 --> 01:44:04.240
+Y que esas también un pequeño púdiscos, algunas preguntas,
+
+1114
+01:44:04.240 --> 01:44:11.360
+van a aseguraros que todo está bien.
+
+1115
+01:44:11.360 --> 01:44:13.360
+Pues si no hay nada más,
+
+1116
+01:44:13.360 --> 01:44:15.360
+pues quedamos hasta aquí,
+
+1117
+01:44:15.360 --> 01:44:18.360
+yo les paso la grabación el día de mañana,
+
+1118
+01:44:18.360 --> 01:44:21.360
+está notada con un día en pasarme el día de la grabación
+
+1119
+01:44:21.360 --> 01:44:23.360
+y procesarlo este Zoom,
+
+1120
+01:44:23.360 --> 01:44:27.360
+entonces, porque mañana antes de mediodía ya debe estar la liga y hacer las compart.
+
+1121
+01:44:27.360 --> 01:44:30.360
+No, de hecho, y en la noche me la debe compartir
+
+1122
+01:44:30.360 --> 01:44:32.360
+y mañana la mañana se las comparten.
+
+1123
+01:44:32.360 --> 01:44:36.160
+Si no hay nada más,
+
+1124
+01:44:36.160 --> 01:44:37.160
+luego de mañana,
+
+1125
+01:44:37.160 --> 01:44:39.160
+la aseguraré que mañana ya funciona en mi audio y los puedes escuchar.
+
+1126
+01:44:39.160 --> 01:44:41.160
+Y pues hasta entonces,
+
+1127
+01:44:41.160 --> 01:44:43.160
+cuídense y nos vemos mañana.
+
+1128
+01:44:43.160 --> 01:44:50.310
+Gracias, profesor, mañana.
+
+1129
+01:44:50.310 --> 01:44:54.160
+Gracias, señora.
+
+1130
+01:44:54.160 --> 01:45:06.690
+Voy a dejar de grabar, ahorita.

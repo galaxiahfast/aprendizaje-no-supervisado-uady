@@ -3,8 +3,10 @@
 ## Miniproyecto 1 — Agrupamiento
 
 - Peso: **30 %**.
-- Estado: enunciado publicado.
-- [Enunciado oficial en PDF](https://cursosfmat.github.io/Aprendizaje_No_Supervisado/Miniproyecto_1/Miniproyecto1-Agrupamiento.pdf).
+- Estado: enunciado y conjunto de datos descargados.
+- [Guía y lista de control](miniproyecto-01-agrupamiento/resumen-miniproyecto-01.md).
+- [Enunciado local](miniproyecto-01-agrupamiento/enunciado-miniproyecto-01-agrupamiento.pdf).
+- Entrega indicada en el documento oficial: **sesión 6**. Si el profesor comunicó una prórroga por correo o Zoom, debe prevalecer ese aviso.
 
 ## Miniproyecto 2 — Reducción de dimensionalidad
 
