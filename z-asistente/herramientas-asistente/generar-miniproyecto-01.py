@@ -56,7 +56,6 @@ from IPython.display import display
 from pandas.plotting import scatter_matrix
 from scipy.cluster.hierarchy import dendrogram, linkage
 from sklearn.cluster import KMeans, AgglomerativeClustering, DBSCAN, HDBSCAN
-from sklearn.decomposition import PCA
 from sklearn.metrics import (
     adjusted_rand_score,
     calinski_harabasz_score,
@@ -67,7 +66,6 @@ from sklearn.metrics import (
 from sklearn.mixture import GaussianMixture
 from sklearn.neighbors import NearestNeighbors
 from sklearn.preprocessing import StandardScaler
-from sklearn.tree import DecisionTreeClassifier, plot_tree
 
 warnings.filterwarnings("ignore", category=FutureWarning)
 pd.set_option("display.max_columns", 20)
@@ -356,8 +354,9 @@ print("Tamaños (-1 significa ruido):", dict(zip(valores, conteos)))
 """)
 
 code(r"""
-# La proyección PCA se usa sólo para visualizar; los modelos se ajustaron en siete dimensiones.
-proyeccion = PCA(n_components=2).fit_transform(X_escalado)
+# Para comparar los resultados uso dos medidas originales; todos los modelos se ajustaron con las siete variables estandarizadas.
+x_visual = datos["area"].to_numpy()
+y_visual = datos["asimetria"].to_numpy()
 orden_metodos = [
     "K-medias (3)", "Jerárquico ward", "Jerárquico single", "Jerárquico complete",
     "Jerárquico average", "GMM full (4)", "DBSCAN", "HDBSCAN",
@@ -370,13 +369,13 @@ for ax, nombre in zip(ejes.ravel(), orden_metodos):
         mascara = etiquetas == grupo
         color = "black" if grupo == -1 else plt.cm.tab10(int(grupo) % 10)
         etiqueta = "ruido" if grupo == -1 else f"grupo {grupo}"
-        ax.scatter(proyeccion[mascara, 0], proyeccion[mascara, 1], s=24, alpha=0.75,
+        ax.scatter(x_visual[mascara], y_visual[mascara], s=24, alpha=0.75,
                    color=color, label=etiqueta)
     ax.set_title(nombre)
-    ax.set_xlabel("CP1")
-    ax.set_ylabel("CP2")
+    ax.set_xlabel("Área")
+    ax.set_ylabel("Asimetría")
     ax.legend(fontsize=7, frameon=False)
-fig.suptitle("Agrupamientos proyectados en las dos primeras componentes", fontsize=14)
+fig.suptitle("Agrupamientos vistos en dos variables originales", fontsize=14)
 fig.tight_layout()
 plt.show()
 """)
@@ -539,24 +538,6 @@ for ax, columna in zip(ejes.ravel(), variables_clave):
 fig.suptitle("Variables que más distinguen los grupos de Ward", fontsize=14)
 fig.tight_layout()
 plt.show()
-
-# Árbol pequeño usado sólo como resumen descriptivo de las reglas del agrupamiento.
-arbol = DecisionTreeClassifier(max_depth=3, min_samples_leaf=8, random_state=SEMILLA)
-arbol.fit(datos, etiquetas_recomendadas)
-print(f"Exactitud descriptiva del árbol sobre estos datos: {arbol.score(datos, etiquetas_recomendadas):.3f}")
-
-fig, ax = plt.subplots(figsize=(15, 7))
-plot_tree(
-    arbol,
-    feature_names=datos.columns,
-    class_names=[f"grupo {g}" for g in sorted(np.unique(etiquetas_recomendadas))],
-    filled=True,
-    rounded=True,
-    impurity=False,
-    ax=ax,
-)
-ax.set_title("Reglas aproximadas que describen los grupos de Ward")
-plt.show()
 """)
 
 md(r"""
@@ -565,8 +546,6 @@ Los perfiles muestran que la separación principal está relacionada con el tama
 - un grupo reúne granos grandes y anchos;
 - otro concentra granos pequeños, con menor área y perímetro;
 - el tercero ocupa una zona intermedia y se distingue también por forma y asimetría.
-
-El árbol no reemplaza al agrupamiento ni implica causalidad. Sólo resume con reglas cortas qué variables permiten reproducir aproximadamente las etiquetas de Ward.
 
 ## 8. Conclusiones
 
