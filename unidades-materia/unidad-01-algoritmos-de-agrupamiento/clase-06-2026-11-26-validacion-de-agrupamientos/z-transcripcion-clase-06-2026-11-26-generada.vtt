@@ -1,0 +1,7516 @@
+WEBVTT
+
+1
+00:00:00.050 --> 00:00:05.050
+Listo, listo, y estamos grabando y entonces vamos a empezar.
+
+2
+00:00:05.050 --> 00:00:10.050
+Y vamos a empezar, platicando un poquito de, bueno, si tenías dudas de la sesión anterior,
+
+3
+00:00:10.050 --> 00:00:13.050
+la sesión anterior, ¿qué fue lo que vimos?
+
+4
+00:00:13.050 --> 00:00:15.050
+Seis ya estás en inglés, ¿no?
+
+5
+00:00:15.050 --> 00:00:16.050
+¿No?
+
+6
+00:00:16.050 --> 00:00:18.050
+Tengo un piso.
+
+7
+00:00:20.050 --> 00:00:21.050
+Aburramiento, ¿por qué?
+
+8
+00:00:22.050 --> 00:00:24.050
+Por identidad y es tectral, ¿no?
+
+9
+00:00:24.050 --> 00:00:27.050
+Que era vimos los metros de Debescan, H de Bescan,
+
+10
+00:00:27.050 --> 00:00:31.050
+y vimos lúbera, pero realmente uno que era una técnica que se decía espectral,
+
+11
+00:00:31.050 --> 00:00:37.050
+porque trabajaba haciendo un análisis de discomposición en valores propios y vectores propios de nematriz
+
+12
+00:00:37.050 --> 00:00:41.050
+de una de que describía las conexiones entre los puntos.
+
+13
+00:00:42.050 --> 00:00:46.050
+No lo mezclamos mucho fondo en eso, porque no había mucho tiempo, pero lo más importante es
+
+14
+00:00:46.050 --> 00:00:50.050
+que el Debescan, el H de Bescan y no Optics, que está poco muy afondo.
+
+15
+00:00:50.050 --> 00:00:54.050
+Pero el H de Bescan y el Debescan son metodos como se dice al presentativo,
+
+16
+00:00:54.050 --> 00:00:57.050
+y son los que vamos a trabajar.
+
+17
+00:00:57.050 --> 00:01:00.050
+Bien, y lo que nos queda por el día de hoy es el ver en la sesión,
+
+18
+00:01:00.050 --> 00:01:02.050
+la sexta sesión del curso.
+
+19
+00:01:02.050 --> 00:01:08.050
+Voy a compartir mi pantalla para que veamos un poquito que en que parte del curso estamos antes de continuar.
+
+20
+00:01:08.050 --> 00:01:14.050
+Entonces, vamos a compartir el desktop 2 que es este.
+
+21
+00:01:15.050 --> 00:01:22.360
+Y me imagino que ahorita deben estar ustedes viendo, están viendo lo que yo soy viendo.
+
+22
+00:01:23.360 --> 00:01:25.360
+Una página web.
+
+23
+00:01:25.360 --> 00:01:26.360
+Sí, sí, sí.
+
+24
+00:01:26.360 --> 00:01:30.360
+A ver, no es la página web del curso, la voy a ser más grande para que vea un más claro.
+
+25
+00:01:30.360 --> 00:01:33.360
+Estamos ahorita en la sesión 6.
+
+26
+00:01:34.360 --> 00:01:38.360
+Y lo que vamos a ver hoy es la ligación e interpretación de agrupamiento.
+
+27
+00:01:38.360 --> 00:01:44.360
+Ya no vamos a ver nuevos metodos de agrupamiento, si no que vamos a ver técnicas de validación e interpretación,
+
+28
+00:01:44.360 --> 00:01:46.360
+algunas de ellas ya las hemos mencionado antes.
+
+29
+00:01:47.360 --> 00:01:50.360
+La esta de RAM indice de RAM ha costado,
+
+30
+00:01:50.360 --> 00:01:54.360
+a lo hemos mencionado mucho antes, pero no me hemos explicado que era y ahorita lo vamos a explicar.
+
+31
+00:01:55.360 --> 00:01:59.360
+Una técnica de información utodormalizada.
+
+32
+00:01:59.360 --> 00:02:04.360
+Y vamos a ver como podemos saber que nuestra agrupación funciona o no funciona.
+
+33
+00:02:04.360 --> 00:02:06.360
+Es una parte muy importante de un proceso,
+
+34
+00:02:06.360 --> 00:02:10.360
+podemos tener unos datos y vamos a explicar de qué se trata eso.
+
+35
+00:02:10.360 --> 00:02:15.360
+Y es en esa sesión donde vamos a hacer la, como se dice,
+
+36
+00:02:15.360 --> 00:02:22.360
+a plantea el mini proyecto que antes de empezar vamos a practicar un poco de eso para que puedan salir dudas de una vez.
+
+37
+00:02:22.360 --> 00:02:28.360
+El mini proyecto, la la la descripción del mini proyecto,
+
+38
+00:02:28.360 --> 00:02:31.360
+es traqui, no dice mini proyecto 1.pdf,
+
+39
+00:02:31.360 --> 00:02:36.930
+básicamente vamos a jugar con una base de datos que se llama SIX,
+
+40
+00:02:36.930 --> 00:02:43.930
+de la de la conociema, del del repositorio de la prensa automático de la Universidad de California en Irving
+
+41
+00:02:44.930 --> 00:02:49.930
+y lo que deben hacer es producir es una web de de Jupyter Ejeitaban.
+
+42
+00:02:49.930 --> 00:02:54.930
+Esas es el manera individual, la interesa de sesión 6, no es la sesión 6.
+
+43
+00:02:54.930 --> 00:02:57.930
+Oye se refiere, es lo tampoco más.
+
+44
+00:02:57.930 --> 00:03:00.930
+Yo esperaría que me lo entreguen una semana después,
+
+45
+00:03:00.930 --> 00:03:04.930
+o sea yo esperaría recibirlo hasta el jueves a las 12 de la noche.
+
+46
+00:03:04.930 --> 00:03:08.930
+Para el viernes al toya no hay mecanismo para que me lo suban,
+
+47
+00:03:08.930 --> 00:03:11.930
+voy a crear un, se ha comentado con los profesores como lo habían hecho,
+
+48
+00:03:12.930 --> 00:03:15.930
+pero pues van a tener como se dice,
+
+49
+00:03:15.930 --> 00:03:18.930
+voy a crear un formulario de forms,
+
+50
+00:03:18.930 --> 00:03:21.930
+donde se van a capturar su, su, su, para subir su notebook,
+
+51
+00:03:21.930 --> 00:03:22.930
+que ya se ya quedará registrado.
+
+52
+00:03:22.930 --> 00:03:24.930
+Entonces no hay un mecanismo para que lo suban,
+
+53
+00:03:24.930 --> 00:03:28.930
+o sea que si ahorita salen y corriendo van y hacen su, su proyecto,
+
+54
+00:03:28.930 --> 00:03:30.930
+lo quieren subir hoy, no van a poder hoy,
+
+55
+00:03:30.930 --> 00:03:34.930
+espero que ya mañana esté, hay una liga ahí también en la página patón,
+
+56
+00:03:34.930 --> 00:03:38.930
+te pueden subir eso y nada, entonces el,
+
+57
+00:03:38.930 --> 00:03:42.930
+el objetivo es básicamente comparar la forma rigurosa,
+
+58
+00:03:42.930 --> 00:03:44.930
+algoritmo y de abrupamiento,
+
+59
+00:03:44.930 --> 00:03:47.930
+viste o se nos ha unidad uno sobre el conjunto de datos reales,
+
+60
+00:03:47.930 --> 00:03:50.930
+tenemos su conjunto de datos que son vinticiones de semillas,
+
+61
+00:03:50.930 --> 00:03:53.930
+y lo que queremos es que usas lo vean,
+
+62
+00:03:53.930 --> 00:03:55.930
+analicen los datos y vean,
+
+63
+00:03:55.930 --> 00:03:59.930
+hagan el sujo completo, vean, exploren los datos,
+
+64
+00:03:59.930 --> 00:04:01.930
+si hay que hacer prepresamiento lo hagan,
+
+65
+00:04:01.930 --> 00:04:06.930
+elija de una manera, el número de grupos, ajusten los modelos,
+
+66
+00:04:06.930 --> 00:04:10.930
+validación interna, estabilidad, validación exena y interpretación de los grupos.
+
+67
+00:04:10.930 --> 00:04:13.930
+Quedan parte del material que se requiere para eso,
+
+68
+00:04:13.930 --> 00:04:16.930
+está en todos los notebooks que se han quedado plasmados,
+
+69
+00:04:16.930 --> 00:04:19.930
+aunque no hemos realizado mucha detalle, pero son bastante explicativos
+
+70
+00:04:19.930 --> 00:04:22.930
+que están cada una de los sesiones del curso, ¿no?
+
+71
+00:04:22.930 --> 00:04:24.930
+La parte que a mí me es más interesa,
+
+72
+00:04:24.930 --> 00:04:29.930
+la parte que se va a evaluar es los bloques en Markov,
+
+73
+00:04:29.930 --> 00:04:34.930
+donde ustedes van a poner sus, como se dice, sus conclusiones, ¿no?
+
+74
+00:04:34.930 --> 00:04:37.930
+Entonces lo que se espera es que ponen el código,
+
+75
+00:04:37.930 --> 00:04:40.930
+pero no solo el código, sino también de manera explícita,
+
+76
+00:04:40.930 --> 00:04:44.930
+hagan bloques de Markdown, perdón, no más copo,
+
+77
+00:04:44.930 --> 00:04:47.930
+más down, donde pongan sus conclusiones, ¿no?
+
+78
+00:04:47.930 --> 00:04:50.930
+Los datos es un conjunto de 210 granos,
+
+79
+00:04:50.930 --> 00:04:52.930
+hay de tres variedades,
+
+80
+00:04:52.930 --> 00:04:57.930
+cama, cama rosa y canadian, o canadian,
+
+81
+00:04:57.930 --> 00:05:00.930
+estamos en México, cada 70 que dan de cada uno,
+
+82
+00:05:00.930 --> 00:05:04.930
+y de esos 70 granos se miden el área del grano,
+
+83
+00:05:04.930 --> 00:05:08.930
+el perímetro del grano, eso las hace una partida en más que en el de rayos X,
+
+84
+00:05:08.930 --> 00:05:13.930
+capacidad, una medida de capacidad, la razón entre área y perímetro y esto,
+
+85
+00:05:13.930 --> 00:05:17.930
+básicamente que tanto que tan companto es el grano,
+
+86
+00:05:17.930 --> 00:05:21.930
+el largo del grano, el ancho del grano, un cuoficiente de asymmétricos,
+
+87
+00:05:21.930 --> 00:05:26.930
+el largo del surco, y bueno, hay un taco,
+
+88
+00:05:26.930 --> 00:05:28.930
+una taco, una que es la variedad,
+
+89
+00:05:28.930 --> 00:05:30.930
+que eso no nos va a servir para hacer el trabajo,
+
+90
+00:05:30.930 --> 00:05:33.930
+es donde digamos ese es el resultado de la tarea,
+
+91
+00:05:33.930 --> 00:05:37.930
+esto es el valor donde ya la gente que generó la base de datos,
+
+92
+00:05:37.930 --> 00:05:40.930
+no es de cada tipo, es una de estas, ¿no?
+
+93
+00:05:40.930 --> 00:05:42.930
+El archivo no puede escargar de aquí,
+
+94
+00:05:42.930 --> 00:05:44.930
+si le dan clic, los manda a la página,
+
+95
+00:05:44.930 --> 00:05:49.930
+la página sería esta, y se fijan a que parece download,
+
+96
+00:05:49.930 --> 00:05:52.930
+es un archivo.zip, que si los comprimen,
+
+97
+00:05:52.930 --> 00:06:06.620
+hay un archivo que se llama 6.txt y esto lo pueden abrir y cargar como usando pandas,
+
+98
+00:06:06.620 --> 00:06:08.620
+básicamente, es que es que es que es decir,
+
+99
+00:06:08.620 --> 00:06:12.620
+es datacel.txt y bueno, esto se le han caído para que si lo veinte le importe,
+
+100
+00:06:12.620 --> 00:06:15.620
+no pueden empezar a trabajar con los datos.
+
+101
+00:06:15.620 --> 00:06:17.620
+Los métodos que deben utilizar es que medias,
+
+102
+00:06:17.620 --> 00:06:20.620
+agrobamento gerarico, glomerativo,
+
+103
+00:06:20.620 --> 00:06:22.620
+con al menos seres quiterios de inglase,
+
+104
+00:06:22.620 --> 00:06:27.620
+entre ellos tiene que estar guarden las de simple y a tuy,
+
+105
+00:06:27.620 --> 00:06:29.620
+y se tienen que incluir al menos un dendograma,
+
+106
+00:06:29.620 --> 00:06:31.620
+la gráfica de dendograma,
+
+107
+00:06:31.620 --> 00:06:33.620
+tienen que hacer modelos de mezclas daucianas,
+
+108
+00:06:33.620 --> 00:06:36.620
+con al menos dos tipos de matriz de covarianza,
+
+109
+00:06:36.620 --> 00:06:38.620
+yo recomiendo que de los métodos de matriz de covarianza,
+
+110
+00:06:38.620 --> 00:06:42.620
+traten cualquiera de ellas y la completa,
+
+111
+00:06:42.620 --> 00:06:43.620
+se acuerdan que a mi método completo,
+
+112
+00:06:43.620 --> 00:06:49.620
+que era la matriz de covarianza independiente para cada uno de los cúmulos,
+
+113
+00:06:49.620 --> 00:06:52.620
+eso es la mejor, la más costosa,
+
+114
+00:06:52.620 --> 00:06:54.620
+pero no se en muchos datos, no solo doscientos días datos,
+
+115
+00:06:54.620 --> 00:06:58.620
+entonces, y son poquitas dimensiones, son seis dimensiones,
+
+116
+00:06:58.620 --> 00:07:00.620
+siete dimensiones de las que tenemos que trabajar.
+
+117
+00:07:00.620 --> 00:07:05.620
+Entonces, no he duplicado trabajo, trabaja con la completa y con otra,
+
+118
+00:07:05.620 --> 00:07:08.620
+hagan el dbscad y el hdbscad.
+
+119
+00:07:08.620 --> 00:07:12.620
+Si quieren jugar, pueden hacer loctics y hacer proponentes petral.
+
+120
+00:07:12.620 --> 00:07:15.620
+El continuo del notebook tiene que vender una introducción
+
+121
+00:07:15.620 --> 00:07:16.620
+por eso plantea el problema,
+
+122
+00:07:16.620 --> 00:07:21.620
+una exploración de emplosamiento, donde hagan una análisis de los datos que hay ahí,
+
+123
+00:07:21.620 --> 00:07:26.620
+tiene que ver, tiene que hacer un número de grupos,
+
+124
+00:07:26.620 --> 00:07:28.620
+por lo que tiene que haber test criterios, el método de codo,
+
+125
+00:07:28.620 --> 00:07:31.620
+el método de silueta, que ya vimos hasta ahorita,
+
+126
+00:07:31.620 --> 00:07:35.620
+creo el método de bbscad y calinizar a base, que vimos ahorita,
+
+127
+00:07:35.620 --> 00:07:41.620
+y el método de bic de gm, que se ilud mencionamos antes.
+
+128
+00:07:41.620 --> 00:07:44.620
+Y discusión de los criterios, si los criterios coinciden,
+
+129
+00:07:44.620 --> 00:07:49.620
+o sea, vemos cuando el tema es van a decir cuál es el valor óptimo de cabo,
+
+130
+00:07:49.620 --> 00:07:53.620
+por ejemplo, ¿por qué elegimos el valor de que elegimos?
+
+131
+00:07:53.620 --> 00:07:56.620
+¿Encontramos y por qué no?
+
+132
+00:07:56.620 --> 00:07:58.620
+Y tenemos que aplicar los métodos.
+
+133
+00:07:58.620 --> 00:08:01.620
+Tenemos que proponer parámetros, por ejemplo,
+
+134
+00:08:01.620 --> 00:08:05.620
+y entonces dice justificada que significa que antes de poner el código,
+
+135
+00:08:05.620 --> 00:08:08.620
+donde invocan a los métodos, digan en ese caso,
+
+136
+00:08:08.620 --> 00:08:13.620
+utilizamos caméries y elegimos cago al atanto y decimos que lo iniciara de tanto.
+
+137
+00:08:13.620 --> 00:08:16.620
+O tal manera, o creen esa licenciación fuera aleatoria,
+
+138
+00:08:16.620 --> 00:08:20.620
+o fuera con camis más más, o cualquier cosa.
+
+139
+00:08:20.620 --> 00:08:22.620
+Y que haya una licenciación, ¿no?
+
+140
+00:08:22.620 --> 00:08:25.620
+Hay una validación interna y de estabilidad,
+
+141
+00:08:25.620 --> 00:08:28.620
+eso lo vamos a saber hoy, el método de bbscad y calinzki,
+
+142
+00:08:28.620 --> 00:08:31.620
+jara más, todos los métodos, indicar cómo se tratan eso,
+
+143
+00:08:31.620 --> 00:08:35.620
+que se hace con los futos de ruido y hacer una validación externa,
+
+144
+00:08:35.620 --> 00:08:39.620
+o están deslando los términos de AI y NMAC,
+
+145
+00:08:40.620 --> 00:08:42.620
+también vamos a ver el día de hoy,
+
+146
+00:08:42.620 --> 00:08:45.620
+una interpretación de grupos y unas conclusiones.
+
+147
+00:08:45.620 --> 00:08:48.620
+Y bueno, y esas son cosas las que tienen que hacer,
+
+148
+00:08:48.620 --> 00:08:50.620
+lo que debe cumplir.
+
+149
+00:08:50.620 --> 00:08:52.620
+El nombre de archivo que tiene que añadir,
+
+150
+00:08:52.620 --> 00:08:55.620
+tiene que llamarse MPU, un mini proyecto 1,
+
+151
+00:08:55.620 --> 00:08:58.620
+apellido, temero, su nombre primero, punto, y PNB,
+
+152
+00:08:58.620 --> 00:09:01.620
+y tiene que estar ejecutado cuando lo suban.
+
+153
+00:09:01.620 --> 00:09:03.620
+Aconecto que el, como se llama,
+
+154
+00:09:03.620 --> 00:09:08.620
+los notebooks de Jupyter y ese tipo de cosas cuando se ejecutan,
+
+155
+00:09:09.620 --> 00:09:10.620
+sea más que no hay algo resultado,
+
+156
+00:09:10.620 --> 00:09:11.620
+o sea, todos los datos,
+
+157
+00:09:11.620 --> 00:09:12.620
+entonces, que significa que eso,
+
+158
+00:09:12.620 --> 00:09:14.620
+que no se tiene que volver a ejecutar para evaluarlos,
+
+159
+00:09:14.620 --> 00:09:17.620
+sino que yo simplemente puedo abrir los archivos
+
+160
+00:09:17.620 --> 00:09:19.620
+y ver que obtuvieron.
+
+161
+00:09:20.620 --> 00:09:22.620
+La fecha de sesión 6 del fuso,
+
+162
+00:09:22.620 --> 00:09:25.620
+Tachy tienen que ser la sesión 9 del curso, ¿no?
+
+163
+00:09:25.620 --> 00:09:27.620
+Voy a hacer hoy 6,
+
+164
+00:09:27.620 --> 00:09:29.620
+mañones 7, 8, 9,
+
+165
+00:09:29.620 --> 00:09:31.620
+10, la sesión 10 del curso.
+
+166
+00:09:31.620 --> 00:09:32.620
+Eso está mal,
+
+167
+00:09:32.620 --> 00:09:34.620
+luego lo corrí, esto lo es como bien.
+
+168
+00:09:34.620 --> 00:09:37.620
+Pero pueden ser las sesiones 10 del curso.
+
+169
+00:09:39.620 --> 00:09:42.620
+La validación de cada uno de los criterios se mencionan arriba,
+
+170
+00:09:42.620 --> 00:09:43.620
+vale esto.
+
+171
+00:09:45.620 --> 00:09:47.620
+Aquí hay una referencia,
+
+172
+00:09:47.620 --> 00:09:48.620
+no es necesario que la revisen,
+
+173
+00:09:48.620 --> 00:09:52.620
+si quisieran ver acerca de estos métodos de este tipo de cosas.
+
+174
+00:09:54.620 --> 00:09:56.620
+Bueno, más que más que más de esa referencia,
+
+175
+00:09:56.620 --> 00:09:58.620
+es la referencia de dataset, ¿no?
+
+176
+00:09:58.620 --> 00:10:00.620
+Entonces, ¿cómo se construye el dataset?
+
+177
+00:10:00.620 --> 00:10:03.620
+Si quieren averiguar por qué y cómo eligieron eso,
+
+178
+00:10:03.620 --> 00:10:07.620
+lo pueden encontrar a quien.
+
+179
+00:10:10.660 --> 00:10:12.660
+Pero es necesario que lo revisen realmente,
+
+180
+00:10:12.660 --> 00:10:15.660
+lo único que tienen que saber es que hay ediciones de granos
+
+181
+00:10:15.660 --> 00:10:16.660
+y que tienen esos lados.
+
+182
+00:10:16.660 --> 00:10:21.010
+¿Alguna pregunta respecto de esto por ahorita?
+
+183
+00:10:21.010 --> 00:10:25.010
+Entonces, profe, entiendo que tenemos la última columna
+
+184
+00:10:25.010 --> 00:10:28.010
+que ya ha crecido los clósseres.
+
+185
+00:10:28.010 --> 00:10:29.010
+¿El correcto?
+
+186
+00:10:29.010 --> 00:10:34.010
+La última columna que viene los datos es la número 8 y se identifica
+
+187
+00:10:34.010 --> 00:10:36.010
+en aquí lo que tenemos que irmos todos los datos
+
+188
+00:10:36.010 --> 00:10:38.010
+y aquí decimos la columna variedad,
+
+189
+00:10:39.010 --> 00:10:41.010
+donde ya están los resultados, la gratificación,
+
+190
+00:10:41.010 --> 00:10:44.010
+la quitamos, decimos que los datos van a ser los datos
+
+191
+00:10:44.010 --> 00:10:47.010
+y eliminamos la columna variedad.
+
+192
+00:10:47.010 --> 00:10:51.010
+Entonces, ninguna métrica hacemos comparación con esa columna.
+
+193
+00:10:51.010 --> 00:10:53.010
+No, pero para los címicas,
+
+194
+00:10:53.010 --> 00:10:56.010
+ARY y NMI, ¿qué vamos a usar ahorita?
+
+195
+00:10:56.010 --> 00:10:58.010
+posiblemente si no vamos a necesitar
+
+196
+00:10:58.010 --> 00:11:00.010
+compararlo con tres escos.
+
+197
+00:11:00.010 --> 00:11:02.010
+Entonces, por eso los datos los vamos a guardar aquí.
+
+198
+00:11:02.010 --> 00:11:05.010
+En variedad tenemos datos de variedad,
+
+199
+00:11:05.010 --> 00:11:07.010
+lo vamos a guardar en una variable que se llama variedad
+
+200
+00:11:07.010 --> 00:11:10.010
+y ahí van a estar asociados en datos.
+
+201
+00:11:12.010 --> 00:11:13.010
+Que es para la validación externa,
+
+202
+00:11:13.010 --> 00:11:16.010
+que son los métodos de ARY y NMI que vimos ahorita.
+
+203
+00:11:17.010 --> 00:11:18.010
+¿Sí que era claro?
+
+204
+00:11:19.010 --> 00:11:20.010
+¿Con qué profe, gracias?
+
+205
+00:11:20.010 --> 00:11:21.010
+Muy bien.
+
+206
+00:11:22.010 --> 00:11:25.010
+Bueno, pues vamos a continuar ahora a cientar de lleno
+
+207
+00:11:25.010 --> 00:11:27.010
+a lo que se trata de la unidad,
+
+208
+00:11:27.010 --> 00:11:28.010
+todo el método de validación.
+
+209
+00:11:28.010 --> 00:11:30.010
+¿Puedes repagar el clófono, por favor?
+
+210
+00:11:30.010 --> 00:11:31.010
+¿No te digo?
+
+211
+00:11:31.010 --> 00:11:34.060
+No, es culpa.
+
+212
+00:11:34.060 --> 00:11:37.200
+No he cuidado.
+
+213
+00:11:38.200 --> 00:11:39.200
+Vamos a comenzar.
+
+214
+00:11:39.200 --> 00:11:41.200
+Voy a pasar a la presentación.
+
+215
+00:11:41.200 --> 00:11:43.200
+Bueno, esto me regreso acá.
+
+216
+00:11:43.200 --> 00:11:45.200
+Esta es la página web, la voy a minimizar.
+
+217
+00:11:47.200 --> 00:11:48.200
+Entonces, estamos en esto.
+
+218
+00:11:48.200 --> 00:11:50.200
+Estamos en la parte de
+
+219
+00:11:53.200 --> 00:11:55.200
+validación y interpretación de agrupamientos.
+
+220
+00:11:55.200 --> 00:11:57.200
+Aprejiza que nos he improvisado.
+
+221
+00:11:57.200 --> 00:11:58.200
+Algorimos de agrupoquenta.
+
+222
+00:12:01.250 --> 00:12:03.250
+No sé si le quedaba lo pendiente de la clase anterior,
+
+223
+00:12:03.250 --> 00:12:04.250
+creo que no, ¿verdad?
+
+224
+00:12:06.250 --> 00:12:07.250
+Me queda...
+
+225
+00:12:08.250 --> 00:12:10.250
+Había creído una última lamina que dije,
+
+226
+00:12:10.250 --> 00:12:12.250
+lo vamos a ver la clase que entra y creo que no la vi.
+
+227
+00:12:13.250 --> 00:12:14.250
+Déjeme dar más de realizar.
+
+228
+00:12:15.250 --> 00:12:22.500
+Pero es la verdad, me he mencionado
+
+229
+00:12:22.500 --> 00:12:24.500
+de una comparación entre todos los métodos, ¿no, profe?
+
+230
+00:12:25.500 --> 00:12:27.500
+Sí, para eso pasa que veinte lo que estamos los vamos a ver
+
+231
+00:12:27.500 --> 00:12:28.500
+un poquito ahorita, ¿no?
+
+232
+00:12:29.500 --> 00:12:30.500
+Me agenda de la sesión.
+
+233
+00:12:32.500 --> 00:12:35.060
+Paso a los resultados,
+
+234
+00:12:35.060 --> 00:12:36.060
+comprociéndose el laboratorio.
+
+235
+00:12:36.060 --> 00:12:37.060
+Pero por eso es del laboratorio.
+
+236
+00:12:39.060 --> 00:12:40.060
+No era aquí.
+
+237
+00:12:40.060 --> 00:12:46.540
+No, creo todos los que lo vivimos.
+
+238
+00:12:47.540 --> 00:12:48.540
+No, no, no, no, no, no.
+
+239
+00:12:48.540 --> 00:12:49.540
+Nos quedó nada. Si lo vimos.
+
+240
+00:12:49.540 --> 00:12:50.540
+Bien, entonces, ¿concionamos con este tema de ahora?
+
+241
+00:12:53.910 --> 00:12:56.910
+La pregunta que nosotros tenemos aquí es la siguiente.
+
+242
+00:12:58.910 --> 00:13:00.910
+¿Cómo sabemos si un agrupamiento es buena?
+
+243
+00:13:03.910 --> 00:13:04.910
+Tenemos un agorismo, obviamente,
+
+244
+00:13:04.910 --> 00:13:06.910
+cuando trabajamos con esos métodos nos pervisados,
+
+245
+00:13:07.910 --> 00:13:09.910
+nos hagamos cuál es el alaq.
+
+246
+00:13:10.910 --> 00:13:14.910
+La pretenencia de cada dato o cada elemento de nuestro conjunto de datos,
+
+247
+00:13:15.910 --> 00:13:17.910
+¿a qué clase pertenece en nuestros objetivos,
+
+248
+00:13:17.910 --> 00:13:18.910
+clasificando en varias clases?
+
+249
+00:13:19.910 --> 00:13:20.910
+Si es saber qué clase pertenece.
+
+250
+00:13:21.910 --> 00:13:23.910
+Entonces, pues, ventrada,
+
+251
+00:13:23.910 --> 00:13:25.910
+apesar de que ahorita en el ejemplo que estamos haciendo unita,
+
+252
+00:13:26.910 --> 00:13:27.910
+vamos a ver algo en los métodos externos,
+
+253
+00:13:27.910 --> 00:13:28.910
+donde si podemos validarlo,
+
+254
+00:13:31.910 --> 00:13:32.910
+en realidad no tenemos forma de saberlo.
+
+255
+00:13:33.910 --> 00:13:34.910
+Entonces, una buena pregunta es, bueno,
+
+256
+00:13:34.910 --> 00:13:36.910
+ya que le fijé que mis datos,
+
+257
+00:13:36.910 --> 00:13:38.910
+¿cómo podemos saber que mi agrupamiento es bueno?
+
+258
+00:13:39.910 --> 00:13:41.910
+¿Cómo les digo los casos?
+
+259
+00:13:41.910 --> 00:13:43.910
+Los ejemplos que hemos visto en clase aquí,
+
+260
+00:13:43.910 --> 00:13:45.910
+es muy bonito, porque son ejemplos donde lo vemos,
+
+261
+00:13:45.910 --> 00:13:47.910
+grupos de datos en dos dimensiones,
+
+262
+00:13:48.910 --> 00:13:50.910
+y es obvio darnos cuenta que si está bien hecho,
+
+263
+00:13:51.910 --> 00:13:52.910
+no está bien hecho,
+
+264
+00:13:52.910 --> 00:13:54.910
+pero solamente contrajamos con datos con múltiples dimensiones,
+
+265
+00:13:55.910 --> 00:13:58.910
+como en el caso de las semillas,
+
+266
+00:13:59.910 --> 00:14:00.910
+que tiene siete dimensiones,
+
+267
+00:14:01.910 --> 00:14:06.910
+pues, en más difícil darnos cuenta si la agrupación es una buena agrupación o no,
+
+268
+00:14:06.910 --> 00:14:08.910
+no es tan fácil visualizar los datos para hacer eso.
+
+269
+00:14:09.910 --> 00:14:11.910
+Y siete son poquitas dimensiones,
+
+270
+00:14:11.910 --> 00:14:14.910
+entonces, podemos trabajar con datos que tengas cien dimensiones,
+
+271
+00:14:14.910 --> 00:14:18.910
+o cien cien dimensiones, y sigue siendo complejo y problema.
+
+272
+00:14:19.910 --> 00:14:23.910
+Entonces, la pregunta es, ¿cómo podemos saber si un agrupamiento es un buen agrupamiento?
+
+273
+00:14:24.910 --> 00:14:27.910
+Y para eso vamos a utilizar varios índices que nos pueden darnos
+
+274
+00:14:27.910 --> 00:14:29.910
+una idea de cilegro,
+
+275
+00:14:29.910 --> 00:14:30.910
+¿cómo? ¿no?
+
+276
+00:14:31.910 --> 00:14:33.910
+Primero vamos a hablar de los índices internos,
+
+277
+00:14:34.910 --> 00:14:36.910
+silueta, el debilbonding,
+
+278
+00:14:36.910 --> 00:14:38.910
+y el calinci jaramás,
+
+279
+00:14:38.910 --> 00:14:39.910
+que sabe como se pronuncia,
+
+280
+00:14:39.910 --> 00:14:41.910
+son unos peidos colatos y no me equivoco,
+
+281
+00:14:42.910 --> 00:14:44.910
+y vamos a hablar de índices externos,
+
+282
+00:14:44.910 --> 00:14:50.910
+que en este caso el AI y el método de información nudoanormalizada o NMA.
+
+283
+00:14:51.910 --> 00:14:54.910
+Vamos a arrupoco de estabilidad de arrupamientos
+
+284
+00:14:55.910 --> 00:15:00.910
+y vamos a haber perfilado de grupos y cómo básicamente presentados resultados.
+
+285
+00:15:01.910 --> 00:15:05.910
+En este caso hay un laboratorio que ya no vamos a utilizar el como se empa,
+
+286
+00:15:06.910 --> 00:15:10.910
+el conjunto de datos de las flores,
+
+287
+00:15:11.910 --> 00:15:14.910
+si no vamos a utilizar un conjunto de datos de análisis de vínose.
+
+288
+00:15:15.910 --> 00:15:18.910
+Hay un con una base de datos donde hay grupos de diferentes tipos de vínose
+
+289
+00:15:19.910 --> 00:15:23.910
+y lo que se hace es que se extraen mediciones de esos vínose,
+
+290
+00:15:23.910 --> 00:15:25.910
+o sea, de varias sustancias que deben tener los vínose,
+
+291
+00:15:26.910 --> 00:15:29.910
+y lo que se hace es tratar de hacer un placificado que nos diga
+
+292
+00:15:30.910 --> 00:15:35.910
+¿de qué tipo de víno es o placifique el tipo de víno que es en función de esas cantidades?
+
+293
+00:15:36.910 --> 00:15:39.910
+No lo automático, es lo que queremos hacer.
+
+294
+00:15:41.910 --> 00:15:45.910
+Entonces la pregunta es ¿cómo sabemos si un agrupamento es bueno o no es bueno?
+
+295
+00:15:47.910 --> 00:15:50.910
+El problema de tornadoes es que tenemos correos respuestas para los múltiples datos,
+
+296
+00:15:51.910 --> 00:15:53.910
+estamos caminando con K2,
+
+297
+00:15:54.910 --> 00:15:58.910
+aquí tenemos estos dos datos grupos, están muy bonitos, muy separados,
+
+298
+00:15:59.910 --> 00:16:04.910
+pero en realidad el ideal, lo de a nosotros podemos ver aquí visualmente que serían cuatro grupos,
+
+299
+00:16:04.910 --> 00:16:06.910
+pero tiene que decir que hayos.
+
+300
+00:16:07.910 --> 00:16:11.910
+Se le ponemos K2 a 3, pero también nos da una cosa que parece ser un buen resultado
+
+301
+00:16:12.910 --> 00:16:16.910
+y con K2 a 4 nos da una cosa que también podría ser un buen resultado.
+
+302
+00:16:17.910 --> 00:16:21.910
+Se le ponemos K2 a 6, también nos genera 6 cúmulos establez,
+
+303
+00:16:22.910 --> 00:16:26.910
+los dos de abajo los parten 2, pero se fija sus cúmulos que angsona y asente,
+
+304
+00:16:27.910 --> 00:16:29.910
+siguen siendo establez para hacer una solución valuable.
+
+305
+00:16:29.910 --> 00:16:34.910
+Entonces podemos hacer múltiples soluciones, pero solo una de ellas es la mejor o la idea.
+
+306
+00:16:35.910 --> 00:16:41.910
+La pregunta es ¿cómo sabemos si la agrupación que hicimos nuestros datos es la mejor que tenemos?
+
+307
+00:16:47.230 --> 00:16:51.230
+Entonces el problema es que siempre que tenemos algoritmos los va a resultar una protección,
+
+308
+00:16:53.230 --> 00:16:56.230
+es independientemente de la estructura que estén los datos.
+
+309
+00:16:57.230 --> 00:17:00.230
+Entonces tenemos que ser completamente uniformes y nada más hay una clase,
+
+310
+00:17:00.230 --> 00:17:03.230
+el sistema nos va a partir entonces, eso es un detalle.
+
+311
+00:17:04.230 --> 00:17:09.230
+Cuando tenemos K2 4 5, tenemos 4 partenciones distintas, ¿cuál es la mejor?
+
+312
+00:17:10.230 --> 00:17:13.230
+No hay etiquetas, no sabemos cuál es etiqueta real la que protege ese cada grupo,
+
+313
+00:17:14.230 --> 00:17:16.230
+no estamos criterios que se lo usen esos datos.
+
+314
+00:17:17.230 --> 00:17:20.230
+Hay formas de devagar, tenemos una validación interna,
+
+315
+00:17:21.230 --> 00:17:23.230
+donde utilizamos los datos y la participación.
+
+316
+00:17:23.230 --> 00:17:28.630
+O sea, tenemos los datos curudos y la participación que realizamos,
+
+317
+00:17:29.630 --> 00:17:32.630
+y queremos saber si los grupos son compactos y estenceparamos.
+
+318
+00:17:33.630 --> 00:17:36.630
+Y para eso hay tres métodos básicamente, el método silueta,
+
+319
+00:17:37.630 --> 00:17:40.630
+el método Davis-Bultine y el método de Calin-Kihara-Baz.
+
+320
+00:17:41.630 --> 00:17:43.630
+Podemos ser una validación relativa,
+
+321
+00:17:44.630 --> 00:17:50.260
+comparar varias particiones, con distintos casos, algoritmos,
+
+322
+00:17:51.260 --> 00:17:53.260
+con el mismo índice y el lige, ¿cuál es la mejor?
+
+323
+00:17:53.260 --> 00:17:56.260
+Tenemos una validación externa, que significa,
+
+324
+00:17:57.260 --> 00:18:01.260
+en comparar una partición de referencia coincide con esas clases conocidas.
+
+325
+00:18:02.260 --> 00:18:07.260
+En ese caso, una partición de referencia puede ser que tengamos algunos datos,
+
+326
+00:18:08.260 --> 00:18:11.260
+sepamos que hay algunos datos que sí sabemos lo que clase pertenece,
+
+327
+00:18:12.260 --> 00:18:14.260
+o bien tengamos clases etiquetadas, ¿no?
+
+328
+00:18:15.260 --> 00:18:17.260
+De las zonas que nos puede servir para evaluar sobre todo métodos
+
+329
+00:18:18.260 --> 00:18:21.260
+y aprender un poco acerca de cómo funcionan esos algoritmos.
+
+330
+00:18:21.260 --> 00:18:24.260
+Podemos tener datos, una parción de referencia,
+
+331
+00:18:25.260 --> 00:18:27.260
+que puede ser la misma partición que nos dan los datos,
+
+332
+00:18:28.260 --> 00:18:31.260
+que en ese caso de ejemplo que me hace ustedes de las semillas,
+
+333
+00:18:32.260 --> 00:18:34.260
+tenemos esos datos de validación que ya existen,
+
+334
+00:18:35.260 --> 00:18:40.260
+esa podría ser nuestra referencia para poder decidir si nuestros datos están bien o esternados.
+
+335
+00:18:42.260 --> 00:18:45.260
+Pero, eventualmente, si aún incluso si no estuvieramos esas referencias,
+
+336
+00:18:46.260 --> 00:18:49.260
+podríamos probar con dos métodos diferentes
+
+337
+00:18:49.260 --> 00:18:53.260
+y comparar los dos métodos diferentes a ver si son similares.
+
+338
+00:18:54.260 --> 00:18:58.260
+Eso es muy similar a lo que vamos a ver con esta habilidad.
+
+339
+00:19:00.760 --> 00:19:04.760
+Y un aburdamiento válido también debe ser interpretable y útil para el problema.
+
+340
+00:19:05.760 --> 00:19:07.760
+Eso es un poquito lo que les comenté al principio del curso,
+
+341
+00:19:08.760 --> 00:19:12.760
+que, usualmente, es bueno tener algo de experiencia y de significaba,
+
+342
+00:19:13.760 --> 00:19:16.760
+cuando, como se dice, ¿en qué significan esos datos?
+
+343
+00:19:17.760 --> 00:19:20.760
+Por ejemplo, en el problema de el enólogo que tiene que clasificar vinos,
+
+344
+00:19:21.760 --> 00:19:24.760
+un enólogo te empieza a mostrar diferentes tipos de vinos
+
+345
+00:19:25.760 --> 00:19:28.760
+y los traen los datos y los saca, y que, si hacen no sabe, cuál pretende ser cada uno,
+
+346
+00:19:29.760 --> 00:19:34.760
+pero puede decir si esos resultados son consistentes con diferentes variedades de vinos
+
+347
+00:19:35.760 --> 00:19:39.760
+o diferentes procesos para servir o cualquier cosa en fuerza técnica que les siguen.
+
+348
+00:19:40.760 --> 00:19:42.760
+Un diólogo que se clasificamos de millas
+
+349
+00:19:42.760 --> 00:19:47.760
+y, bueno, si hay en realidad semillas, hay cinco o seis variedades
+
+350
+00:19:48.760 --> 00:19:52.760
+y esa partición es consistente con el número de clases que yo conocí de ahí.
+
+351
+00:19:53.760 --> 00:19:55.760
+Es el tipo de validaciones interpretables, ¿no?
+
+352
+00:19:56.760 --> 00:19:59.760
+Es una cosa que es más allá de las técnicas de aprendizaje automático,
+
+353
+00:20:00.760 --> 00:20:03.760
+de televisión artificial que utilizamos para estar en la información de nuestros datos.
+
+354
+00:20:04.760 --> 00:20:12.940
+El primer método es el método de números internos, de conocimiento de valerios y internos.
+
+355
+00:20:13.940 --> 00:20:16.940
+El primero es el coeficiente de 50.
+
+356
+00:20:17.940 --> 00:20:23.940
+El coeficiente de silueta es que vamos a calcular tres cantidades diferentes para cada punto.
+
+357
+00:20:24.940 --> 00:20:31.940
+Para cada punto vamos a calcular esta, Adi, esta BDI y esta SDI.
+
+358
+00:20:32.940 --> 00:20:40.940
+La Adi es básicamente termos un grupo para cada punto y de un grupo C,
+
+359
+00:20:42.940 --> 00:20:50.940
+decimos la distancia del punto y, ¿aporre usted que está cantidad a esta asociada a un punto inparticulado?
+
+360
+00:20:51.940 --> 00:20:58.940
+Si tenemos un grupo C, ¿dejenen conjunto de valores, de datos que están agrupados en ese grupo?
+
+361
+00:20:59.940 --> 00:21:04.940
+Y para cada grupo, para cada punto de ese dato, vamos a calcular esta cantidad Adi,
+
+362
+00:21:05.940 --> 00:21:09.940
+que va a ser uno entre el tamaño del grupo menos uno.
+
+363
+00:21:09.940 --> 00:21:15.940
+Obviamente el grupo tiene que tener a menos dos elementos, sino que esta división se puede hacer.
+
+364
+00:21:16.940 --> 00:21:21.940
+Adi va a ser uno entre el tamaño del grupo menos uno,
+
+365
+00:21:22.940 --> 00:21:32.410
+es una normalización, y aquí lo que va a ser es que nos va a calcular la distancia entre el punto i y el punto j,
+
+366
+00:21:33.410 --> 00:21:36.410
+donde tanto i como j, pertenecen al mismo.
+
+367
+00:21:39.010 --> 00:21:43.010
+Básicamente eso significa algo como lo siguiente.
+
+368
+00:21:44.010 --> 00:21:50.010
+Podríamos pensar que tenemos aquí tres clases, tenemos una clase que estés,
+
+369
+00:21:51.010 --> 00:21:57.010
+una clase R, una clase X, puede ponerme en ese X, voy a tener de valores numericos.
+
+370
+00:21:58.010 --> 00:22:07.010
+Vamos a ponerle aquí a, b, c, esa es una clase, tenemos otra clase que va a ser da,
+
+371
+00:22:08.010 --> 00:22:19.010
+c, c, y tenemos otra clase que va a ser la, h, y j.
+
+372
+00:22:21.640 --> 00:22:25.640
+Y nosotros sabemos que cada una de esas clases como un grupo que están agrupados,
+
+373
+00:22:26.640 --> 00:22:32.640
+tenemos un espacio que tiene siete más quesos, hay unas cuatro o dos en diez valores,
+
+374
+00:22:32.640 --> 00:22:37.640
+los que tenemos aquí, y cada uno se agrupamos de esta manera.
+
+375
+00:22:38.640 --> 00:22:43.640
+Entonces en ese universo de valores, pues, ¿qué va a ser?
+
+376
+00:22:44.640 --> 00:22:48.640
+Vamos a hacer que para cada clase tengamos un valor promedio,
+
+377
+00:22:49.640 --> 00:22:54.640
+vamos a ponerle como una X que va a ser como el centro de los datos,
+
+378
+00:22:54.640 --> 00:23:05.180
+vamos a ver, aquí en el centro de los datos, y en la suerte muy grave en un centro de los datos,
+
+379
+00:23:06.180 --> 00:23:10.180
+y lo que nos han diciendo aquí es, por ejemplo, si queremos calcular,
+
+380
+00:23:11.180 --> 00:23:16.940
+debemos de ponerle y, puede ponerle A,
+
+381
+00:23:17.940 --> 00:23:22.940
+vamos a ponerle, entonces a los mismos valores de los datos,
+
+382
+00:23:22.940 --> 00:23:28.940
+ahí no es su idea de lo que acabo de hacer, vamos a borrar todo rápidamente y empezamos de nuevos,
+
+383
+00:23:29.940 --> 00:23:33.940
+vamos a ponerle que eso son los valores A and C,
+
+384
+00:23:34.940 --> 00:23:37.940
+que tienen un promedio por aquí, tenemos otros que son la B,
+
+385
+00:23:40.940 --> 00:23:45.940
+Y F, pasos de F son valores numericos, F es una D,
+
+386
+00:23:46.940 --> 00:23:49.410
+que forma este grupo, tenemos otro grupo que es F,
+
+387
+00:23:49.410 --> 00:23:56.410
+tenemos un tercer grupo que es F, C, H,
+
+388
+00:23:56.410 --> 00:24:05.410
+H, H, H, y si mayúscula, E, y tiene una X, y tengo un G.
+
+389
+00:24:05.410 --> 00:24:09.410
+Entonces, ¿que la formula que nosotros se me llamamos?
+
+390
+00:24:09.410 --> 00:24:18.410
+La formula que nosotros tenemos aquí, a B, es 1, entre la cantidad de los elementos del grupo,
+
+391
+00:24:18.410 --> 00:24:24.410
+sobre, con todos los valores, las distrances entre esos valores,
+
+392
+00:24:24.410 --> 00:24:31.410
+excepto cuando j es diferente de E, son las sumas de todas las distrances internas.
+
+393
+00:24:31.410 --> 00:24:40.140
+Eso que significaría que por ejemplo, que a de, ¿cómo está la barambitación?
+
+394
+00:24:40.140 --> 00:24:46.140
+Para las transos seguir la misma notación, termiten en segundo, es a de ahí como una función,
+
+395
+00:24:46.140 --> 00:25:05.780
+a de, a, al punto de todo con E, para no ser las dolas, a, que es 1 de las cosas,
+
+396
+00:25:05.780 --> 00:25:10.780
+a de A, va a ser igual a 1, entre el tamaño de los miembros del conjunto,
+
+397
+00:25:10.780 --> 00:25:17.780
+a C, que son 3, menos 1, es 1, entre 3 menos 1, multiplicado por la sumatoria
+
+398
+00:25:17.780 --> 00:25:24.780
+de las distancias que hay, de la distancia, entre A y B,
+
+399
+00:25:24.780 --> 00:25:32.670
+más la distancia entre A y C.
+
+400
+00:25:32.670 --> 00:25:43.140
+El miedo de manera, a de B, va a ser igual a 1, entre 3 menos 1,
+
+401
+00:25:43.140 --> 00:25:49.140
+porque 3 es la criminalidad del grupo, y aquí nos va a quedar,
+
+402
+00:25:49.140 --> 00:26:03.140
+y que es para hacer la distancia entre B y A, más la distancia entre B y, perdón, B y C.
+
+403
+00:26:03.140 --> 00:26:11.920
+Se vean, el 3 menos 1, es porque no que vamos a calcular la distancia entre A y A mismo,
+
+404
+00:26:11.920 --> 00:26:16.920
+a que C, pero eso les vemos la criminalidad menos 1, porque hay una métrica que no vamos a calcular,
+
+405
+00:26:16.920 --> 00:26:21.920
+que la distancia de un miembre de aquí consiguó mismo, y lo que nos o dando es,
+
+406
+00:26:21.920 --> 00:26:27.920
+el promedio de todas las distancias entre los miembros, interno de A con todos los demás miembros,
+
+407
+00:26:27.920 --> 00:26:29.920
+y así sucesivamente.
+
+408
+00:26:29.920 --> 00:26:36.920
+Y lo mismo podríamos ser para B, la distancia A, de B, y la distancia,
+
+409
+00:26:37.920 --> 00:26:46.920
+el valor A, de D, va a ser igual a 1, entre 3 menos 1, porque también tiene 3 elementos,
+
+410
+00:26:46.920 --> 00:27:00.920
+3 menos 1, por la distancia entre el elemento D y el elemento E, más la distancia entre el elemento D y el elemento F.
+
+411
+00:27:00.920 --> 00:27:14.650
+Entonces, básicamente esta es la distancia entre todo la distancia interna de todo el grupo,
+
+412
+00:27:14.650 --> 00:27:23.650
+y por otro lado tenemos esta B, que ve ese valor mínimo para una C prima que es diferente de C,
+
+413
+00:27:23.650 --> 00:27:31.650
+que es 1 entre la criminalidad de C prima, para todas las jotas que pertenezcan a C prima,
+
+414
+00:27:31.650 --> 00:27:46.860
+de la distancia entre E y J. ¿Qué significa eso? Que para cada E, para cada valor E de una clase,
+
+415
+00:27:46.860 --> 00:27:53.860
+vamos a calcular la distancia entre ese valor E y todos los miembros, no sé,
+
+416
+00:27:53.860 --> 00:28:00.860
+calcular la distancia por un medio de E y todos los miembros que perteneos a cada otra clase.
+
+417
+00:28:00.860 --> 00:28:11.900
+Y lo vamos a hacer contra todas las otras clases posibles, y de todas esas distancias que encontramos,
+
+418
+00:28:11.900 --> 00:28:20.900
+vamos a encontrar la distancia en mínimo. Entonces, lo que nos va a calcular es la distancia en mínimo de un elemento al clósmer más cercano,
+
+419
+00:28:20.900 --> 00:28:29.900
+la distancia por medio mínimo entre el elemento E y de nuestros datos, y el clósmer que esté más cercano,
+
+420
+00:28:29.900 --> 00:28:35.900
+y que esté cuyo distancia por medio sea más cercano. ¿Qué significa esto?
+
+421
+00:28:35.900 --> 00:28:41.900
+¿Cincica que voy a copiar estos cípulos para llevármelo a otra parte?
+
+422
+00:28:41.900 --> 00:29:03.020
+Hay, todas las muy grandes, vamos a ponerle aquí muy bien.
+
+423
+00:29:03.020 --> 00:29:11.560
+Entonces, tenemos esto, y entonces qué significa esto? Porque lo que queremos calcular la D,
+
+424
+00:29:11.560 --> 00:29:17.560
+que queremos calcular la D, de A, qué es lo que vamos a hacer?
+
+425
+00:29:17.560 --> 00:29:26.560
+Vamos a calcular la distancia por medio entre A y este otro grupo, y vamos a calcular la distancia por medio entre A,
+
+426
+00:29:26.560 --> 00:29:33.560
+bueno, entre A y todos los miembros de este grupo y la distancia por medio entre A, todos los miembros de este grupo.
+
+427
+00:29:34.560 --> 00:29:52.290
+Y cuál de esas dos distancias por medio sea la menor, es lo que nos va a dar la medición, perdone, era B, D, como es un horario,
+
+428
+00:29:52.290 --> 00:30:00.240
+esa tracancial que medimos es B, D, A, y esto va a ser igual.
+
+429
+00:30:00.340 --> 00:30:09.060
+a la distancia promedio entre A y todo esto, que sería la sumatoria de uno, bueno, sería el
+
+430
+00:30:09.060 --> 00:30:17.930
+licencia promedio, sería uno, uno entre la cardinalidad desde conjunto que es 3 por la sumatoria
+
+431
+00:30:17.930 --> 00:30:31.670
+de la distancia para más poderlo así, un mercado, un tercio en la sumatoria para J igual al
+
+432
+00:30:31.670 --> 00:30:43.910
+conjunto de coma f de la distancia entre A y J. Entonces J va a tomar los valores de los puntos
+
+433
+00:30:43.910 --> 00:30:50.590
+de E e f y que hacemos la sumatoria de toda la distancia de A a d más la distancia de d a e
+
+434
+00:30:50.590 --> 00:30:59.330
+mala distancia de E a f, aquí me estoy atresurando, también están dito, eso lo necesitamos calculando
+
+435
+00:30:59.330 --> 00:31:09.880
+aquí, es la distancia promedio de A del grupo rojo al grupo azul, para calcular el distancia
+
+436
+00:31:09.880 --> 00:31:14.880
+de promedio de E a este, pues sería otra vez así, sería algo así, también tiene 3 elementos,
+
+437
+00:31:14.880 --> 00:31:27.590
+sería un tercio de la sumatoria, esa sumatoria siempre me puede trabajar en la sumatoria de
+
+438
+00:31:27.590 --> 00:31:43.550
+E y todo el nivel de J igual a G coma, de G coma H coma y, solo el nivel de este grupo,
+
+439
+00:31:43.550 --> 00:31:55.990
+de la distancia de A coma J. Y eso, eso es el termine de aquí, nos va a dar el máximo de la distancia
+
+440
+00:31:55.990 --> 00:32:11.770
+de punto A a esta clase y el valor BBA va a ser igual al máximo de E a C coma,
+
+441
+00:32:11.770 --> 00:32:19.490
+que es, tenemos una cantidad, es el promedio de A a una clase comparado con A con una otra clase
+
+442
+00:32:19.490 --> 00:32:24.370
+y el valor máximo es el valor que nos vamos a dar, y eso es lo que calculamos para cada uno de
+
+443
+00:32:24.370 --> 00:32:30.210
+los datos de todos los grupos, es una cantidad que para cada elemento lo volvemos a calcular, en este caso,
+
+444
+00:32:30.210 --> 00:32:37.510
+es un máximo, está que por lo del máximo de dos valores, pero en realidad si tuvieramos 5
+
+445
+00:32:37.510 --> 00:32:43.050
+clases tendríamos que haber 4 sumatorias como esas para cada elemento de los datos, porque hay 4 otras
+
+446
+00:32:43.050 --> 00:32:53.550
+clases que podríamos trabajar, entonces a no era mínimo aquí le puse que era máximo, el mínimo,
+
+447
+00:32:53.550 --> 00:33:10.930
+el mínimo vamos a borrarlo, la distancia es que se encuentre más cerca, admitanme que ya
+
+448
+00:33:10.930 --> 00:33:23.390
+perdí el cursor, entonces esa es la distancia A, digamos que es una mietra que interna la distancia
+
+449
+00:33:23.390 --> 00:33:30.150
+por media dentro del grupo, esa es la distancia, el mínimo, la distancia por medio entre el elemento
+
+450
+00:33:30.150 --> 00:33:38.790
+y los demás clases y la SI que es una cosa que combina a las dos cosas, la diferencia entre
+
+451
+00:33:38.790 --> 00:33:44.470
+la comparación entre el elemento y los demás clases y la distancia interna entre el máximo
+
+452
+00:33:44.470 --> 00:33:50.550
+valor máximo de A menos DEI, no es tú básicamente el estilo de solo para formalizar esto, esta
+
+453
+00:33:50.550 --> 00:33:54.390
+A DEI, distancia por medio de su grupo, B DEI es el al principio del grupo más cercano,
+
+454
+00:33:54.390 --> 00:33:59.990
+distancia por medio del grupo más cercano y esa S DEI nos va a dar un valor de menos 1 a 1,
+
+455
+00:33:59.990 --> 00:34:05.350
+cerca de 1 significa que está bien asignado, cerca de 0 significa que se den a por entera
+
+456
+00:34:05.350 --> 00:34:14.190
+o es que está mal haciendo, la silueta de particiones es el promedio de SI, el coso de calcular esto es
+
+457
+00:34:14.190 --> 00:34:19.470
+o a la enviado cuadrado distancia es porque tenemos que calcular toda la distancia de elemento
+
+458
+00:34:19.470 --> 00:34:31.800
+contra el elemento, lo cual es que tiene un coso cuadrate, un ejemplo con un grupo de concem,
+
+459
+00:34:31.800 --> 00:34:40.120
+de Daxx en una dimensión, tenemos un grupo que es 1, 2, 3 y 7, 8, el punto 3 es igual a 2 más 1
+
+460
+00:34:40.120 --> 00:34:46.520
+entre 2, es 2 porque el grupo tiene 3 y la suma, la suma es la distancia entre el punto 1,
+
+461
+00:34:46.520 --> 00:34:54.680
+del punto 3 y los otros dos, de 3 a 1 la diferencia es 2, de 3 a 2 la diferencia es 1, nos queda 2 más 1,
+
+462
+00:34:54.680 --> 00:35:03.880
+que es 3 entre 2 y 2, 3 no punto 5, la B va a ser igual a la distancia de 3 a 7, promedio de
+
+463
+00:35:03.880 --> 00:35:14.640
+distancia de 3 a 7 y 3 a 8, 3 a 7 nos va a dar 4, 3 a 8 nos va a dar 5 a 4 más 5 y como hay 2
+
+464
+00:35:14.640 --> 00:35:23.640
+distancias entre 2 nos va a dar 4, 5, por lo tanto la S, la S para este punto 3 va a ser igual de 3
+
+465
+00:35:23.640 --> 00:35:31.640
+entre 4, 5, porque el punto de arriba a cuerencia era la diferencia entre 4, 5 menos 1, 5,
+
+466
+00:35:31.640 --> 00:35:38.400
+nos queda 3, 5 y esto entra a valor máximo de A y B, valor máximo es que os va a dar 5,
+
+467
+00:35:38.400 --> 00:35:46.640
+nos queda valor 0.67, para el punto 7 la A es igual a 1, porque hay dos elementos, entonces vamos
+
+468
+00:35:46.640 --> 00:35:55.280
+a dividir entre 1 y de 7 a 8 hay 1, la distancia de 3 a 8 a 1 la B va a ser 7 menos 1 nos va a dar 6,
+
+469
+00:35:55.280 --> 00:36:01.080
+más 7 menos 2 nos va a dar 5, más 7 menos 3 nos va a dar 4, que son esos valores que tenemos aquí,
+
+470
+00:36:01.560 --> 00:36:07.640
+dividir entre 3 nos va a dar 5, porque 6 más 4 es 10, más 5 son 15, 15, 3, 2, 4, 5,
+
+471
+00:36:07.640 --> 00:36:17.560
+y entonces la S pues va a ser igual a 5 menos 1, 4 entre es mayor que tengamos aquí 4, 5 y 4,
+
+472
+00:36:17.560 --> 00:36:28.580
+5 es 0.8 y la media de los 5 puntos es 0.78, nosotros tenemos que calcular esta S para cada 1 de los
+
+473
+00:36:28.580 --> 00:36:33.980
+5 puntos que tenemos, aquí nos vamos a tener como su calcula para el punto 3 y para el punto 7 para
+
+474
+00:36:33.980 --> 00:36:45.390
+los puntos en generada sería 0.78, si quisiera verlo voy esto visualmente, que significa eso,
+
+475
+00:36:45.390 --> 00:36:52.070
+¿punque significa eso que 1, 2, 3 y 1, 2, 3 y 1, 7, 8? Es una clasificación que podríamos
+
+476
+00:36:52.070 --> 00:37:00.030
+hacer en una sola dimensión, esto es, tenemos la recta numérica, tenemos aquí el 0,
+
+477
+00:37:00.630 --> 00:37:07.950
+voy a tratar de hacerlo regular, tenemos aquí el valor 1, el valor 2, el valor 3, el valor 4,
+
+478
+00:37:07.950 --> 00:37:15.870
+el valor 5, el valor 6, el valor 7 y el valor 3, el último S me quedó un poco corto,
+
+479
+00:37:15.870 --> 00:37:33.870
+este 6, 1, 2, 3, 4, 5, 6, 7 y 8, entonces tenemos aquí 1, 2, 3, 4, 5, 6, 7 y 8 y nosotros sabemos
+
+480
+00:37:33.870 --> 00:37:39.030
+que tenemos puntos, los puntos que estamos con nosotros datos, bueno, esto es una recta numérica,
+
+481
+00:37:39.750 --> 00:37:45.710
+más para ubicarnos y nosotros sabemos que tenemos nuestros datos en el 1, 2, 3, 7 y 8,
+
+482
+00:37:45.710 --> 00:37:54.710
+que significa eso, que un dato está en la posición 1, otra es en la posición 2,
+
+483
+00:37:54.710 --> 00:38:05.150
+por la posición 3 y otra es en la posición 7, otra es en la posición 8, la pregunta es
+
+484
+00:38:05.870 --> 00:38:12.150
+a grupo a mis datos, pues así visualmente rápidamente das cuenta que hay un grupo
+
+485
+00:38:12.150 --> 00:38:17.510
+escaforado por el 1, 2, 3 y otro grupo que es el 7, 8 y entonces la partición que nos muestra
+
+486
+00:38:17.510 --> 00:38:23.190
+en ellos que hay un grupo 1, 2, 3, 1, 7, 8, suena razonado, hay una medición interna que nos
+
+487
+00:38:23.190 --> 00:38:28.310
+dice que están cercanos, que están lejanos a esos puntos y vemos que funciona, es muy fácil ver
+
+488
+00:38:28.310 --> 00:38:32.870
+lo haciendo en la dimensión, o que hay clados vemos que hay una clase y hay que hay otra clase y
+
+489
+00:38:32.870 --> 00:38:38.430
+solamente lo podemos ver, pero la computadora no puede hacer esto, de ver las cosas visualmente,
+
+490
+00:38:38.430 --> 00:38:43.910
+entonces tiene que ocurrir algo y como es para determinos que están buenas en nuestra
+
+491
+00:38:43.910 --> 00:38:48.110
+partición, que es básicamente la idea de lo que estamos ahorita,
+
+492
+00:38:50.270 --> 00:38:58.140
+regresamos a la línea y esto, muy tan muy un momentito,
+
+493
+00:38:58.700 --> 00:39:13.510
+y tenemos en la gráfica de la silueta, esto es los valores de SI, cuando el valor de SI
+
+494
+00:39:13.510 --> 00:39:19.830
+vale 0, vale 1, vale 2, vale 3, cada barra resulta en un punto ordenado dentro de su grupo,
+
+495
+00:39:21.670 --> 00:39:31.380
+con K igual a 4, todos los grupos tienen siluetas altas y no hay valores negativos, con K igual a 6,
+
+496
+00:39:31.380 --> 00:39:38.140
+se parte en grupos reales, la silueta a mi adiabaja es 0.45 y para 6 puntos y así sucesivamente,
+
+497
+00:39:38.140 --> 00:39:50.980
+lo que están mostrando es que tienen la silueta de SI, el valor de SI para cada valor y
+
+498
+00:39:50.980 --> 00:39:57.420
+lo que estamos viendo es que cada barra horizontal o cada línea horizontal que tenemos ahí, es un punto
+
+499
+00:39:57.420 --> 00:40:02.820
+que está ordenado dentro de su gráfica, digamos que contorno que vemos aquí,
+
+500
+00:40:02.820 --> 00:40:09.900
+este es el más el que tiene el grupo 1, el que tiene la S más grande, el siguiente que tiene la S
+
+501
+00:40:09.900 --> 00:40:17.540
+menos grande y así sucesivamente, no sé si lovisionizan, la S es una cantidad, es una razón que
+
+502
+00:40:17.540 --> 00:40:25.140
+nosotros calculamos para cada elemento de nuestros datos y esa S tiene a badras positivos
+
+503
+00:40:25.140 --> 00:40:31.060
+negativos en el rango 0 menos 1, pues lo que estamos gráficando aquí son de los miembros que
+
+504
+00:40:31.060 --> 00:40:36.660
+pretenden tener el grupo morado, que te desigamos muy al grupo morado, de los datos que estarían aquí,
+
+505
+00:40:36.660 --> 00:40:43.900
+el grupo morado no hagan a ver de SI, cuando hacemos con 4, aquí estamos gráficando como
+
+506
+00:40:43.900 --> 00:40:50.940
+varianas S es para cada uno de los puntos que están ahí adentro y el valor promedio es
+
+507
+00:40:50.940 --> 00:40:57.660
+ser promedio de todos, es ser puntos 66, cuando hacemos K igual a 4 vemos que todas las todos los
+
+508
+00:40:57.660 --> 00:41:03.260
+grupos tienen una silueta más o menos silueta, por ser con la escuela, la hija de silueta,
+
+509
+00:41:03.260 --> 00:41:10.740
+contemos una K igual a 6, lo que estamos viendo aquí es que cada uno de los grupos tienen perfiles
+
+510
+00:41:10.740 --> 00:41:18.820
+diferentes, generalmente cuando lo habamos todo esto, al final cuenta lo hacemos a partir de
+
+511
+00:41:18.820 --> 00:41:25.300
+cómo se dice del promedio de la silueta y es una cosa que nos puede decir esto,
+
+512
+00:41:26.300 --> 00:41:33.540
+la silueta baja es ser punto 45 con eso es con K igual a 4 y la idea de hacer las siluetas que
+
+513
+00:41:33.540 --> 00:41:38.420
+queremos encontrar el punto cuando la silueta es más, entonces suelme este método como lo hacemos,
+
+514
+00:41:38.420 --> 00:41:43.940
+probamos nuestra clasificación con K igual a 1, con K igual a 2, con K igual a 3, con K igual a 4,
+
+515
+00:41:43.940 --> 00:41:51.180
+y para cada uno de los valores que calculamos cuánto vale su silueta, la silueta promedio, y a partir de
+
+516
+00:41:51.180 --> 00:41:58.860
+eso nosotros determinamos el primer valor maximum que nutremos usualmente suena, en este caso
+
+517
+00:41:58.860 --> 00:42:03.500
+se fijan hay algunos valores que si llegan a ser negativos en estos dos clases que si llegan a
+
+518
+00:42:03.500 --> 00:42:10.020
+tener valores negativos lo cual es bueno, lo cual es más, eso es un racismo, para una duda hasta
+
+519
+00:42:10.020 --> 00:42:25.750
+ahorita, eso es un método de clasificación de internax, el método silueta y luego tenemos otros
+
+520
+00:42:25.750 --> 00:42:32.390
+dos métos, que es el método de debisbundin y Kalinsky halvas, ambos son métodos diferentes,
+
+521
+00:42:32.390 --> 00:42:40.570
+ese debisbundin, eso de menores mejor significa que la cantidad que nos regresa mientras menor sea el
+
+522
+00:42:40.570 --> 00:42:52.020
+valor que nos regresa es mejor la partición que estamos evaluando, donde ese de K es la distancia de
+
+523
+00:42:52.020 --> 00:42:58.660
+promedio de los puntos del grupo K a su centroid, entonces básicamente esta, esta, ese de K que
+
+524
+00:42:58.660 --> 00:43:05.740
+nos usa en el debisbundin es la distancia promedio de los puntos del grupo K a su centroid, eso nos
+
+525
+00:43:05.740 --> 00:43:15.260
+dice que está en compato, sea como se dice, la esa de K que menimos es una medición de compacidad,
+
+526
+00:43:15.260 --> 00:43:21.160
+que está en compato es un punto que están cerca de las puntos, menos el valor significa que los
+
+527
+00:43:21.160 --> 00:43:29.540
+puntos están más juntos, también los distezos y lo que hace es que compara, aquí tenemos la esa de
+
+528
+00:43:29.540 --> 00:43:36.940
+que la distancia del grupo K, ese dejuego es su otra grupo J y lo estamos calculando entre valor
+
+529
+00:43:36.940 --> 00:43:43.680
+por medio del grupo K y la diferencia de la distancia entre los grupos, lo que hace es que compara
+
+530
+00:43:43.680 --> 00:43:49.700
+cada grupo con su vecino más parecido y por una domine de dispersión, que será la parte de arriba,
+
+531
+00:43:49.700 --> 00:43:55.660
+con una otra parte, contra separación, es una razón entre la dispersión que está en
+
+532
+00:43:55.660 --> 00:44:03.110
+ese de K, contra la separación que sería eso que tenemos acá, tiene un valor mínimo
+
+533
+00:44:03.110 --> 00:44:11.120
+de igual a ser, ambos métodos se basan en centroides, los centroides suponen impicicelamente
+
+534
+00:44:11.120 --> 00:44:18.280
+grupos convexos y son baratos, porque lo que quieren, estamos calculando en términos de
+
+535
+00:44:18.280 --> 00:44:25.080
+los internos del grupo, son baratos o E de N de K, es una de las que son calculados los
+
+536
+00:44:25.080 --> 00:44:31.320
+centros, entonces tenemos centroides, se requieren o a la NK, la complejidad de NK, si tenemos
+
+537
+00:44:31.320 --> 00:44:39.880
+7, 7 como se llama, si tenemos 7, una K igual a 7, sabemos que tenemos 1000 datos,
+
+538
+00:44:39.880 --> 00:44:44.540
+a lo más, esperaremos que el peor K o que tardaría, sería que tardara un polino
+
+539
+00:44:44.540 --> 00:44:54.880
+en términos de 7 meses, es lineal la complejidad, no crece, no crece, no crece
+
+540
+00:44:54.880 --> 00:44:58.940
+linealmente, no lo cual es una cosa buena, no es una grorismo que clésca muy grande la
+
+541
+00:44:58.940 --> 00:45:05.180
+complejidad, cuando meten el número de datos o cuando meten el número de clases, te
+
+542
+00:45:05.180 --> 00:45:12.220
+consideramos, tenemos otra métrica, la de K, de S que jara más, donde si este valor
+
+543
+00:45:12.220 --> 00:45:18.420
+que nos regresa C H que es calinsky jara más, esta de vez de Ybis Bowling calinsky jara
+
+544
+00:45:18.420 --> 00:45:25.380
+más podemos que C H, porque es la de los exilas del método, se definere de esta manera,
+
+545
+00:45:25.380 --> 00:45:33.020
+como B, C, S, S, entre W, C, S, S, W, C, S, S es la dispersión dentro de los grupos,
+
+546
+00:45:33.020 --> 00:45:39.620
+es la inerci, que usamos en cañedias y B, C, S, S es la dispersión entre los centroides,
+
+547
+00:45:39.620 --> 00:45:47.940
+y cada uno de ellos está normalizado por un término, el primero está normalizado por
+
+548
+00:45:47.940 --> 00:45:54.460
+el número de clases que tenemos, y el otro está normalizado por la diferencia entre
+
+549
+00:45:54.460 --> 00:46:02.380
+el número de datos y el número de centroides, ambas son medidas que se pueden calcular
+
+550
+00:46:02.380 --> 00:46:10.620
+para también dar una medida de que también es nuestra venciorda.
+
+551
+00:46:10.620 --> 00:46:17.660
+Un ejemplo para el ejemplo anterior, el ejemplo de silueta mientras sea mayores mejor,
+
+552
+00:46:17.660 --> 00:46:23.700
+úsamente el primer pico que tenemos es el que elegimos y vemos que el valor de S va
+
+553
+00:46:23.700 --> 00:46:31.580
+creciendo y alcanzamos a 0.65 con K a la 4 en 6, este punto cuarentes cinco habíamos
+
+554
+00:46:31.580 --> 00:46:37.780
+visto antes y día máximo al parecer aquí nos indicando que la cae ideal para nuestro
+
+555
+00:46:37.780 --> 00:46:44.540
+método es con la K a igual a 4. En método de David Bolin, el menor es mejor, también
+
+556
+00:46:44.540 --> 00:46:49.260
+en lo mismo nos encuentra que tiene un mínimo en K a igual a 4, lo cual indica que
+
+557
+00:46:49.260 --> 00:46:57.050
+elección de K a igual a 4 es una buena, buena elección y este de Kalinsky Jarabás
+
+558
+00:46:57.050 --> 00:47:02.730
+también el mejor es mayores mejor, nos da estas cantidades donde el valor mayor, el
+
+559
+00:47:02.730 --> 00:47:08.210
+primer mayor valor mayor pico que encontramos, usualmente es la indicación que como está.
+
+560
+00:47:08.210 --> 00:47:18.030
+En este caso por eso también con la K a igual a 4. Estos son estos valores muy bonitos
+
+561
+00:47:18.030 --> 00:47:24.670
+porque los datos que tenemos son muy bonitos, son datos donde tenemos clases bien separados,
+
+562
+00:47:24.670 --> 00:47:30.910
+es clave, la distresión, es muy similar, la forma de las clases es muy similar, la intercepción
+
+563
+00:47:30.910 --> 00:47:36.350
+entre las clases es mínima, no hay mucha intercepción entre clases, entonces es su problema
+
+564
+00:47:36.350 --> 00:47:42.790
+fácil, relativamente fácil, estos métodos coinciden rápidamente con eso, pero no puede
+
+565
+00:47:42.790 --> 00:47:50.360
+ser, no necesariamente tiene que ser así para todos los casos. Cuando los inicios no
+
+566
+00:47:50.360 --> 00:47:55.440
+coinciden, si puedo ocurrir que los sí, que este tiene que es 4, este tiene que estrés, este
+
+567
+00:47:55.440 --> 00:48:01.640
+que es 5, no hay un carclado, vale reportarlo, es una cosa que cuando comuniquen el informe
+
+568
+00:48:01.640 --> 00:48:06.480
+que hicimos aplicamos los 3 métodos para elegir cuál es la cae ideal, el desilueta, el
+
+569
+00:48:06.480 --> 00:48:12.480
+devisbolting y el de Cranianzki Harabas y encontramos que no ve coincidencia, lo cual indica
+
+570
+00:48:12.480 --> 00:48:18.240
+que tenemos que seguir analizando los datos para ver cuál es, cuál es que otros métodos
+
+571
+00:48:18.240 --> 00:48:28.820
+de validación que nos puedan ayudar a esto. Los inicios internos tienen cedgos en las
+
+572
+00:48:28.820 --> 00:48:34.300
+dunas, que son los ejemplos que vimos en la sesión anterior, el método silueta nos
+
+573
+00:48:34.300 --> 00:48:41.060
+da un buen valor para ca medios sobre el descado, en ese caso es importante porque como mencionamos
+
+574
+00:48:41.060 --> 00:48:46.380
+ahorita, esos métodos, el hecho de que aculen los promedios hacia los centrodice a los
+
+575
+00:48:46.380 --> 00:48:51.340
+cúmulos, como que presume que las clases van a ser conjuntos con vexos, en ese caso de
+
+576
+00:48:51.340 --> 00:48:59.180
+las dunas son conjuntos no con vexos, en ese caso el método de silueta nos da a ser
+
+577
+00:48:59.180 --> 00:49:04.580
+punto 49, el método teario que aún hemos visto, podemos saber más adelante, que es
+
+578
+00:49:04.580 --> 00:49:09.740
+bueno, y medietamente en unos minutos que es el método externo, nos da un valor mejor,
+
+579
+00:49:09.740 --> 00:49:15.100
+entonces, este desilueta nos dice que es bueno, nos da diciendo que es bueno, incluso
+
+580
+00:49:15.100 --> 00:49:22.090
+comparando a lo que con este otro, tenemos acá. Y en ese caso, este método debe estar en
+
+581
+00:49:22.170 --> 00:49:26.730
+el método silueta, nos dice que es en el ser punto 3, aunque el área nos dice que es perfectamente
+
+582
+00:49:26.730 --> 00:49:31.410
+dándolo, ¿por qué? Porque el descado era un método para que el conjunto de datos que eran
+
+583
+00:49:31.410 --> 00:49:37.410
+no con vexos, ¿eh? Conca, que de haber nunca vida, esos 3 canes bueno para este método,
+
+584
+00:49:37.410 --> 00:49:42.810
+no con vexos, entonces el método de silueta no funciona muy bien, porque el método silueta
+
+585
+00:49:42.810 --> 00:49:49.530
+está, son todas misiciones entre promedios de cúmulos hacia adentro y como que tiene una
+
+586
+00:49:50.250 --> 00:49:59.860
+presunme que los datos van a hacer con vexos, entonces por eso no funciona muy bien. Los métodos
+
+587
+00:49:59.860 --> 00:50:04.580
+internos miren la capacidad y la separación en el redor de un centro, prevenen los grupos
+
+588
+00:50:04.580 --> 00:50:10.180
+con vexos, hay métodos por densidad, por densidad, para menos por densidad hay
+
+589
+00:50:10.180 --> 00:50:15.220
+disestesíficos, el DBCB que no nos va a tener tiempo de ver, pero si quieren averiguarlo
+
+590
+00:50:15.220 --> 00:50:22.220
+solo que buscar el índice DBCB y bueno un índice interno es un criterio de grupos
+
+591
+00:50:22.220 --> 00:50:27.300
+mientos, solo comparar bien particiones del mismo tipo, básicamente no es una realidad
+
+592
+00:50:27.300 --> 00:50:37.290
+de dedo, una heurística que es vale la pena entender. Vamos a pasar con índices externos,
+
+593
+00:50:37.290 --> 00:50:41.770
+nada más de menos minutos porque de tanto larga se encaca la boca y no tengo agua, vuelvo
+
+594
+00:50:41.770 --> 00:52:26.910
+por un poco de agua y regreso, y regrese. Entonces antes de continuar con los índices externos
+
+595
+00:52:30.350 --> 00:52:35.350
+hay alguna pregunta que tengan la ahorita de su pascamente lo que vimos ahorita son índices
+
+596
+00:52:35.350 --> 00:52:43.350
+de la ligación interno, querimos tener métodos, el método de como se llama, de silueta y
+
+597
+00:52:43.350 --> 00:52:50.350
+los otros dos, el DB y el CH, no, el DB Bolíñe y el calínzki, Jrabas, ¿qué más que
+
+598
+00:52:51.070 --> 00:52:57.510
+mentes son métodos que nos dicen que también se hace una partición? Hay alguna duda a
+
+599
+00:52:57.510 --> 00:53:03.230
+respecto a algo que quieren, ¿cómo se llama? ¿que quieren que pretequemos de esto o me sigo
+
+600
+00:53:03.230 --> 00:53:16.810
+directo con los índices externos? Este tema puede ser un poco árido porque es básicamente
+
+601
+00:53:16.810 --> 00:53:22.030
+estamos viendo cómo medir cosas para saber que está viendo esta mal y solamente las
+
+602
+00:53:22.030 --> 00:53:26.930
+cosas interesantes van a ser cuando nos empezamos a ver problemas. Por eso en esa clase
+
+603
+00:53:26.930 --> 00:53:31.530
+diferente de las anterioros vamos a hacer un poquito de más incapié, vamos a correr
+
+604
+00:53:31.530 --> 00:53:37.530
+en las notas del aburatoio para ver un poquito más los detalles, ¿no? Porque partes
+
+605
+00:53:37.530 --> 00:53:41.810
+de esas métricas son parte de lo que vamos a ver en el, ¿cómo se dice? Van a ver que
+
+606
+00:53:41.810 --> 00:53:48.810
+hacer ustedes comuce a evaluación. Pero bien, entonces seguimos con, vamos a seguir con
+
+607
+00:53:54.810 --> 00:54:05.790
+como se dice, vamos a seguir con los índices externos. Los índices externos, bueno antes
+
+608
+00:54:05.790 --> 00:54:10.870
+de nada quisiermos saber que podemos comparar dos particiones, ¿cómo podemos comparar
+
+609
+00:54:10.870 --> 00:54:17.870
+dos particiones? Tenemos una partición que nosotros calculamos y podemos sending
+
+610
+00:54:17.870 --> 00:54:22.990
+otra partición que nos pudieron, no la pudo haber dado a alguien o podemos saber lo
+
+611
+00:54:22.990 --> 00:54:28.490
+hecho de nuestra manera. Vamos a recordarnos bien de que hablamos de una partición, además
+
+612
+00:54:28.490 --> 00:54:36.490
+porque tiene claro la notación, al cuédense que cuando tenemos unas particiones que tenemos
+
+613
+00:54:36.490 --> 00:54:45.350
+un conjunto por ejemplo, ABC, F y ésta es un conjunto y cual vamos a explicar aquí mismo,
+
+614
+00:54:55.050 --> 00:55:08.040
+¿qué lo hace grande? No sé por qué lo hace grande. El lito en un segundo, esto es
+
+615
+00:55:08.040 --> 00:55:16.840
+de mi optimize muy bien. So tenemos dos particiones, dos conjuntos y lo que es una partición
+
+616
+00:55:16.840 --> 00:55:24.160
+es encontrar clases dentro de esta partición. Entonces una partición puede ser por ejemplo
+
+617
+00:55:24.160 --> 00:55:31.660
+crear una serie de sus conjuntos que es una partición. Otra partición podría ser esta.
+
+618
+00:55:34.860 --> 00:55:42.340
+Vamos a hacer particiones en tres partes, para que sea equivalente y entonces puede ser
+
+619
+00:55:42.340 --> 00:55:49.340
+que sea tres particiones, no? Una partición uno, gusta formada por el conjunto A, el
+
+620
+00:55:49.340 --> 00:55:58.340
+conjunto que contiene la B únicamente, el conjunto que contiene a la C y a la E y el conjunto
+
+621
+00:56:00.440 --> 00:56:09.820
+que contiene a la B y a la F. Y acá tenemos otro conjunto, tenemos otra partición que
+
+622
+00:56:09.820 --> 00:56:16.820
+tenemos a la A y a la C, tenemos otra partición contiene únicamente a la B, tenemos otra partición
+
+623
+00:56:22.820 --> 00:56:31.820
+que es la E únicamente y aquí tenemos otra partición que es la D y la F. Entonces para
+
+624
+00:56:31.820 --> 00:56:41.820
+la actualización experna una cosa que nos sirve es que vamos a validar no los datos con
+
+625
+00:56:41.820 --> 00:56:47.820
+tres mismos, sino que vamos a validar una partición contra otra partición. La otra partición puede
+
+626
+00:56:47.820 --> 00:56:53.820
+ser que venga de los datos que tenemos y tenemos datos validados con el campo de los ejemplos
+
+627
+00:56:53.820 --> 00:56:58.820
+que vamos a ver aquí que ya existe una partición y nos vemos qué datos preténese que clase
+
+628
+00:56:59.820 --> 00:57:06.230
+o que son datos que se calcularon así o puede ser que la otra partición sea una partición que
+
+629
+00:57:06.230 --> 00:57:12.230
+encontramos por un método diferente, podemos probar diferentes corridas del mismo método y probar si
+
+630
+00:57:12.230 --> 00:57:17.230
+las particiones se encuentran son similares o similares, eso es una cosa que nos puede ser útil, si
+
+631
+00:57:17.230 --> 00:57:23.230
+podemos con esa validación externa, lo que nos sepamos de la solución, probamos varios resultados para
+
+632
+00:57:24.230 --> 00:57:28.230
+ver si son consistent son o son una cosa que nos pueden indicar la calidad de nuestro proceso.
+
+633
+00:57:28.230 --> 00:57:35.230
+Entonces lo que nos queremos hacer es que tenemos una partición aquí y extenos otra partición
+
+634
+00:57:35.230 --> 00:57:40.230
+que queremos comparar qué tal similar o dissimilar son en este caso pueden secar
+
+635
+00:57:40.230 --> 00:57:46.230
+en la partición U y es la partición VEC, es la notación que está manejando el libro.
+
+636
+00:57:47.230 --> 00:57:49.230
+Que estamos manejando en las lágrimas.
+
+637
+00:57:49.230 --> 00:57:55.230
+Trabajamente aquí es un ejemplo unidimensional, tenemos una partición U en dos clases donde
+
+638
+00:57:55.230 --> 00:58:06.280
+hay un 0, 0, 0, 1, 1, 1, que aquí tenemos una partición V, que tiene el 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, y para hacer eso
+
+639
+00:58:06.280 --> 00:58:17.700
+calcula lo siguiente, una cantidad que se llama NIJ, que son los puntos que están en la clase EI
+
+640
+00:58:18.700 --> 00:58:20.700
+y que están en el grupo J.
+
+641
+00:58:20.700 --> 00:58:32.930
+En este caso la partición para hacer la diferencia entre las clases que te conocemos y las que estimamos
+
+642
+00:58:32.930 --> 00:58:37.930
+a las que conocemos los llamemos clases y a zonas conocemos grupos.
+
+643
+00:58:37.930 --> 00:58:43.930
+Alcalculamos con nuestro método los vamos a llamar las grupos y van a hacer la V y las que tenemos como referencia
+
+644
+00:58:43.930 --> 00:58:44.930
+lo vamos a llamar clases.
+
+645
+00:58:45.930 --> 00:58:50.930
+Entonces aquí nos dicen son los puntos que están en la clase EI y en el grupo J.
+
+646
+00:58:50.930 --> 00:59:01.210
+Y ADI es la sumatoria de los puntos que son las sumatorias de EI, son las sumatorias de todos los puntos
+
+647
+00:59:01.210 --> 00:59:07.210
+que para cada uno de los elementos de J, cuartos puntos que en común tiene con N y la otra es la inversa.
+
+648
+00:59:07.210 --> 00:59:15.210
+No, no se nos da una tabla de vanores, que en este caso cuando U es igual a 0 y V es igual a 0,
+
+649
+00:59:15.210 --> 00:59:17.210
+cuantos tienen común?
+
+650
+00:59:17.210 --> 00:59:25.210
+Esa tiene solo los que sean cero ambos, este cero está en común con ese cero, por lo tanto,
+
+651
+00:59:25.210 --> 00:59:33.210
+empezamos que el orden o el valor, la posición es el orden que tiene, el que tenemos que compararlos.
+
+652
+00:59:33.210 --> 00:59:37.210
+Entonces, primero, contra el primero ambos tienen cero, hay hay uno.
+
+653
+00:59:37.210 --> 00:59:47.210
+Este cero con ese cero de otro, el siguiente es un cero por esta un 1 y a partir de aquí ya no va a ver ni un cero cero que coincida.
+
+654
+00:59:47.210 --> 00:59:49.210
+Entonces en este caso hay dos.
+
+655
+00:59:49.210 --> 00:59:56.210
+Cuando U es igual a 0 y cuando V es 1, en este caso esos dos U corresponden con 2 cero,
+
+656
+00:59:56.210 --> 00:59:59.210
+entonces no corresponden con un V1,
+
+657
+00:59:59.210 --> 01:00:01.210
+y...
+
+658
+01:00:00.000 --> 01:00:04.800
+este de aquí, que es un cero, va a corresponder por este 1 de aquí,
+
+659
+01:00:04.800 --> 01:00:10.240
+o lo tanto tenemos aquí 1, y lo mismo para el caso de cuando u es igual a u.
+
+660
+01:00:10.240 --> 01:00:16.820
+Cuando u es igual a 1, que son esos tres valores,
+
+661
+01:00:16.820 --> 01:00:23.020
+cuántos ves van a ser igual a cero,
+
+662
+01:00:23.020 --> 01:00:25.140
+ninguno de esos tres valores es igual a cero,
+
+663
+01:00:25.140 --> 01:00:27.760
+por lo tanto, es una compensación de cero.
+
+664
+01:00:27.760 --> 01:00:34.880
+Ahora cuando u vale 1 y v vale 1, vemos que hay tres coincidencias,
+
+665
+01:00:34.880 --> 01:00:39.300
+esos tres coinciden con esos tres coincidencias.
+
+666
+01:00:39.300 --> 01:00:42.880
+Y podríamos hacer la cuenta de la manera alrededor para los valores de v,
+
+667
+01:00:42.880 --> 01:00:46.240
+que valen cero, cuántos de esos valen cero, pues solo hay dos,
+
+668
+01:00:46.240 --> 01:00:48.920
+y podemos hacerlo de la misma manera.
+
+669
+01:00:48.920 --> 01:00:53.800
+Entonces, cada uno de esos valores es esta enejota,
+
+670
+01:00:53.800 --> 01:00:56.880
+cada elemento de esa tabla es enejota.
+
+671
+01:00:56.880 --> 01:01:00.000
+Punto en la clase i y que están en el grupo jota.
+
+672
+01:01:00.000 --> 01:01:06.120
+Estamos comparando cuánto de esta clase de un grupo está en el otro clase.
+
+673
+01:01:06.120 --> 01:01:12.800
+Y las ai y las dejotas es lo que nosotros calculamos aquí.
+
+674
+01:01:12.800 --> 01:01:20.520
+S3, 3, 1, 0, 3, es la suma de todos los valores, 2, 1, 3, 1, 3, 3.
+
+675
+01:01:20.520 --> 01:01:25.720
+En este caso, 2 más 2, 2 más 2, us va a dar,
+
+676
+01:01:25.720 --> 01:01:26.700
+¿cómo se dice?
+
+677
+01:01:26.700 --> 01:01:31.240
+2 más 2 más 2 más 2 más 3 más 4.
+
+678
+01:01:31.240 --> 01:01:40.280
+Y la sumatoria de los vejotas y la sumatoria de los aís nos va a dar 2 veces,
+
+679
+01:01:40.280 --> 01:01:45.080
+la sumatoria de 2 a 4 nos va a dar 6 y la sumatoria de 3 a 3 nos va a dar 6.
+
+680
+01:01:45.080 --> 01:01:48.160
+Y básicamente la suma de todo lo que está aquí adentro.
+
+681
+01:01:48.160 --> 01:01:51.920
+2 más 1, 3 más 3 más 1, 6.
+
+682
+01:01:51.920 --> 01:01:58.640
+Entonces coinciden 10 de los 15 pares que corresponde a una RI,
+
+683
+01:01:58.640 --> 01:02:05.980
+un índice de rank, que vamos a ver la fórmula, de ser punto 67.
+
+684
+01:02:05.980 --> 01:02:12.580
+El índice de rank no lo tengo aquí, ¿verdad?
+
+685
+01:02:12.580 --> 01:02:15.340
+El índice de rank.
+
+686
+01:02:15.420 --> 01:02:19.740
+El índice de rank, lo que estamos haciendo con el índice de rank,
+
+687
+01:02:19.740 --> 01:02:23.340
+es que son las combinaciones que tenemos de todo.
+
+688
+01:02:23.340 --> 01:02:29.970
+Todas las combinaciones de las mitas muy pequeñas que el índice de rank,
+
+689
+01:02:29.970 --> 01:02:42.020
+yo lo tengo en una parte, pero no es para aquí la fórmula.
+
+690
+01:02:42.020 --> 01:02:43.700
+Ah, no, sí, aquí está el índice de rank.
+
+691
+01:02:43.700 --> 01:02:46.620
+Es un regard para la bioquilidad, no es para que está aquí en esta lábina.
+
+692
+01:02:46.620 --> 01:02:51.340
+El índice de rank es la fracción de la número de combinaciones de N2,
+
+693
+01:02:51.340 --> 01:02:59.540
+podemos… si tenemos N datos, podemos agruparlos en una combinación de N2,
+
+694
+01:02:59.540 --> 01:03:03.140
+varias de puntos en la que las paredes son coincidas,
+
+695
+01:03:03.140 --> 01:03:09.180
+juntos en ambas o separados en la paz.
+
+696
+01:03:09.180 --> 01:03:15.220
+Ese índice de rank es una medición que es lo que nosotros calculamos,
+
+697
+01:03:15.220 --> 01:03:16.900
+en cierto lugar.
+
+698
+01:03:16.900 --> 01:03:20.580
+Hay un índice de rank ajustado, porque cuando el índice de rank vale cero,
+
+699
+01:03:20.580 --> 01:03:22.780
+cuando paredes particiones al azar,
+
+700
+01:03:22.780 --> 01:03:27.380
+entonces esta medición, Ari, es una medicina externa que no sea muy útil.
+
+701
+01:03:27.380 --> 01:03:29.780
+Si tenemos dos particiones idénticas,
+
+702
+01:03:29.780 --> 01:03:35.310
+este Ari nos va a dar un valor de igual a uno,
+
+703
+01:03:35.310 --> 01:03:38.310
+y nos va a dar Ari que sea aproximadamente cero,
+
+704
+01:03:38.310 --> 01:03:44.110
+que no es mejor que al azar, pues es el valor negativo en obstos.
+
+705
+01:03:44.110 --> 01:03:50.310
+Tenemos una cantidad E, que es la sumatoria de las combinaciones de ADI
+
+706
+01:03:50.310 --> 01:03:54.310
+en grupo de 2, más las combinaciones en J, de BDI en pared de 2,
+
+707
+01:03:54.310 --> 01:03:59.710
+todo multiplicado dividido entre el número de combinaciones de N2.
+
+708
+01:03:59.710 --> 01:04:03.510
+Eso es el reparem, si aquí se le come las combinaciones de ADI en 2,
+
+709
+01:04:03.510 --> 01:04:08.910
+las combinaciones de BJ en 2, entre el número de combinaciones de N2.
+
+710
+01:04:08.910 --> 01:04:13.710
+Y el índice de AR se calcula de esta manera.
+
+711
+01:04:13.710 --> 01:04:17.310
+Todos los cálculos, otras valores de los índices,
+
+712
+01:04:17.310 --> 01:04:19.510
+se calculan a partir de esta tabla.
+
+713
+01:04:19.510 --> 01:04:21.110
+Primero que construir esta tabla,
+
+714
+01:04:21.110 --> 01:04:23.310
+de ver cuántos puntos coinciden,
+
+715
+01:04:23.310 --> 01:04:27.310
+y esto es lo que esta tabla se consigue comparando
+
+716
+01:04:27.310 --> 01:04:29.110
+cuántos puntos de una clase,
+
+717
+01:04:29.110 --> 01:04:35.530
+y esos puntos de otra clase coinciden.
+
+718
+01:04:35.530 --> 01:04:37.880
+¿Ok?
+
+719
+01:04:37.880 --> 01:04:43.880
+Y eso nos da una medición que nos dice que esta en similar es una partición a otra parte.
+
+720
+01:04:43.880 --> 01:05:01.370
+En el caso anterior que tenemos que tener un sonar de AR y de 0.67,
+
+721
+01:05:01.370 --> 01:05:07.160
+aquí hacen el cálculo de las combinatorias de ADI en 2,
+
+722
+01:05:07.160 --> 01:05:13.360
+de B127, eso es base a lo que nosotros hemos sacado antes.
+
+723
+01:05:13.360 --> 01:05:19.160
+Calculan la A de esta manera y calculan que la ADI es de 0.32,
+
+724
+01:05:19.160 --> 01:05:22.560
+lo cual es una medición de qué en similar son las ambas particiones.
+
+725
+01:05:22.560 --> 01:05:25.560
+Esto nos va a hacer los datos que teníamos acá.
+
+726
+01:05:25.560 --> 01:05:34.240
+Otra forma de medir, como se dice,
+
+727
+01:05:34.240 --> 01:05:39.040
+de comedir esta información mutua normalizada,
+
+728
+01:05:39.040 --> 01:05:45.520
+es explicando esta forma.
+
+729
+01:05:45.520 --> 01:05:47.520
+Lo que vamos a calcular, se fijan,
+
+730
+01:05:47.520 --> 01:05:51.320
+depende también de los términos que hemos calculado a partir de la tabla
+
+731
+01:05:51.320 --> 01:05:53.520
+que habíamos visto a otras las minas antes,
+
+732
+01:05:53.520 --> 01:05:57.120
+y esa parte de NJ de ADI y de la BJ,
+
+733
+01:05:57.120 --> 01:06:02.720
+nosotros podemos calcular esos cátibades.
+
+734
+01:06:02.720 --> 01:06:04.520
+Esta es una medición de información,
+
+735
+01:06:04.520 --> 01:06:07.920
+comparada la información entre ambas particiones,
+
+736
+01:06:07.920 --> 01:06:10.920
+o podemos utilizar esta cosa que es la
+
+737
+01:06:10.920 --> 01:06:14.320
+el ínice de información mutua normalizada.
+
+738
+01:06:14.320 --> 01:06:17.920
+Esta ADI de U.comab es básicamente
+
+739
+01:06:17.920 --> 01:06:19.920
+circular utilizando esta fórmula,
+
+740
+01:06:19.920 --> 01:06:23.720
+esta fórmula viene de la fórmula de Shannon
+
+741
+01:06:23.720 --> 01:06:28.520
+donde calculas con información ahí entre en conjunto,
+
+742
+01:06:28.520 --> 01:06:30.520
+con los seredatos.
+
+743
+01:06:30.520 --> 01:06:34.520
+Este HDI es la entropía del conjunto,
+
+744
+01:06:34.520 --> 01:06:36.520
+básicamente,
+
+745
+01:06:36.520 --> 01:06:39.520
+los detalles, en orden de la explicación,
+
+746
+01:06:39.520 --> 01:06:41.720
+no podés explicar lo ahorita con mucho detalle,
+
+747
+01:06:41.720 --> 01:06:43.720
+que los voy a dar una referencia.
+
+748
+01:06:43.720 --> 01:06:46.120
+La importancia que está información mutua normalizada
+
+749
+01:06:46.120 --> 01:06:49.120
+es una otra forma de valorar externa,
+
+750
+01:06:49.120 --> 01:06:55.120
+porque depende de comparar una partición contra otra partición.
+
+751
+01:06:55.120 --> 01:07:00.120
+Y aquí se generan grupos de particiones al azar
+
+752
+01:07:00.120 --> 01:07:03.520
+y vemos cómo varía el ínice.
+
+753
+01:07:03.520 --> 01:07:07.520
+Cuando los ínices el ínice de RAM, el NMI y el AR
+
+754
+01:07:07.520 --> 01:07:11.520
+alimentan a aumentar ningún grupo de particiones al azar.
+
+755
+01:07:11.520 --> 01:07:17.520
+El NMI nos va a un valor que está limitado entre 0 y 1,
+
+756
+01:07:17.520 --> 01:07:18.920
+inclusive.
+
+757
+01:07:18.920 --> 01:07:21.120
+Y entonces, ¿cuánto información sobre las clases
+
+758
+01:07:21.120 --> 01:07:22.620
+da conocer el grupo?
+
+759
+01:07:22.620 --> 01:07:27.320
+En el ejemplo de 6 puntos que vimos antes, es 0.48.
+
+760
+01:07:27.320 --> 01:07:29.020
+Las particiones al azar,
+
+761
+01:07:29.020 --> 01:07:33.020
+las 3 clases de 100 puntos,
+
+762
+01:07:33.020 --> 01:07:35.520
+vemos cómo varía.
+
+763
+01:07:35.520 --> 01:07:38.820
+Y si compramos posiciones con numeros de grupos de 100,
+
+764
+01:07:38.820 --> 01:07:40.820
+conviene la versión muy apustada a las arcas.
+
+765
+01:07:40.820 --> 01:07:44.800
+A mí, esa no la vamos a ver.
+
+766
+01:07:44.800 --> 01:07:48.300
+Si quisieran ver esos detalles más...
+
+767
+01:07:48.300 --> 01:07:51.000
+O sea, esas son métricas externas.
+
+768
+01:07:51.000 --> 01:07:54.200
+Lo importante es que tienen que quedar con esto exón
+
+769
+01:07:54.200 --> 01:07:57.500
+ínices externas y que vas a meter lo que nos sirven
+
+770
+01:07:57.500 --> 01:08:00.500
+es que nos permiten tener una partición de referencia.
+
+771
+01:08:00.500 --> 01:08:03.900
+Esto es cómo quisiermos que quedaran las clases
+
+772
+01:08:03.900 --> 01:08:08.100
+que tienen los datos contra una que nosotros calculamos.
+
+773
+01:08:08.100 --> 01:08:10.900
+Y eso nos da una métrica diciendo que tan similares
+
+774
+01:08:10.900 --> 01:08:13.600
+o disminulares son las particiones.
+
+775
+01:08:13.600 --> 01:08:16.700
+O que tan buena de nuestra partición quisimos en base
+
+776
+01:08:16.700 --> 01:08:17.600
+a una referencia.
+
+777
+01:08:17.600 --> 01:08:20.100
+Por eso le llevan ínices de validación externa
+
+778
+01:08:20.100 --> 01:08:23.200
+porque dependen de comparar las contra otra partición
+
+779
+01:08:23.200 --> 01:08:24.200
+que ya conoce.
+
+780
+01:08:24.200 --> 01:08:26.500
+Y esa partición puede hacer porque conozcamos
+
+781
+01:08:26.500 --> 01:08:28.600
+la partición real de los datos como les ejerros
+
+782
+01:08:28.600 --> 01:08:30.200
+que hemos visto ahorita,
+
+783
+01:08:30.200 --> 01:08:33.000
+o porque tengamos otras particiones generadas
+
+784
+01:08:33.000 --> 01:08:35.200
+por métod diferentes y queremos compararlos
+
+785
+01:08:35.200 --> 01:08:39.700
+para ver que tan similares son intenciones.
+
+786
+01:08:39.700 --> 01:08:42.200
+Hay una...
+
+787
+01:08:42.200 --> 01:08:46.400
+Bueno, básicamente las clases conocidas son
+
+788
+01:08:46.400 --> 01:08:48.900
+una partición posible, no es la única correcta.
+
+789
+01:08:48.900 --> 01:08:51.400
+En ínices hay dos grupos, todos acondren eso
+
+790
+01:08:51.400 --> 01:08:54.900
+también, o sea, básicamente las clases conocidas
+
+791
+01:08:54.900 --> 01:08:57.900
+son una posible partición, no es la única correcta.
+
+792
+01:08:57.900 --> 01:08:59.100
+¿Qué se recién de poner esto?
+
+793
+01:08:59.100 --> 01:09:03.400
+De que imagínense que ustedes tienen una partición de datos
+
+794
+01:09:03.400 --> 01:09:06.800
+y tienen frasilevantando datos, por ejemplo, de flores.
+
+795
+01:09:06.800 --> 01:09:09.600
+Entonces bueno, entengo esto y lo crecíco entre...
+
+796
+01:09:09.600 --> 01:09:12.600
+entre... entre clases.
+
+797
+01:09:12.600 --> 01:09:15.300
+Pero no es la única forma de esparticionar los datos.
+
+798
+01:09:15.300 --> 01:09:19.300
+Posilmente, si hicimos una lecismada más dedicada
+
+799
+01:09:19.300 --> 01:09:22.300
+o de clases, podríamos encontrar que hay un conjunto
+
+800
+01:09:22.300 --> 01:09:25.300
+de algunas de las clases que podría ser una clase independiente.
+
+801
+01:09:25.300 --> 01:09:27.600
+Y eso, a un biólogo que sabe, pero podría decir,
+
+802
+01:09:27.600 --> 01:09:31.400
+bueno, esto me está indicando que hay una clase nueva
+
+803
+01:09:31.400 --> 01:09:34.300
+y que podríamos considerarla como que es una variedad
+
+804
+01:09:34.300 --> 01:09:36.400
+interesante, una última de... es...
+
+805
+01:09:36.400 --> 01:09:40.000
+la variedad de una especie, lo cual es algo útil.
+
+806
+01:09:40.000 --> 01:09:42.400
+Podemos descubrir que es una forma de comportamiento
+
+807
+01:09:42.400 --> 01:09:42.800
+que...
+
+808
+01:09:42.800 --> 01:09:45.600
+que es un conjunto de datos que miden el comportamiento
+
+809
+01:09:45.600 --> 01:09:48.800
+de los usuarios a manejar en un...
+
+810
+01:09:48.800 --> 01:09:49.600
+en un... en un av...
+
+811
+01:09:49.600 --> 01:09:53.200
+en el periferico, quizás podemos pensar que tres tipos
+
+812
+01:09:53.200 --> 01:09:56.000
+de... de comportamientos que hace la gente cuando ocurre
+
+813
+01:09:56.000 --> 01:09:59.600
+un evento y, si pueden ser que se las reformas,
+
+814
+01:09:59.600 --> 01:10:03.200
+pero si analizamos, hacemos...
+
+815
+01:10:03.200 --> 01:10:06.400
+análisis de datos, no tiene que ser necesariamente tres.
+
+816
+01:10:06.400 --> 01:10:10.200
+Válogo, puede ser valor diferente.
+
+817
+01:10:10.200 --> 01:10:13.000
+Un aplovamiento puede encontrar una estructura distinta de clases
+
+818
+01:10:13.000 --> 01:10:16.100
+y ser valioso porque puede encontrar dejan de sus tipos
+
+819
+01:10:16.100 --> 01:10:18.900
+de reglas que es básicamente lo que diría ahorita.
+
+820
+01:10:18.900 --> 01:10:21.300
+Y si tenemos etiquetas de un conjunto,
+
+821
+01:10:21.300 --> 01:10:25.300
+se pone la más problema... es de clasificación.
+
+822
+01:10:25.300 --> 01:10:27.600
+Pásicamente, si tenemos etiquetas de suerte al conjunto,
+
+823
+01:10:27.600 --> 01:10:29.700
+se pone la más problema de...
+
+824
+01:10:29.700 --> 01:10:30.700
+de...
+
+825
+01:10:30.700 --> 01:10:33.700
+a perisa que no es supervisado, sino de a perisa que es supervisado.
+
+826
+01:10:33.700 --> 01:10:36.600
+Sin embargo, con juntos de datos etiquetados,
+
+827
+01:10:36.600 --> 01:10:40.700
+es una buena herramienta para probar y aprender
+
+828
+01:10:40.700 --> 01:10:45.100
+y validar técnicas de perisa que no es supervisado.
+
+829
+01:10:45.100 --> 01:10:47.400
+Tenemos con muchos bien etiquetados,
+
+830
+01:10:47.400 --> 01:10:49.400
+podemos lo dego a nosotros
+
+831
+01:10:49.400 --> 01:10:54.200
+y utilizarlos para aprender y para conocer acerca de algoritmos
+
+832
+01:10:54.200 --> 01:10:55.800
+y mensajeros supervisados.
+
+833
+01:10:55.800 --> 01:10:59.600
+En la vida real, los perisa agorimos de perisa que no es supervisados,
+
+834
+01:10:59.600 --> 01:11:03.500
+van a hacer trabajos con datos que no están etiquetados.
+
+835
+01:11:03.500 --> 01:11:08.800
+Y a la agruparlos vamos a generar etiquetas para su datos.
+
+836
+01:11:08.800 --> 01:11:09.800
+Idealmente, eso.
+
+837
+01:11:09.800 --> 01:11:11.300
+No lo entue de los que agrupemos,
+
+838
+01:11:11.300 --> 01:11:12.200
+generamos...
+
+839
+01:11:12.200 --> 01:11:18.460
+tomáticamente generamos etiquetas para sus datos.
+
+840
+01:11:18.460 --> 01:11:20.860
+Usos regítimos, unices externos
+
+841
+01:11:20.860 --> 01:11:23.360
+que podemos comparar algoritmos en datos de prueba
+
+842
+01:11:23.360 --> 01:11:26.260
+con la estructura conocida.
+
+843
+01:11:26.260 --> 01:11:28.760
+Podemos comparar dos agrupamientos entre sí.
+
+844
+01:11:28.760 --> 01:11:30.760
+Lo que es comentado hace el rato es la habilidad
+
+845
+01:11:30.760 --> 01:11:32.560
+comprar camiones contra guard.
+
+846
+01:11:32.560 --> 01:11:34.960
+Eso es podemos generar varios algoritmos
+
+847
+01:11:34.960 --> 01:11:36.360
+y para comparar resultados,
+
+848
+01:11:36.360 --> 01:11:40.360
+esos iníces externos que comparan una clase contra otra
+
+849
+01:11:40.360 --> 01:11:43.160
+nos pueden dar información acerca de qué también funcionan
+
+850
+01:11:43.160 --> 01:11:44.760
+de sus métodos.
+
+851
+01:11:44.760 --> 01:11:48.360
+O nos pueden servir para validar con una muestra pequeña etiqueta
+
+852
+01:11:48.360 --> 01:11:49.660
+por expertos.
+
+853
+01:11:49.660 --> 01:11:50.960
+Eso es un etéximo común.
+
+854
+01:11:50.960 --> 01:11:53.660
+Por ejemplo, podemos anhelizas de datos
+
+855
+01:11:53.660 --> 01:11:58.660
+que provienen de una análisis de no sé, de células, de...
+
+856
+01:12:01.160 --> 01:12:02.660
+glóbulos rojos.
+
+857
+01:12:02.660 --> 01:12:06.060
+Y tenemos un montón de láminas de glóbulos rojos.
+
+858
+01:12:06.060 --> 01:12:08.160
+Por ejemplo, les voy a mostrar unas...
+
+859
+01:12:08.160 --> 01:12:09.960
+en los tenitieros con la cuesta,
+
+860
+01:12:09.960 --> 01:12:14.240
+no es un proyecto.
+
+861
+01:12:14.240 --> 01:12:23.950
+Realmente en un segundo.
+
+862
+01:12:23.950 --> 01:12:45.840
+Podemos tener estas imágenes.
+
+863
+01:12:45.840 --> 01:12:48.540
+Son imágenes de glóbulos...
+
+864
+01:12:48.540 --> 01:12:55.160
+glóbulos rojos.
+
+865
+01:12:55.260 --> 01:12:58.060
+Y lo que nosotros queremos hacer es hacer un algoritmo
+
+866
+01:12:58.060 --> 01:12:59.660
+para clasificar estas imágenes.
+
+867
+01:12:59.660 --> 01:13:01.160
+Vienen a diferentes escarlas.
+
+868
+01:13:01.160 --> 01:13:03.260
+Todas ellas tienen glóbulos rojos.
+
+869
+01:13:03.260 --> 01:13:06.160
+Y lo que nosotros queremos hacer es un algoritmo
+
+870
+01:13:06.160 --> 01:13:09.260
+para clasificarlas por su tipo, por su forma.
+
+871
+01:13:09.260 --> 01:13:10.160
+Porque no es un algoritmo,
+
+872
+01:13:10.160 --> 01:13:12.460
+porque hay otros objetos que están aquí adentro
+
+873
+01:13:12.460 --> 01:13:15.160
+y que si éramos clasificados por su forma.
+
+874
+01:13:15.160 --> 01:13:16.160
+Por ejemplo.
+
+875
+01:13:17.360 --> 01:13:19.160
+Entonces,
+
+876
+01:13:19.160 --> 01:13:22.360
+lo que nosotros queremos hacer es que podemos decirle...
+
+877
+01:13:22.360 --> 01:13:25.160
+Oye, o al biólogo que nos dio estas fotos.
+
+878
+01:13:25.160 --> 01:13:26.760
+Es decirle,
+
+879
+01:13:26.760 --> 01:13:28.560
+oye, bueno, tengo estas fotos.
+
+880
+01:13:28.560 --> 01:13:30.360
+Necesito que me etiquete,
+
+881
+01:13:30.360 --> 01:13:33.360
+me digas, este es un glóbulo rojo.
+
+882
+01:13:33.360 --> 01:13:35.360
+Este es un de un cosito.
+
+883
+01:13:35.360 --> 01:13:38.360
+Este es otro bicho que se llama.
+
+884
+01:13:38.360 --> 01:13:39.360
+Y que no se etiqueten.
+
+885
+01:13:39.360 --> 01:13:41.360
+Obiene una partición.
+
+886
+01:13:41.360 --> 01:13:43.160
+Esta es un bloglo rojo.
+
+887
+01:13:43.160 --> 01:13:45.560
+Y eso es de equip estar parte del glóbulo rojo.
+
+888
+01:13:45.560 --> 01:13:46.960
+O esto es el núcleo.
+
+889
+01:13:46.960 --> 01:13:48.360
+Pues es tipo de cosas.
+
+890
+01:13:48.360 --> 01:13:51.360
+Pero solamente los expertos
+
+891
+01:13:51.360 --> 01:13:54.360
+están muy ocupados haciendo cosas de expertes
+
+892
+01:13:54.360 --> 01:13:56.160
+o su trabajo se lo demanda.
+
+893
+01:13:56.160 --> 01:13:58.360
+Y es muy difícil poner a los expertos
+
+894
+01:13:58.360 --> 01:14:00.160
+a etiquetar cosas.
+
+895
+01:14:00.160 --> 01:14:03.360
+Entonces, otra aplicación de tener
+
+896
+01:14:03.360 --> 01:14:05.360
+esas técnicas de validación es que decirle,
+
+897
+01:14:05.360 --> 01:14:07.360
+bueno, sabes que no me valí de todos,
+
+898
+01:14:07.360 --> 01:14:09.360
+pero valí de a mí algunos.
+
+899
+01:14:10.360 --> 01:14:11.360
+Y con esos pocos,
+
+900
+01:14:11.360 --> 01:14:13.360
+quizás biólogo pueda
+
+901
+01:14:13.360 --> 01:14:15.760
+utilizar esas técnicas de evaluación externa
+
+902
+01:14:15.760 --> 01:14:17.760
+para comparar
+
+903
+01:14:17.760 --> 01:14:21.260
+sin datos de bambia o van mal o que pasa.
+
+904
+01:14:22.360 --> 01:14:29.790
+Que un lugar útil
+
+905
+01:14:29.790 --> 01:14:31.790
+para aprender acerca de
+
+906
+01:14:31.790 --> 01:14:34.790
+AR y NMI, que son los dos métodos que vamos a dar,
+
+907
+01:14:34.790 --> 01:14:36.790
+es un appaquino que encontré.
+
+908
+01:14:36.790 --> 01:14:38.790
+Que está muy bonita.
+
+909
+01:14:38.790 --> 01:14:40.790
+Y básicamente, aquí nos dan un muy,
+
+910
+01:14:40.790 --> 01:14:43.790
+una más detalles acerca de las partes
+
+911
+01:14:43.790 --> 01:14:47.790
+erudas de formales de esto.
+
+912
+01:14:47.790 --> 01:14:48.790
+Vale la pena leerlo.
+
+913
+01:14:48.790 --> 01:14:50.790
+No es legruras formales.
+
+914
+01:14:50.790 --> 01:14:52.790
+Porque nos explican un poquito más
+
+915
+01:14:52.790 --> 01:14:54.790
+de cada de esos métodos, bien las fórmulas,
+
+916
+01:14:54.790 --> 01:14:56.790
+es un appa de formal que viene esto.
+
+917
+01:14:56.790 --> 01:14:59.790
+Pero vale la pena que se sienta clavado
+
+918
+01:14:59.790 --> 01:15:02.790
+y lo vean porque explican un poco
+
+919
+01:15:02.790 --> 01:15:03.790
+como funciona eso.
+
+920
+01:15:03.790 --> 01:15:05.790
+Tenemos la tabla de contingencia,
+
+921
+01:15:05.790 --> 01:15:06.790
+que es la que veamos visto
+
+922
+01:15:06.790 --> 01:15:09.790
+y nos explican un poco más
+
+923
+01:15:09.790 --> 01:15:10.790
+de talle esto.
+
+924
+01:15:10.790 --> 01:15:12.790
+Si los pongo aquí la expusión
+
+925
+01:15:12.790 --> 01:15:14.790
+a la línea, porque vale la pena que las revisen
+
+926
+01:15:14.790 --> 01:15:16.790
+como una referencia que pueden tener.
+
+927
+01:15:16.790 --> 01:15:21.260
+Pero porque no nos da tiempo
+
+928
+01:15:21.260 --> 01:15:23.260
+en lo que nos da el curso para construir todos los temas,
+
+929
+01:15:23.260 --> 01:15:25.260
+y verlo con la profundidad
+
+930
+01:15:25.260 --> 01:15:26.260
+que nosotros caramos.
+
+931
+01:15:26.260 --> 01:15:29.260
+Entonces les comparto esta página.
+
+932
+01:15:29.260 --> 01:15:32.260
+Está muy útil, viene con referencias y todo.
+
+933
+01:15:32.260 --> 01:15:35.260
+Y nada más para que los consideren.
+
+934
+01:15:35.260 --> 01:15:41.720
+Bien, por algún agudo hasta ahorita.
+
+935
+01:15:41.720 --> 01:15:47.940
+Creo que no, entonces vamos a seguir.
+
+936
+01:15:47.940 --> 01:15:51.670
+La siguiente que nos sigue
+
+937
+01:15:51.670 --> 01:15:53.670
+está hablando de la estabilidad entre grupos.
+
+938
+01:15:53.670 --> 01:15:56.670
+Si los grupos le dean a la paz,
+
+939
+01:15:56.670 --> 01:15:57.670
+que va a irte de siguiente.
+
+940
+01:15:57.670 --> 01:15:59.670
+Si los grupos son reales,
+
+941
+01:15:59.670 --> 01:16:01.670
+deben reparecer con otra moja
+
+942
+01:16:01.670 --> 01:16:03.670
+y que se trae la ligadulación.
+
+943
+01:16:03.670 --> 01:16:06.670
+Entonces, ¿qué significa que tomamos dos sumo
+
+944
+01:16:06.670 --> 01:16:08.670
+a las a? Por ejemplo tenemos los conjuntos de datos
+
+945
+01:16:08.670 --> 01:16:11.670
+y elegimos al azar un conjunto
+
+946
+01:16:11.670 --> 01:16:13.670
+que tiene 80% de datos de una
+
+947
+01:16:13.670 --> 01:16:16.670
+y el 80% de datos de la otra.
+
+948
+01:16:16.670 --> 01:16:18.670
+Y ese es un conjunto.
+
+949
+01:16:18.670 --> 01:16:20.670
+Lo agrupamos usando la misma algoritmo
+
+950
+01:16:20.670 --> 01:16:25.710
+y con la misma valor de ca.
+
+951
+01:16:25.710 --> 01:16:28.710
+Asinamos todos los puntos en cada modelo.
+
+952
+01:16:28.710 --> 01:16:30.710
+Estos, como podemos, se predique.
+
+953
+01:16:30.710 --> 01:16:33.710
+Acórdense que, con varios de los métodos
+
+954
+01:16:33.710 --> 01:16:35.710
+de la preocupación, cuando tenemos,
+
+955
+01:16:35.710 --> 01:16:36.710
+usamos un modelo de que a medias,
+
+956
+01:16:36.710 --> 01:16:39.710
+cuando lo calculamos, utilizamos el fit.
+
+957
+01:16:39.710 --> 01:16:41.710
+El fit lo que hace es que calcula las clases
+
+958
+01:16:41.710 --> 01:16:43.710
+a partir de los datos.
+
+959
+01:16:43.710 --> 01:16:44.710
+Y a que tenemos las clases,
+
+960
+01:16:44.710 --> 01:16:46.710
+pueden usar un método de ese cara
+
+961
+01:16:46.710 --> 01:16:48.710
+que se llama predif, que básicamente
+
+962
+01:16:48.710 --> 01:16:51.710
+le metemos un dato nuevo y nos dice que clase
+
+963
+01:16:51.710 --> 01:16:52.710
+pertece.
+
+964
+01:16:52.710 --> 01:16:54.710
+En el caso de que a medias, que es lo más simple,
+
+965
+01:16:54.710 --> 01:16:57.710
+metemos ese dato y al meter lo que lo que hace
+
+966
+01:16:57.710 --> 01:16:59.710
+compara la distancia de ese dato
+
+967
+01:16:59.710 --> 01:17:01.710
+por medios de todas las clases
+
+968
+01:17:01.710 --> 01:17:04.710
+y el más cercano de ese que la sos.
+
+969
+01:17:04.710 --> 01:17:07.710
+Entonces, a todos los datos de cada modelo,
+
+970
+01:17:07.710 --> 01:17:10.710
+utilizamos predesimos dónde debiera estar
+
+971
+01:17:10.710 --> 01:17:13.710
+y comparamos las dos particiones con el método de área.
+
+972
+01:17:13.710 --> 01:17:17.690
+Entonces, tenemos una muestra 1,
+
+973
+01:17:17.690 --> 01:17:20.690
+muestra 2, modelo 1, modelo 2.
+
+974
+01:17:20.690 --> 01:17:22.690
+Con los mismos datos, sacamos datos diferentes,
+
+975
+01:17:22.690 --> 01:17:25.690
+se entrenamos igual y luego hacemos un área
+
+976
+01:17:25.690 --> 01:17:28.690
+con todo lo que encontramos aquí.
+
+977
+01:17:28.690 --> 01:17:37.130
+Y eso nos permite determinar si
+
+978
+01:17:37.130 --> 01:17:42.130
+eso es ejemplo lo podemos repetir varias veces
+
+979
+01:17:42.130 --> 01:17:48.130
+y, eventualmente, podemos comparar los valores de cabo.
+
+980
+01:17:48.130 --> 01:17:50.130
+Más quemente, nosotros pereríamos que los valores de casa
+
+981
+01:17:50.130 --> 01:17:54.130
+en consistentes en cada valor y nada más.
+
+982
+01:17:54.130 --> 01:17:56.130
+En casos métodos que no haya un predit,
+
+983
+01:17:56.130 --> 01:17:58.130
+como un método gerárgico o el método de vez car,
+
+984
+01:17:58.130 --> 01:18:02.130
+se puede comparar con las dos sumas.
+
+985
+01:18:02.130 --> 01:18:04.130
+Que suele comparar a otros comunes,
+
+986
+01:18:04.130 --> 01:18:09.130
+es básicamente con lo que hacíamos con la tabla de su mas trego,
+
+987
+01:18:09.130 --> 01:18:10.130
+con la tabla de Kotik,
+
+988
+01:18:10.130 --> 01:18:14.860
+pero el ratal de contingencia que era esta.
+
+989
+01:18:14.860 --> 01:18:16.860
+Entonces, para hacer esa validación que tenemos aquí,
+
+990
+01:18:16.860 --> 01:18:19.860
+esta cosa básica, como podemos predecir hacia dónde está,
+
+991
+01:18:19.860 --> 01:18:23.860
+podemos utilizar los métodos de simplemente
+
+992
+01:18:23.860 --> 01:18:28.860
+recalcular los cambios y probar compararlos datos al final.
+
+993
+01:18:28.860 --> 01:18:30.860
+O bien, si no podemos predecirlo,
+
+994
+01:18:30.860 --> 01:18:33.860
+comparamos, usamos los métodos externos
+
+995
+01:18:33.860 --> 01:18:36.860
+y comparamos los puntos entre ambas de distribución,
+
+996
+01:18:36.860 --> 01:18:39.860
+bien compremos de esas hojas.
+
+997
+01:18:39.860 --> 01:18:47.800
+¿Qué es lo que la milición de estabilidad nos dice?
+
+998
+01:18:47.800 --> 01:18:49.800
+¿Se ha resultado de depender de la SAR?
+
+999
+01:18:49.800 --> 01:18:51.800
+O sea, básicamente, ¿qué pasa?
+
+1000
+01:18:51.800 --> 01:18:54.800
+Tenemos una moestra, una de nuestros datos,
+
+1001
+01:18:54.800 --> 01:18:58.800
+y le ponemos, iniciamos con una search valor de los aleatorios,
+
+1002
+01:18:58.800 --> 01:18:59.800
+y luego lo corremos otra vez.
+
+1003
+01:18:59.800 --> 01:19:05.800
+Y significa que depende de los datos que no son extremamente iguales,
+
+1004
+01:19:05.800 --> 01:19:08.800
+es lo que nos puede decir.
+
+1005
+01:19:08.800 --> 01:19:12.800
+Nos puede decir que valores de CAB permiten reproducir presionados
+
+1006
+01:19:12.800 --> 01:19:14.800
+de reposos y mes.
+
+1007
+01:19:14.800 --> 01:19:18.800
+Eso decir, tenemos que malos de CAB siempre nos da la misma partición.
+
+1008
+01:19:18.800 --> 01:19:20.800
+Pueden decir que el método se estábamos.
+
+1009
+01:19:20.800 --> 01:19:23.800
+Si tenemos un método, usamos una CAB diferente,
+
+1010
+01:19:23.800 --> 01:19:27.800
+cada iteración o cada prueba que hacemos nos nos ha resultado diferente
+
+1011
+01:19:27.800 --> 01:19:30.800
+o nos siempre son iguales, es menos estable.
+
+1012
+01:19:31.800 --> 01:19:38.800
+O podemos qué puntos cambian de cada grupo con frecuencia.
+
+1013
+01:19:38.800 --> 01:19:44.300
+Por eso, los puntos fronteras entre las clases que nosotros tenemos.
+
+1014
+01:19:44.300 --> 01:19:47.300
+No nos dice que los grupos sean correctos,
+
+1015
+01:19:47.300 --> 01:19:51.300
+o que el algoritmo puede equivocar de la siempre sea por igual.
+
+1016
+01:19:51.300 --> 01:19:56.300
+Un ejemplo obvio es que si le ponemos un clasificador con CAB 1,
+
+1017
+01:19:56.300 --> 01:19:59.300
+es perfectamente estable, pero no nos informa de nada,
+
+1018
+01:19:59.300 --> 01:20:02.610
+porque sólo hay una clase.
+
+1019
+01:20:02.610 --> 01:20:05.610
+Cuando tenemos un grupo grande y es uniforme,
+
+1020
+01:20:05.610 --> 01:20:08.610
+puede ser que haya varias particiones, que son igual de buenas,
+
+1021
+01:20:08.610 --> 01:20:10.610
+y el estabilidad es baja.
+
+1022
+01:20:10.610 --> 01:20:14.610
+Eso es que definimos grupos un grupo aleatorio uniformemente distribuido
+
+1023
+01:20:14.610 --> 01:20:18.610
+en el intervalo menos 1, 1, x es un valor aleatorio entre 1 y 1,
+
+1024
+01:20:18.610 --> 01:20:20.610
+una distribución uniforme,
+
+1025
+01:20:20.610 --> 01:20:24.610
+que lo que vamos a tener es un bloque igualmente distribuido,
+
+1026
+01:20:24.610 --> 01:20:27.610
+un cuadrado igual de distribuido de puntos.
+
+1027
+01:20:27.610 --> 01:20:30.610
+Si eso lo queremos distribuir con CAB,
+
+1028
+01:20:30.610 --> 01:20:34.610
+nos va a dar que hay una sola de partida de ese bloque en dos partes,
+
+1029
+01:20:34.610 --> 01:20:37.610
+y todas ellas son igualmente validas y no hay información.
+
+1030
+01:20:37.610 --> 01:20:40.610
+Entonces, va a ser muy estable resultado,
+
+1031
+01:20:40.610 --> 01:20:42.610
+pero lo significa que la partición haya sido,
+
+1032
+01:20:42.610 --> 01:20:45.610
+bueno, realmente la solución en ese caso es que hay un solo,
+
+1033
+01:20:45.610 --> 01:20:48.610
+CAB 1 será la mejor solución.
+
+1034
+01:20:48.610 --> 01:20:52.610
+En la práctica hay que utilizar mediciones validas en interna,
+
+1035
+01:20:52.610 --> 01:20:55.610
+mediciones de estabilidad, y la interpretación de los datos
+
+1036
+01:20:55.610 --> 01:20:58.610
+que es lo que palcaría de inesperto para saber esto.
+
+1037
+01:20:58.610 --> 01:21:04.880
+Por último, para concluir con esto,
+
+1038
+01:21:04.880 --> 01:21:09.880
+la parte que nos falta es el perfilado de grupos y como muy camorres,
+
+1039
+01:21:09.880 --> 01:21:13.880
+con lo que queremos hablar de nuestros comunicares de tipo de cosas,
+
+1040
+01:21:13.880 --> 01:21:16.880
+tenemos que tratar de perfil y generar grupos de variantes,
+
+1041
+01:21:16.880 --> 01:21:18.880
+que nos permita comunicar esto.
+
+1042
+01:21:18.880 --> 01:21:22.880
+Tenemos que encontrar a esta manera de cada grupo,
+
+1043
+01:21:22.880 --> 01:21:26.880
+detectar que grupos son inúsculos, que son el encerruidos,
+
+1044
+01:21:26.880 --> 01:21:28.880
+o se se han tratado de esta típica,
+
+1045
+01:21:28.880 --> 01:21:32.880
+que los datos podemos calcular los promedios de cada variable
+
+1046
+01:21:32.880 --> 01:21:36.880
+por grupo, unidades originales o con datos estrandalizados,
+
+1047
+01:21:36.880 --> 01:21:39.880
+acuerense cuando hacemos su necesaria,
+
+1048
+01:21:39.880 --> 01:21:41.880
+haciendo los datos antes de trabajar,
+
+1049
+01:21:41.880 --> 01:21:44.880
+y lo podemos presentar como una mapa de calor.
+
+1050
+01:21:44.880 --> 01:21:47.880
+Discribuciones, podemos ser diagrama por cajas,
+
+1051
+01:21:47.880 --> 01:21:51.880
+para los variables que más se distinguen,
+
+1052
+01:21:51.880 --> 01:21:53.880
+o sea, cada uno de los datos,
+
+1053
+01:21:53.880 --> 01:21:57.880
+cada uno de los datos podemos hacer que datos son los que más diferencian
+
+1054
+01:21:57.880 --> 01:22:01.880
+a ser relevantes a un momento de defender este tipo de cosas,
+
+1055
+01:22:01.880 --> 01:22:04.880
+o podemos utilizar técnicas de valores discriminantes,
+
+1056
+01:22:04.880 --> 01:22:06.880
+árboles de decisión,
+
+1057
+01:22:06.880 --> 01:22:09.880
+todas las técnicas de perfilar de hacer enganicioso en términos
+
+1058
+01:22:09.880 --> 01:22:12.880
+de análisis estadístico que hemos visto aún aquí,
+
+1059
+01:22:12.880 --> 01:22:16.880
+pero que en los ejemplos que se vamos a presentar,
+
+1060
+01:22:16.880 --> 01:22:18.880
+se hace un poco el uso,
+
+1061
+01:22:18.880 --> 01:22:21.880
+no es una cosa ya que se pongan a realizar su cuenta.
+
+1062
+01:22:21.880 --> 01:22:23.880
+Algunas de esas cosas, si no me equivoco,
+
+1063
+01:22:23.880 --> 01:22:26.880
+árboles de decisión lo debieron haber visto en aprendizaje,
+
+1064
+01:22:26.880 --> 01:22:28.880
+en aprendizaje supervisado,
+
+1065
+01:22:28.880 --> 01:22:31.880
+pero vamos a dejar hasta aquí.
+
+1066
+01:22:31.880 --> 01:22:38.350
+Con resultados,
+
+1067
+01:22:38.350 --> 01:22:44.080
+procesar que tipo de frustramiento hicimos con las variables,
+
+1068
+01:22:44.080 --> 01:22:46.080
+decisión de escalamiento,
+
+1069
+01:22:46.080 --> 01:22:48.080
+que hicimos cuando hubiéramos que faltaba,
+
+1070
+01:22:48.080 --> 01:22:50.080
+que algoritmos utilizamos,
+
+1071
+01:22:50.080 --> 01:22:52.080
+que para los utilizamos como se eligieron,
+
+1072
+01:22:52.080 --> 01:22:54.080
+en el caso de que se hamos algoritmos,
+
+1073
+01:22:54.080 --> 01:22:56.080
+se decimos esos parámetros,
+
+1074
+01:22:56.080 --> 01:23:01.080
+una cosa que es muy útil es dar reproducibilidad de los algoritmos,
+
+1075
+01:23:01.080 --> 01:23:03.080
+vale la pena incluso,
+
+1076
+01:23:03.080 --> 01:23:06.080
+incluir el valor,
+
+1077
+01:23:06.080 --> 01:23:08.080
+como se dice, el valor de la familia
+
+1078
+01:23:08.080 --> 01:23:10.080
+del genero de los alumnos sanatorios,
+
+1079
+01:23:10.080 --> 01:23:12.080
+para poder reproducir exactamente una y otra vez,
+
+1080
+01:23:12.080 --> 01:23:14.080
+reportar eso también,
+
+1081
+01:23:14.080 --> 01:23:16.080
+cuáles son los ínices externos,
+
+1082
+01:23:16.080 --> 01:23:19.080
+calculados ínices externos y la estabilidad,
+
+1083
+01:23:19.080 --> 01:23:22.080
+el tamaño percibe cada grupo con un descriptivo,
+
+1084
+01:23:22.080 --> 01:23:24.080
+por tamaño percibe podemos decir,
+
+1085
+01:23:24.080 --> 01:23:27.080
+bueno, ¿tienes una clase A que tiene que ser formado
+
+1086
+01:23:27.080 --> 01:23:28.080
+por tantos grupos,
+
+1087
+01:23:28.080 --> 01:23:29.080
+tiene un promedio de tanto,
+
+1088
+01:23:29.080 --> 01:23:31.080
+tiene una varianza de tanto,
+
+1089
+01:23:31.080 --> 01:23:34.080
+y que se hace con el nacional de presentación gráfica,
+
+1090
+01:23:34.080 --> 01:23:37.080
+de eso lo pueden ser también,
+
+1091
+01:23:37.080 --> 01:23:39.080
+y qué van a reportar,
+
+1092
+01:23:39.080 --> 01:23:41.080
+pues ustedes se encuentran los grupos,
+
+1093
+01:23:41.080 --> 01:23:43.080
+hay grupos que son pocos separados
+
+1094
+01:23:43.080 --> 01:23:44.080
+o hay puntos que son amigos,
+
+1095
+01:23:44.080 --> 01:23:46.080
+puntos que están poden estar en tres ambas clases,
+
+1096
+01:23:46.080 --> 01:23:48.080
+eso lo pueden encontrar calculando,
+
+1097
+01:23:48.080 --> 01:23:52.080
+analizando el prórrozo por medios y la dispersión entre las clases,
+
+1098
+01:23:52.080 --> 01:23:54.080
+siempre se puede hacer una gráfica,
+
+1099
+01:23:54.080 --> 01:23:56.080
+se tenemos siete dimensiones,
+
+1100
+01:23:56.080 --> 01:23:58.080
+podemos ser un conjunto de gráficas,
+
+1101
+01:23:58.080 --> 01:24:00.080
+disinvencionales o triimensionales,
+
+1102
+01:24:00.080 --> 01:24:03.080
+que hayan en algunas relaciones entre clases,
+
+1103
+01:24:03.080 --> 01:24:04.080
+si tenemos cinco clases,
+
+1104
+01:24:04.080 --> 01:24:07.080
+podemos gráficar en dos dimensiones,
+
+1105
+01:24:07.080 --> 01:24:08.080
+podemos gráficar la clase 1,
+
+1106
+01:24:08.080 --> 01:24:10.080
+pero la clase 2, la clase 3,
+
+1107
+01:24:10.080 --> 01:24:11.080
+la clase 4,
+
+1108
+01:24:11.080 --> 01:24:13.080
+la 2, la 3, la 2, la 4,
+
+1109
+01:24:13.080 --> 01:24:15.080
+pues dije 5, ¿verdad?
+
+1110
+01:24:15.080 --> 01:24:17.080
+La 1, la 2, la 3, la 4, la 4, la 5,
+
+1111
+01:24:17.080 --> 01:24:19.080
+la 2, la 3, la 4, la 4, la 5,
+
+1112
+01:24:19.080 --> 01:24:21.080
+la 3, la 4, la 4, la 5,
+
+1113
+01:24:21.080 --> 01:24:23.080
+y la 4, la 4, la 4, la 5, ¿no?
+
+1114
+01:24:23.080 --> 01:24:27.080
+General como 20, 20, bueno, no sé, ¿cuántas?
+
+1115
+01:24:27.080 --> 01:24:30.080
+N-1, N-4 N-1, gráficas,
+
+1116
+01:24:30.080 --> 01:24:33.080
+y al final de cuentas,
+
+1117
+01:24:33.080 --> 01:24:35.080
+lo que vamos a encontrar,
+
+1118
+01:24:35.080 --> 01:24:39.060
+no es una historia de N,
+
+1119
+01:24:39.060 --> 01:24:42.060
+más N-1, más N-1, bueno, no sé,
+
+1120
+01:24:42.060 --> 01:24:44.060
+todos los números de gráficas,
+
+1121
+01:24:44.060 --> 01:24:46.060
+que no se muchas, para valores pequeños,
+
+1122
+01:24:46.060 --> 01:24:48.060
+y ahí podemos hacer evidente,
+
+1123
+01:24:48.060 --> 01:24:50.060
+¿cómo se dice?
+
+1124
+01:24:50.060 --> 01:24:54.060
+Si hay algún tipo de cos que tú vas a ver,
+
+1125
+01:24:54.060 --> 01:24:56.060
+de cos que tú vas a ver, ¿no?
+
+1126
+01:24:56.060 --> 01:24:58.060
+Estas dos clases están muy puntas,
+
+1127
+01:24:58.060 --> 01:25:01.060
+hay datos que si te aceptan,
+
+1128
+01:25:01.060 --> 01:25:04.560
+es el tipo de cosas,
+
+1129
+01:25:04.560 --> 01:25:07.560
+presentar grupos como tipos naturales,
+
+1130
+01:25:07.560 --> 01:25:10.560
+es decir, como que es algo,
+
+1131
+01:25:10.560 --> 01:25:13.560
+es asignar decitiquetas a los datos,
+
+1132
+01:25:13.560 --> 01:25:15.560
+como decir que es lo normal,
+
+1133
+01:25:15.560 --> 01:25:16.560
+porque realmente no lo sabemos,
+
+1134
+01:25:16.560 --> 01:25:17.560
+es decir, bueno,
+
+1135
+01:25:17.560 --> 01:25:19.560
+eso son los que implantamos con nuestro algoritmo,
+
+1136
+01:25:19.560 --> 01:25:20.560
+y hasta ahí,
+
+1137
+01:25:20.560 --> 01:25:24.560
+y no van la pena poner,
+
+1138
+01:25:24.560 --> 01:25:27.560
+si el resultado le sale con 10 decimales,
+
+1139
+01:25:27.560 --> 01:25:29.560
+no van la pena reportar 10 decimales,
+
+1140
+01:25:29.560 --> 01:25:32.560
+lo solamente hay que usar el un,
+
+1141
+01:25:32.560 --> 01:25:35.560
+dependiendo de las variaciones entre los datos,
+
+1142
+01:25:35.560 --> 01:25:39.560
+utilizar el número de decimales que sean relevantes
+
+1143
+01:25:39.560 --> 01:25:40.560
+para definir, ¿no?
+
+1144
+01:25:40.560 --> 01:25:45.560
+Si tenemos que una muestra mide 1.5627
+
+1145
+01:25:45.560 --> 01:25:49.560
+y otra mide 10.8723,
+
+1146
+01:25:49.560 --> 01:25:52.560
+pues los decimales son realmente relevantes,
+
+1147
+01:25:52.560 --> 01:25:54.560
+podemos dejarlo 3.1,
+
+1148
+01:25:54.560 --> 01:25:56.560
+reunirlo a un digito
+
+1149
+01:25:56.560 --> 01:25:57.560
+o que se ha tomado un decimalo,
+
+1150
+01:25:57.560 --> 01:25:59.560
+en cada más y en en más cantidades,
+
+1151
+01:25:59.560 --> 01:26:02.560
+como que son 1.26, 1.2526,
+
+1152
+01:26:02.560 --> 01:26:04.560
+y 1.2738,
+
+1153
+01:26:04.560 --> 01:26:08.560
+pues que se ha podido con 3 decimales
+
+1154
+01:26:08.560 --> 01:26:09.560
+es suficiente,
+
+1155
+01:26:09.560 --> 01:26:12.560
+es relevante para dar cercanías que tenemos en los datos,
+
+1156
+01:26:12.560 --> 01:26:13.560
+a eso no se fiel,
+
+1157
+01:26:13.560 --> 01:26:16.560
+son técnicas más que nada de cómo presentar datos.
+
+1158
+01:26:16.560 --> 01:26:18.560
+Tienes que la idea de representar,
+
+1159
+01:26:18.560 --> 01:26:19.560
+si son iguales,
+
+1160
+01:26:19.560 --> 01:26:22.560
+similares son los similares datos que vamos a dar.
+
+1161
+01:26:22.560 --> 01:26:26.130
+Vamos a hacer una validación en este caso,
+
+1162
+01:26:26.130 --> 01:26:30.130
+utilizando la técnica de esto con ese,
+
+1163
+01:26:30.130 --> 01:26:31.130
+con ese que,
+
+1164
+01:26:31.130 --> 01:26:32.130
+Kiddler,
+
+1165
+01:26:32.130 --> 01:26:33.130
+bueno, las técnicas,
+
+1166
+01:26:33.130 --> 01:26:35.130
+cómo hacemos esta validación en Sakidler,
+
+1167
+01:26:35.130 --> 01:26:37.130
+estas son las funciones que utilizamos,
+
+1168
+01:26:37.130 --> 01:26:38.130
+si lo es de score,
+
+1169
+01:26:38.130 --> 01:26:39.130
+debes volviendo,
+
+1170
+01:26:39.130 --> 01:26:40.130
+que alguien es que jaravas,
+
+1171
+01:26:40.130 --> 01:26:42.130
+son los métodos,
+
+1172
+01:26:42.130 --> 01:26:44.130
+a justa run score,
+
+1173
+01:26:44.130 --> 01:26:46.130
+el NMIC, que está aquí,
+
+1174
+01:26:46.130 --> 01:26:48.130
+a justa,
+
+1175
+01:26:48.130 --> 01:26:49.130
+mucho de inflex score,
+
+1176
+01:26:49.130 --> 01:26:50.130
+que es el IMIC,
+
+1177
+01:26:50.130 --> 01:26:51.130
+que también mencionamos,
+
+1178
+01:26:51.130 --> 01:26:54.130
+pero no lo discutimos como hay en los países internos,
+
+1179
+01:26:54.130 --> 01:26:55.130
+y tenemos aquí,
+
+1180
+01:26:55.130 --> 01:26:59.130
+nos habla de la secación de errores de decisión,
+
+1181
+01:26:59.130 --> 01:27:02.130
+y más que entonces.
+
+1182
+01:27:02.130 --> 01:27:04.130
+Pero vamos a pasar al laboratorio,
+
+1183
+01:27:04.130 --> 01:27:08.510
+voy a abrir el laboratorio en la página,
+
+1184
+01:27:08.510 --> 01:27:11.510
+y vamos a revisar el código con Kiddler,
+
+1185
+01:27:11.510 --> 01:27:18.880
+hasta que tienen alguna duda,
+
+1186
+01:27:18.880 --> 01:27:19.880
+se haurió,
+
+1187
+01:27:19.880 --> 01:27:24.760
+andando los cargo,
+
+1188
+01:27:24.760 --> 01:27:26.760
+quiero abrir un colabar,
+
+1189
+01:27:26.760 --> 01:27:34.910
+todo está viendo la página de colab,
+
+1190
+01:27:34.910 --> 01:27:36.910
+en este caso tenemos su conjunto de binos,
+
+1191
+01:27:36.910 --> 01:27:38.910
+tenemos 778 binos,
+
+1192
+01:27:38.910 --> 01:27:40.910
+tenemos 13 medicinas químicas,
+
+1193
+01:27:40.910 --> 01:27:42.910
+y tenemos 3 cultivares,
+
+1194
+01:27:42.910 --> 01:27:44.910
+cultivar, imagino que es la región,
+
+1195
+01:27:44.910 --> 01:27:46.910
+no fueron cultivados, ¿no?
+
+1196
+01:27:46.910 --> 01:27:52.200
+es lo que queremos saber,
+
+1197
+01:27:52.200 --> 01:27:54.200
+cultivar es básicamente la etiqueta,
+
+1198
+01:27:54.200 --> 01:27:56.200
+tenemos con lo cual tenemos 7,
+
+1199
+01:27:56.200 --> 01:27:59.200
+que quitan esos 178 binos, ¿no?
+
+1200
+01:27:59.200 --> 01:28:02.200
+Es una base de datos muy popular
+
+1201
+01:28:02.200 --> 01:28:04.200
+y común para este tipo de cosas,
+
+1202
+01:28:04.200 --> 01:28:06.200
+y vamos a probarlo con diferentes métodos.
+
+1203
+01:28:06.200 --> 01:28:12.650
+Entonces el primer caso,
+
+1204
+01:28:12.650 --> 01:28:15.650
+sería elegir K, con licencia internos,
+
+1205
+01:28:15.650 --> 01:28:18.250
+¿qué significa?
+
+1206
+01:28:18.250 --> 01:28:20.250
+Aquí hacemos Y, cargamos Y,
+
+1207
+01:28:20.250 --> 01:28:22.250
+que eso Y ya está,
+
+1208
+01:28:22.250 --> 01:28:24.250
+estamos importando aquí,
+
+1209
+01:28:24.250 --> 01:28:25.250
+en SK,
+
+1210
+01:28:25.250 --> 01:28:28.250
+SK, en la data sets, tenemos el load Y,
+
+1211
+01:28:28.250 --> 01:28:32.140
+y aquí lo que hacemos es que,
+
+1212
+01:28:32.140 --> 01:28:36.140
+transformamos la información de los binos,
+
+1213
+01:28:36.140 --> 01:28:37.140
+a,
+
+1214
+01:28:37.140 --> 01:28:42.140
+hacemos una normalización escándar,
+
+1215
+01:28:42.140 --> 01:28:44.140
+estándar, y en E,
+
+1216
+01:28:44.140 --> 01:28:46.140
+nos van a quedar los datos dos malizados,
+
+1217
+01:28:46.140 --> 01:28:48.140
+y en cultivar, que sería las etiquetas,
+
+1218
+01:28:48.140 --> 01:28:50.140
+asociadas a cada dato,
+
+1219
+01:28:50.140 --> 01:28:51.140
+guardamos y voy a entrar,
+
+1220
+01:28:51.140 --> 01:28:53.140
+acá, entonces leemos los datos aquí,
+
+1221
+01:28:53.140 --> 01:28:56.140
+y pues nos normalizamos y los guardamos en E,
+
+1222
+01:28:56.140 --> 01:28:58.140
+y el objetivo o la etiqueta,
+
+1223
+01:28:58.140 --> 01:29:00.140
+la guardamos en esta variante que se llama cultivar.
+
+1224
+01:29:00.140 --> 01:29:03.140
+Y aquí para un rango de 2 a 9,
+
+1225
+01:29:03.140 --> 01:29:06.140
+que lo que vamos a hacer es que vamos a ir a K,
+
+1226
+01:29:06.140 --> 01:29:08.140
+que ir a K,
+
+1227
+01:29:08.140 --> 01:29:10.140
+que va a hacer un valor que va a haber entre 2 y 1,
+
+1228
+01:29:10.140 --> 01:29:11.140
+o sea, que iteración,
+
+1229
+01:29:11.140 --> 01:29:14.140
+que va a variar valores entre 2 y hasta 8,
+
+1230
+01:29:14.140 --> 01:29:18.550
+porque es 2 inclusive hasta 9 inclusive,
+
+1231
+01:29:18.550 --> 01:29:20.550
+le pasamos el número de,
+
+1232
+01:29:20.550 --> 01:29:24.550
+el parámetro NNIT, que es que va a probar a menos 10,
+
+1233
+01:29:24.550 --> 01:29:25.550
+10, 10,
+
+1234
+01:29:25.550 --> 01:29:27.550
+que va a tratar de correr el algorithm 10 veces,
+
+1235
+01:29:27.550 --> 01:29:29.550
+para encontrar la mejor solución,
+
+1236
+01:29:29.550 --> 01:29:31.550
+la que minimiza la inercia,
+
+1237
+01:29:31.550 --> 01:29:34.550
+y el valor inicial con el cual inelice,
+
+1238
+01:29:34.550 --> 01:29:36.550
+inicelizamos 0.
+
+1239
+01:29:36.550 --> 01:29:37.550
+Entonces,
+
+1240
+01:29:37.550 --> 01:29:39.550
+cuando hacemos K and M,
+
+1241
+01:29:39.550 --> 01:29:41.550
+aquí declaramos la clase,
+
+1242
+01:29:41.550 --> 01:29:43.550
+y ya que se declaró,
+
+1243
+01:29:43.550 --> 01:29:45.550
+usamos Fit, Predict,
+
+1244
+01:29:45.550 --> 01:29:46.550
+con los valores de X,
+
+1245
+01:29:46.550 --> 01:29:47.550
+y eso nos va a regresar,
+
+1246
+01:29:47.550 --> 01:29:49.550
+las clases,
+
+1247
+01:29:49.550 --> 01:29:54.360
+que encontró.
+
+1248
+01:29:54.360 --> 01:29:56.360
+Y aquí lo que vamos a hacer es que,
+
+1249
+01:29:56.360 --> 01:30:00.360
+vamos a crear filas.pen, filas.pen.
+
+1250
+01:30:00.000 --> 01:30:09.740
+es una lista y vamos a poner una dupla que contiene el valor de K, el valor de Silhouet
+
+1251
+01:30:09.740 --> 01:30:14.800
+Escort, es una de las medidas internas que habíamos calculado, la medición de Devis
+
+1252
+01:30:14.800 --> 01:30:20.400
+Bodin y la medición de Taninski Harabaz. Sefiga el cadu� de esos métodos, solo que
+
+1253
+01:30:20.400 --> 01:30:30.420
+pasarle los dos originales y la clasificación a las clases que encontramos. Aquí lo que
+
+1254
+01:30:30.420 --> 01:30:36.420
+hacemos es que con las columnas de filas le añadimos a cada uno de ellos una ceticueta
+
+1255
+01:30:36.420 --> 01:30:42.500
+si lo convertimos en un data frente de pandas que vayamos a llamar como índices. Y aquí
+
+1256
+01:30:42.500 --> 01:30:49.580
+lo que estamos haciendo es que estamos generando las tres gráficas para cada uno de esos
+
+1257
+01:30:49.580 --> 01:30:54.980
+casos. En el caso de Silhouet, aquí nos dice que hay la caída ideal sería de tres porque
+
+1258
+01:30:54.980 --> 01:30:59.980
+el valor máximo es tres, el Devis Bodin nos dice que el mínimo es el mejor nos dice también
+
+1259
+01:30:59.980 --> 01:31:05.500
+que es tres y en el que alguien se hijará las también nos dice que el máximo es tres. Lo
+
+1260
+01:31:05.500 --> 01:31:09.660
+cual en este caso es muy bonito porque coincide con la realidad, acuerde que no se
+
+1261
+01:31:09.660 --> 01:31:17.620
+habían dicho que había tres cultivales. Entonces aparecer esos métodos encontraron tres cultivales,
+
+1262
+01:31:17.620 --> 01:31:22.540
+¿no? Que coinciden con la realidad de eso otro asunto, pero al menos el tres sí han
+
+1263
+01:31:22.540 --> 01:31:29.250
+encontrado. Parece que las mediciones, las mediciones internas sí lo han encontrado.
+
+1264
+01:31:29.250 --> 01:31:37.540
+Aquí se hace la gráfica numérica para que vean como de los valores y ya está. Y ya que
+
+1265
+01:31:37.540 --> 01:31:45.300
+tenemos esto lo que vamos a hacer es que vamos a comparar los algoritmos con K igual a
+
+1266
+01:31:45.300 --> 01:31:53.940
+tres. Vamos a probar estas, vimos que la K igual a tres era una cosa buena, todo esto,
+
+1267
+01:31:53.940 --> 01:31:59.340
+los cálculos los hicimos utilizando únicamente ca medios, fue nuestra primera aproximación
+
+1268
+01:31:59.340 --> 01:32:05.060
+en algoritmo y ahora hicimos bueno, K3 es un buen valor para eso y entonces ahora vamos
+
+1269
+01:32:05.060 --> 01:32:11.220
+a probar diferentes métodos, vamos a probar ca medios a glomerate y closer in con
+
+1270
+01:32:11.220 --> 01:32:21.570
+emisión igual a glomerate y closer in con por medio y mezcla de gaussianas y los calculamos
+
+1271
+01:32:22.530 --> 01:32:29.850
+y vamos a guardar, vamos a crear una tabla que contenga la medida siluete, el David Bulldean,
+
+1272
+01:32:29.850 --> 01:32:38.970
+el Cáñez Quijarabás, el AR, el ASG, el normal, la es mucho en información,
+
+1273
+01:32:38.970 --> 01:32:45.090
+este, el ASG, el AR, este es el AR, este es el AR, y este se norma mucho el información.
+
+1274
+01:32:46.090 --> 01:32:53.730
+Y tenemos esos valores, los tamaños de cada clase, son los siguientes, 65,
+
+1275
+01:32:53.730 --> 01:33:07.090
+59, 62, 58, 56, 64, 574, 1, 3, 51, 63, 64, a mí imediatamente yo veo que el promedio de
+
+1276
+01:33:07.090 --> 01:33:13.090
+inmetro de promedio, como que me explí todo ser naso la canasta, eso me podría indicar que no
+
+1277
+01:33:13.090 --> 01:33:20.290
+está muy bien el método, el método de silueta que ha agarrado máximo, nos dio un método 0.28 en todos,
+
+1278
+01:33:20.290 --> 01:33:27.330
+lo cual está más bueno, se veía todos los otros 3 tienen valores, cantidades semejantes,
+
+1279
+01:33:27.330 --> 01:33:32.050
+pero no exactamente iguales, significa que algunos no necesariamente, todos eligiones exactamente,
+
+1280
+01:33:32.050 --> 01:33:38.850
+los mismos datos como pertenecen en la misma clase, el David Bulldean los valores de 1.39,
+
+1281
+01:33:38.850 --> 01:33:48.210
+1.42, 1.03, 1.39, el David Bulldean nos decía que mayor era mejor, a que pareciera que el mejor
+
+1282
+01:33:48.210 --> 01:33:55.250
+es el método de guard, tiene un valor mayor, es el otro, sin duda, el nombre que alguien
+
+1283
+01:33:55.250 --> 01:34:03.570
+fijara más es mayor era el mejor, en este caso nos indicaría que mayor sería el caméías que está
+
+1284
+01:34:03.570 --> 01:34:10.570
+acá y eso es comparándolo, son las comparaciones internas, esas 3 que tienen, se quieran
+
+1285
+01:34:10.570 --> 01:34:17.570
+si son con las comparaciones internas, el Aril nos dice que la mejor es ca medios,
+
+1286
+01:34:17.570 --> 01:34:27.570
+ser punto 90, según sería GMM, en el, como se dice, en el que le es que jala más,
+
+1287
+01:34:28.570 --> 01:34:37.860
+el caméías el GMM son casi iguales, en el Aril en 90 y en el segundo es el 88,
+
+1288
+01:34:37.860 --> 01:34:44.860
+está bastante similar, también como que tiene un valor similar y el NMA, el S también
+
+1289
+01:34:44.860 --> 01:34:51.860
+nos sale como los mejores el caméías y el GMM, el guard en ambos casos nos da la misma
+
+1290
+01:34:52.860 --> 01:35:00.860
+y que he sido calificada por el David como el mejor, el mejor era el más chico,
+
+1291
+01:35:00.860 --> 01:35:06.860
+no el más chico era el 9.39, nos digo a los dos y el CH nos los dio como el mejor,
+
+1292
+01:35:06.860 --> 01:35:13.860
+no todos cohesiden, el mayor era ese 70.94, estos como todos los datos son más o menos
+
+1293
+01:35:13.860 --> 01:35:18.860
+consistentes, nos indican el GMM caméías para hacerse un mejor, el en el de promedio
+
+1294
+01:35:19.860 --> 01:35:23.860
+de casi todos los vídeos en un grupo, y aún así tiene mejor David Bolding,
+
+1295
+01:35:23.860 --> 01:35:28.860
+el que tiene el valor menor, yo lo descarte a las escenas de Nalisa ahorita,
+
+1296
+01:35:28.860 --> 01:35:34.860
+pero aquí vemos como una métrica que nos puede fallar, el David Bolding que el menor era el mejor,
+
+1297
+01:35:34.860 --> 01:35:41.860
+nos dice que es el mejor cuando obviamente no lo es, yo cuando dije que un 39 era el mejor,
+
+1298
+01:35:42.860 --> 01:35:47.860
+porque yo había dicho que automáticamente cuando vi esto dije eso es total,
+
+1299
+01:35:47.860 --> 01:35:51.860
+porque no puede ser que todos los datos se ido, no solo un grupo,
+
+1300
+01:35:51.860 --> 01:35:55.860
+viendo que los datos estaban igual así, pero realmente si lo hubiera hecho tomado esa decisión,
+
+1301
+01:35:55.860 --> 01:36:00.860
+tomando en cuenta el David Bolding únicamente, yo me hubiera quedado que el promedio
+
+1302
+01:36:00.860 --> 01:36:07.860
+voy a decir lo mejor, algo mismo para aparentesionar los datos, para crear la partición de datos.
+
+1303
+01:36:12.860 --> 01:36:16.860
+Los ARY y NMA comparan con el cultivar, que los modelos utilizan,
+
+1304
+01:36:16.860 --> 01:36:20.860
+tiene este caso que son resultados en los estábamos.
+
+1305
+01:36:20.860 --> 01:36:26.860
+Ahora la estabilidad por el maestro, que lo que hacemos, hacemos dos o más reos de modelo cada una,
+
+1306
+01:36:26.860 --> 01:36:31.860
+y calculamos el ARY entre las particiones que hacen en todos los vídeos,
+
+1307
+01:36:31.860 --> 01:36:34.860
+y lo requercimos 50 veces para cada caer.
+
+1308
+01:36:34.860 --> 01:36:39.860
+Entonces, definimos esta función de estabilidad, que recibe los datos, recibe valor de ca,
+
+1309
+01:36:39.860 --> 01:36:44.860
+una vez que es cuantas veces se va a repetir, un valor F que es 0.8,
+
+1310
+01:36:44.860 --> 01:36:50.860
+Fcf.08 y 0.80%, nos indica por qué fracción los datos van a utilizar,
+
+1311
+01:36:50.860 --> 01:36:53.860
+y una semilla que son un emolator.
+
+1312
+01:36:53.860 --> 01:37:00.860
+Aquí definimos el definimos nuestro generador de los humanos alatorios que va a ser RNG,
+
+1313
+01:37:00.860 --> 01:37:13.760
+usando el generador alatorio con esa semilla y tendrán el longitud X generamos este RNG.
+
+1314
+01:37:13.760 --> 01:37:17.760
+Entonces, para cada una de las 50 iterations, que es lo que hacemos,
+
+1315
+01:37:17.760 --> 01:37:25.760
+elegimos este RNG Choice, es una función de generador de los unos a la historia,
+
+1316
+01:37:25.760 --> 01:37:30.760
+que nos permite elegir, o sea, hacer una selección sin retecisión,
+
+1317
+01:37:30.760 --> 01:37:36.760
+es el Choice, lo que hace es que de conjunto de datos X, lo que hace es que hace una selección sin retecisión.
+
+1318
+01:37:36.760 --> 01:37:41.760
+En este caso es M, es el cuántos datos tenemos,
+
+1319
+01:37:41.760 --> 01:37:48.760
+es la porcentaje, el F por M que sería el número de 80% como un valor entero,
+
+1320
+01:37:48.760 --> 01:37:55.760
+y sin el force igual a el reprede y buena force, significa que es una descripción sin retecisión.
+
+1321
+01:37:55.760 --> 01:38:02.760
+Entonces aquí nos está ahí va a ser un conjunto de valores que nos va a regresar a esos valores.
+
+1322
+01:38:02.760 --> 01:38:06.760
+Si quieren hacerlos, lo vemos ahorita rápidamente en Python,
+
+1323
+01:38:06.760 --> 01:38:12.760
+que es lo que hace eso, voy a añadirle una código aquí que no debiera estar aquí,
+
+1324
+01:38:12.760 --> 01:38:15.760
+y vamos a hacer eso que tenemos aquí.
+
+1325
+01:38:15.760 --> 01:38:21.760
+Vamos a definir una cosa como esta,
+
+1326
+01:38:21.760 --> 01:38:27.700
+para que les quede claro que hace RNG.
+
+1327
+01:38:28.700 --> 01:38:34.700
+Ayer ha dicho una espacio extra para escribir esto, aquí está.
+
+1328
+01:38:34.700 --> 01:38:39.700
+Entonces, que ves de LNDT, vamos a poner en valor 100,
+
+1329
+01:38:39.700 --> 01:38:42.700
+no sé qué, 100 datos, hay una semilla,
+
+1330
+01:38:42.700 --> 01:38:46.700
+no sé si era igual a 0 o 10, como quiera,
+
+1331
+01:38:46.700 --> 01:38:57.190
+y eso lo que nos va a definir es que nos va a generar un generador de números alectorios,
+
+1332
+01:38:58.190 --> 01:39:02.190
+y cuando nosotros hacemos aquí RNGChoice,
+
+1333
+01:39:02.190 --> 01:39:09.460
+vamos a ver antes de nada que vean que lo que nos queda aquí con los OKC,
+
+1334
+01:39:09.460 --> 01:39:14.460
+hacemos n, o que contiene n es el valor que tenemos aquí,
+
+1335
+01:39:14.460 --> 01:39:18.460
+lo que contiene la R es que cojuntó vacío,
+
+1336
+01:39:18.460 --> 01:39:26.050
+y el RNG es el generador de números alectorios, ¿no? RNG,
+
+1337
+01:39:26.050 --> 01:39:29.050
+¿a qué dice quién sabe qué dice?
+
+1338
+01:39:30.050 --> 01:39:34.050
+El RNG, ahí está acá, no sé, tiene que escribir.
+
+1339
+01:39:34.050 --> 01:39:40.300
+RNG es el generador de números aleatorios, pero definimos.
+
+1340
+01:39:40.300 --> 01:39:44.300
+Ah, nuestro generador, está su atención claramente.
+
+1341
+01:39:44.300 --> 01:39:47.300
+Entonces lo que vamos a hacer nosotros ahora,
+
+1342
+01:39:47.300 --> 01:39:50.300
+es que vamos a usar RNGChoice,
+
+1343
+01:39:50.300 --> 01:39:53.300
+de int, vamos a tener aquí, f, igual a 0.8,
+
+1344
+01:39:53.300 --> 01:40:02.310
+esto se lo sinmamos algo.
+
+1345
+01:40:02.310 --> 01:40:05.310
+Ayer vamos y es igual a RNGChoice,
+
+1346
+01:40:05.310 --> 01:40:12.930
+y entonces que ponemos y es igual a RNGChoice,
+
+1347
+01:40:12.930 --> 01:40:20.930
+y cuando hacemos esto, lo que nos va a quedar es estar ahí.
+
+1348
+01:40:20.930 --> 01:40:24.930
+Y este ahí va a ser un arreglo que tiene una serie de índices
+
+1349
+01:40:24.930 --> 01:40:27.930
+que están en el rango de 0 hasta 100,
+
+1350
+01:40:27.930 --> 01:40:30.930
+que sería los que vamos a elegir.
+
+1351
+01:40:30.930 --> 01:40:33.930
+Este RNGChoice, nos ha diciendo del conjunto de datos
+
+1352
+01:40:33.930 --> 01:40:35.930
+que subimos que tiene 100 datos,
+
+1353
+01:40:35.930 --> 01:40:39.930
+nos va a dar los índices que vamos a extraer para hacer una prueba.
+
+1354
+01:40:39.930 --> 01:40:42.930
+Esas luciones RNGChoice, lo que hacen es que nos extraen,
+
+1355
+01:40:42.930 --> 01:40:45.930
+los índices que vamos a trabajar.
+
+1356
+01:40:45.930 --> 01:40:48.930
+Aconece que lo que estábamos haciendo acá arriba,
+
+1357
+01:40:48.930 --> 01:40:51.930
+era que tenemos el conjunto de datos,
+
+1358
+01:40:51.930 --> 01:40:53.930
+y lo que queremos es extraer, en ese caso,
+
+1359
+01:40:53.930 --> 01:40:56.930
+un valor F, ser punto 8 por defecto.
+
+1360
+01:40:56.930 --> 01:41:01.930
+Entonces aquí se camó los índices de los 100,
+
+1361
+01:41:01.930 --> 01:41:03.930
+100 posibles índices que podemos hacer para,
+
+1362
+01:41:03.930 --> 01:41:07.930
+bueno, en este caso, KX, no sé de qué tamaño sean, 173,
+
+1363
+01:41:07.930 --> 01:41:11.930
+creo, entonces esto sería el 100% de 133,
+
+1364
+01:41:11.930 --> 01:41:15.930
+o sea que tenemos un número de índices, otro número de índices.
+
+1365
+01:41:15.930 --> 01:41:17.930
+Y aquí lo que estamos probando,
+
+1366
+01:41:17.930 --> 01:41:20.930
+estamos probando el algoritmo de K medios,
+
+1367
+01:41:20.930 --> 01:41:23.930
+con K, Dey, esto es este K Dey,
+
+1368
+01:41:23.930 --> 01:41:27.930
+y es el conjunto de X para los valores que definimos aquí.
+
+1369
+01:41:27.930 --> 01:41:29.930
+Estamos haciendo el fit,
+
+1370
+01:41:29.930 --> 01:41:31.930
+pero no con todos los datos de X,
+
+1371
+01:41:31.930 --> 01:41:33.930
+sino con un su conjunto de datos
+
+1372
+01:41:33.930 --> 01:41:35.930
+que está definido por los índices.
+
+1373
+01:41:35.930 --> 01:41:37.930
+Y aquí hacemos lo mismo,
+
+1374
+01:41:37.930 --> 01:41:43.040
+pero con los índices de J.
+
+1375
+01:41:43.040 --> 01:41:46.040
+Y utilizamos un estado,
+
+1376
+01:41:46.040 --> 01:41:49.040
+un agenador de unos anagatorios diferentes,
+
+1377
+01:41:49.040 --> 01:41:52.040
+eso es un valor numérico, que en ese caso,
+
+1378
+01:41:52.040 --> 01:41:54.040
+B,
+
+1379
+01:41:56.040 --> 01:41:58.040
+el Rango, B,
+
+1380
+01:41:58.040 --> 01:42:00.040
+el índigo, vamos a estar como índice,
+
+1381
+01:42:00.040 --> 01:42:02.040
+la acción del poder B,
+
+1382
+01:42:02.040 --> 01:42:04.040
+el general de unos anagatorios requiere un número
+
+1383
+01:42:04.040 --> 01:42:05.040
+para que generan secuestres,
+
+1384
+01:42:05.040 --> 01:42:07.040
+números, al y todo eso.
+
+1385
+01:42:07.040 --> 01:42:09.040
+Entonces, al ponerle B,
+
+1386
+01:42:09.040 --> 01:42:11.040
+nos estamos asegurando que cada hiperación de estas
+
+1387
+01:42:11.040 --> 01:42:13.040
+va a tener una semilla diferente
+
+1388
+01:42:13.040 --> 01:42:15.040
+y va a comenzar desde un punto de vista diferente.
+
+1389
+01:42:15.040 --> 01:42:19.040
+No se van a repetir cosas.
+
+1390
+01:42:19.040 --> 01:42:21.040
+El poder B,
+
+1391
+01:42:21.040 --> 01:42:22.040
+estamos diciendo lo que va a hacer,
+
+1392
+01:42:22.040 --> 01:42:24.040
+aseguramos los que van a hacer
+
+1393
+01:42:24.040 --> 01:42:27.040
+ilitaciones diferentes.
+
+1394
+01:42:27.040 --> 01:42:28.040
+Y aquí lo que hacemos,
+
+1395
+01:42:28.040 --> 01:42:32.040
+este calculamos el run score entre cada una
+
+1396
+01:42:32.040 --> 01:42:35.040
+de las dos previniciones que tenemos.
+
+1397
+01:42:35.040 --> 01:42:38.040
+Y lo que hacemos acá es que hacemos esta graficación
+
+1398
+01:42:38.040 --> 01:42:40.040
+de bloques calculando el primero,
+
+1399
+01:42:40.040 --> 01:42:43.040
+el mínimo, el máximo,
+
+1400
+01:42:43.040 --> 01:42:48.060
+y cada uno de los datos que tenemos.
+
+1401
+01:42:48.060 --> 01:42:51.060
+Entonces, parca igual a 2, parca igual a 3, parca igual a 4,
+
+1402
+01:42:51.060 --> 01:42:52.060
+parca igual a 5,
+
+1403
+01:42:52.060 --> 01:42:54.060
+cosa que parca va a caso,
+
+1404
+01:42:54.060 --> 01:42:57.060
+repetimos esos 50 veces,
+
+1405
+01:42:57.060 --> 01:42:59.060
+y si siguen para el caso 3,
+
+1406
+01:42:59.060 --> 01:43:04.060
+la variación que podríamos encontrar es mucho más compante.
+
+1407
+01:43:04.060 --> 01:43:08.940
+El valor de ARI es el más alto,
+
+1408
+01:43:08.940 --> 01:43:11.940
+el valor por medio de el ARI más alto,
+
+1409
+01:43:11.940 --> 01:43:14.940
+y la variación que hay entre ellos es más compante.
+
+1410
+01:43:14.940 --> 01:43:19.940
+Lo cual nos ayuda a identificar que valor de K es igual,
+
+1411
+01:43:19.940 --> 01:43:21.940
+es una buena medición.
+
+1412
+01:43:21.940 --> 01:43:22.940
+Y en ese caso,
+
+1413
+01:43:22.940 --> 01:43:23.940
+que estamos usando ARI,
+
+1414
+01:43:23.940 --> 01:43:26.940
+no comparándonos con los datos que ya conocíamos antes,
+
+1415
+01:43:26.940 --> 01:43:29.940
+sino que le estamos probando contra ejecución,
+
+1416
+01:43:29.940 --> 01:43:32.940
+es diferentes de mismo algoritmo.
+
+1417
+01:43:32.940 --> 01:43:34.940
+Y esto para que nos sirve,
+
+1418
+01:43:34.940 --> 01:43:36.940
+para validar que K es un buen valor,
+
+1419
+01:43:36.940 --> 01:43:39.940
+los paranos usamos son buenos parámetros,
+
+1420
+01:43:39.940 --> 01:43:42.940
+y esto de acuerdo,
+
+1421
+01:43:42.940 --> 01:43:44.940
+no significa que sea la verdad absoluta,
+
+1422
+01:43:44.940 --> 01:43:47.940
+pero con las limitaciones del algoritmo y con las sorpidades del algoritmo,
+
+1423
+01:43:47.940 --> 01:43:48.940
+significa que se estable,
+
+1424
+01:43:48.940 --> 01:43:50.940
+lo que estamos viviendo es que el algoritmo es estable,
+
+1425
+01:43:50.940 --> 01:43:53.940
+no significa que sea la verdad absoluta,
+
+1426
+01:43:53.940 --> 01:43:54.940
+pero al menos al algoritmo,
+
+1427
+01:43:54.940 --> 01:43:56.940
+es el comporto de manera estable,
+
+1428
+01:43:56.940 --> 01:43:58.940
+con esos paranos que estamos utilizando.
+
+1429
+01:43:58.940 --> 01:43:59.940
+Y para eso nos sirve,
+
+1430
+01:43:59.940 --> 01:44:01.940
+esto por eso es la medida de estabilidad.
+
+1431
+01:44:01.940 --> 01:44:04.940
+Remosdreamos y probamos con varios datos diferentes
+
+1432
+01:44:04.940 --> 01:44:07.940
+y vemos que tenemos ese equilibrio.
+
+1433
+01:44:07.940 --> 01:44:12.090
+Es básicamente aquí,
+
+1434
+01:44:12.090 --> 01:44:13.090
+el tamaño de la cajita,
+
+1435
+01:44:13.090 --> 01:44:14.090
+lo que nos indica,
+
+1436
+01:44:14.090 --> 01:44:15.090
+es bueno, tenemos el valor máximo,
+
+1437
+01:44:15.090 --> 01:44:16.090
+el valor mínimo,
+
+1438
+01:44:16.090 --> 01:44:18.090
+el color naranja,
+
+1439
+01:44:18.090 --> 01:44:19.090
+hace un equivuco,
+
+1440
+01:44:19.090 --> 01:44:20.090
+es el promedio,
+
+1441
+01:44:20.090 --> 01:44:22.090
+y el tamaño de esta cajita nos dice que tanto,
+
+1442
+01:44:22.090 --> 01:44:23.090
+barrién,
+
+1443
+01:44:23.090 --> 01:44:26.090
+enriqueza hay más de esas gráficas que yo.
+
+1444
+01:44:26.090 --> 01:44:27.090
+Si es algo así, ¿verdad?
+
+1445
+01:44:27.090 --> 01:44:28.090
+Si, si,
+
+1446
+01:44:29.090 --> 01:44:30.090
+que,
+
+1447
+01:44:30.090 --> 01:44:33.680
+muy bien,
+
+1448
+01:44:33.680 --> 01:44:35.680
+eso fue lo que se honita para explicar,
+
+1449
+01:44:35.680 --> 01:44:36.680
+es como era que se hace,
+
+1450
+01:44:36.680 --> 01:44:37.680
+que hacemos este choio,
+
+1451
+01:44:37.680 --> 01:44:39.680
+es básicamente una estación,
+
+1452
+01:44:39.680 --> 01:44:40.680
+sin repetición,
+
+1453
+01:44:40.680 --> 01:44:41.680
+entonces,
+
+1454
+01:44:41.680 --> 01:44:43.680
+aquí la podemos eliminar,
+
+1455
+01:44:43.680 --> 01:44:44.680
+no forma parte,
+
+1456
+01:44:44.680 --> 01:44:45.680
+que no quiere se guarden,
+
+1457
+01:44:45.680 --> 01:44:48.680
+y lo podemos sacar los perfiles entre grupos,
+
+1458
+01:44:48.680 --> 01:44:49.680
+que era la cosa,
+
+1459
+01:44:49.680 --> 01:44:52.680
+donde calculamos un montón de cosas para,
+
+1460
+01:44:52.680 --> 01:44:53.680
+para,
+
+1461
+01:44:53.680 --> 01:44:54.680
+para comentar acerca de YouTube.
+
+1462
+01:44:54.680 --> 01:44:55.680
+Y,
+
+1463
+01:44:55.680 --> 01:44:58.680
+a este me brinqué como no lo corrió otra vez,
+
+1464
+01:44:58.680 --> 01:44:59.680
+creo que te van a corregorlo todos,
+
+1465
+01:44:59.680 --> 01:45:00.680
+de principio.
+
+1466
+01:45:02.680 --> 01:45:32.700
+Y aquí estamos,
+
+1467
+01:45:32.700 --> 01:45:33.700
+graficando,
+
+1468
+01:45:33.700 --> 01:45:34.700
+lo que tenemos,
+
+1469
+01:45:34.700 --> 01:45:35.700
+es la media está andarizada,
+
+1470
+01:45:35.700 --> 01:45:38.700
+para cada una de estas que dice,
+
+1471
+01:45:38.700 --> 01:45:39.700
+a E, al col,
+
+1472
+01:45:39.700 --> 01:45:40.700
+ha sido mático,
+
+1473
+01:45:40.700 --> 01:45:41.700
+ceniza,
+
+1474
+01:45:41.700 --> 01:45:43.700
+al candidato de la ceniza,
+
+1475
+01:45:43.700 --> 01:45:44.700
+magnesio,
+
+1476
+01:45:44.700 --> 01:45:45.700
+total de fenótes,
+
+1477
+01:45:45.700 --> 01:45:46.700
+flabonoides,
+
+1478
+01:45:46.700 --> 01:45:48.700
+fenótes de flabonoides,
+
+1479
+01:45:48.700 --> 01:45:50.700
+probanticianinas,
+
+1480
+01:45:50.700 --> 01:45:52.700
+color intencía de color,
+
+1481
+01:45:52.700 --> 01:45:53.700
+tonalidad,
+
+1482
+01:45:54.700 --> 01:45:56.700
+una cosa de dilutez guán,
+
+1483
+01:45:56.700 --> 01:45:58.700
+que son las,
+
+1484
+01:45:58.700 --> 01:46:00.700
+son las mediciones que nosotros hacemos,
+
+1485
+01:46:00.700 --> 01:46:01.700
+sobre esto,
+
+1486
+01:46:01.700 --> 01:46:03.700
+lo que no está diciendo es,
+
+1487
+01:46:03.700 --> 01:46:06.700
+qué valores tienen con respecto al grupo 0,
+
+1488
+01:46:06.700 --> 01:46:09.700
+con respecto al grupo 1 y con respecto al grupo 2.
+
+1489
+01:46:09.700 --> 01:46:12.660
+Con eso,
+
+1490
+01:46:12.660 --> 01:46:14.660
+los promedios de que ha descaldado una descantidad,
+
+1491
+01:46:14.660 --> 01:46:17.660
+que es una cosa que le puede servir para un experto
+
+1492
+01:46:17.660 --> 01:46:18.660
+y decir,
+
+1493
+01:46:18.660 --> 01:46:19.660
+ah, claro,
+
+1494
+01:46:19.660 --> 01:46:21.660
+Shavelies de la año 27,
+
+1495
+01:46:21.660 --> 01:46:23.660
+libera desdueira,
+
+1496
+01:46:23.660 --> 01:46:24.660
+una cosa.
+
+1497
+01:46:24.660 --> 01:46:25.660
+Y no,
+
+1498
+01:46:25.660 --> 01:46:26.660
+eso,
+
+1499
+01:46:26.660 --> 01:46:27.660
+yo no sé de bien,
+
+1500
+01:46:27.660 --> 01:46:28.660
+pero no es subsistente,
+
+1501
+01:46:28.660 --> 01:46:29.660
+no es subsistente,
+
+1502
+01:46:29.660 --> 01:46:31.660
+que estamos presentando información,
+
+1503
+01:46:31.660 --> 01:46:32.660
+de los grupos,
+
+1504
+01:46:32.660 --> 01:46:33.660
+en este caso,
+
+1505
+01:46:33.660 --> 01:46:34.660
+presentando información,
+
+1506
+01:46:34.660 --> 01:46:36.660
+detallada.
+
+1507
+01:46:39.700 --> 01:46:41.700
+Deci lo que estamos haciendo aquí,
+
+1508
+01:46:41.700 --> 01:46:43.700
+es que tenemos los data frames,
+
+1509
+01:46:43.700 --> 01:46:45.700
+aquí los estandalizados,
+
+1510
+01:46:45.700 --> 01:46:48.700
+lo sabrupamos a través de su promedio,
+
+1511
+01:46:48.700 --> 01:46:51.700
+a paraceta,
+
+1512
+01:46:51.700 --> 01:46:53.700
+cuéles que eran las clases,
+
+1513
+01:46:53.700 --> 01:46:57.700
+y esta básicamente es donde nosotros construimos el perfil.
+
+1514
+01:46:58.700 --> 01:47:00.700
+Pásicamente tenemos con pandas,
+
+1515
+01:47:00.700 --> 01:47:02.700
+el data frame x,
+
+1516
+01:47:02.700 --> 01:47:05.700
+donde las columnas son los rasgos del vino,
+
+1517
+01:47:05.700 --> 01:47:07.700
+los nores del raso del vino,
+
+1518
+01:47:07.700 --> 01:47:08.700
+los labrupamos
+
+1519
+01:47:08.700 --> 01:47:11.700
+en términos de su clase,
+
+1520
+01:47:11.700 --> 01:47:13.700
+y calculamos el promedio y,
+
+1521
+01:47:13.700 --> 01:47:14.700
+a fina,
+
+1522
+01:47:14.700 --> 01:47:19.350
+trastonemos ese valor de set.
+
+1523
+01:47:19.350 --> 01:47:20.350
+Y lo mismo,
+
+1524
+01:47:20.350 --> 01:47:22.350
+hacemos ese perfil de seta,
+
+1525
+01:47:22.350 --> 01:47:26.350
+y aquí hacemos lo mismo,
+
+1526
+01:47:26.350 --> 01:47:29.350
+pero lo hacemos con los datos,
+
+1527
+01:47:29.350 --> 01:47:31.350
+los crudos que nosotros teníamos,
+
+1528
+01:47:31.350 --> 01:47:35.370
+es como los datos que nosotros estragimos,
+
+1529
+01:47:35.370 --> 01:47:40.060
+y tenemos esos con los y guayn data,
+
+1530
+01:47:40.060 --> 01:47:46.110
+las son las sumidades originales que nosotros teníamos,
+
+1531
+01:47:46.110 --> 01:47:47.110
+esos son estandalizados,
+
+1532
+01:47:47.110 --> 01:47:49.110
+esos son accuores de que ponciimos la x,
+
+1533
+01:47:49.110 --> 01:47:51.110
+nos estragimos la x,
+
+1534
+01:47:51.110 --> 01:47:52.110
+estandalizamos los datos,
+
+1535
+01:47:52.110 --> 01:47:57.110
+para que fueran tuventos por medio cero y media 1,
+
+1536
+01:47:57.110 --> 01:47:59.110
+estos son los datos crudos,
+
+1537
+01:47:59.110 --> 01:48:00.110
+sin estandalizar,
+
+1538
+01:48:00.110 --> 01:48:03.110
+entonces tenemos el perfil de seta y el perfil baseco,
+
+1539
+01:48:03.110 --> 01:48:06.110
+y aquí lo que estamos haciendo es que,
+
+1540
+01:48:06.110 --> 01:48:12.420
+estamos graficando los perfiles,
+
+1541
+01:48:12.420 --> 01:48:13.420
+los perfiles de seta,
+
+1542
+01:48:13.420 --> 01:48:15.420
+somos que nosotros encontramos,
+
+1543
+01:48:15.420 --> 01:48:18.420
+y todo lo demás,
+
+1544
+01:48:18.420 --> 01:48:19.420
+crocs son detalles,
+
+1545
+01:48:19.420 --> 01:48:23.420
+para ir poniendo los valores que nosotros teníamos aquí.
+
+1546
+01:48:23.420 --> 01:48:31.280
+¿Qué hace la cosa que lo revés en ustedes con cuidado?
+
+1547
+01:48:31.280 --> 01:48:42.820
+Y, por último,
+
+1548
+01:48:42.820 --> 01:48:44.820
+ya que tenemos esto,
+
+1549
+01:48:44.820 --> 01:48:50.270
+podemos decir,
+
+1550
+01:48:50.270 --> 01:48:52.270
+usar algo de...
+
+1551
+01:48:52.270 --> 01:48:55.270
+algo de clacificación,
+
+1552
+01:48:55.270 --> 01:48:57.270
+y esto básicamente,
+
+1553
+01:48:57.270 --> 01:49:00.270
+el vinos cuyo grupo reproduce cada árbol,
+
+1554
+01:49:00.270 --> 01:49:04.270
+podemos decir que el cultivar cero corresponde a 59,
+
+1555
+01:49:04.270 --> 01:49:06.270
+que están asociados al grupo 2,
+
+1556
+01:49:06.270 --> 01:49:09.270
+que es básicamente comparar los datos que conocemos
+
+1557
+01:49:09.270 --> 01:49:12.270
+contra los datos que tenemos,
+
+1558
+01:49:12.270 --> 01:49:15.270
+y nos da este tipo de gráfica.
+
+1559
+01:49:15.270 --> 01:49:18.270
+No, que es como una materia de construcción básicamente.
+
+1560
+01:49:19.270 --> 01:49:20.270
+Parece.
+
+1561
+01:49:20.270 --> 01:49:21.270
+En el grupo 0,
+
+1562
+01:49:21.270 --> 01:49:23.270
+en el grupo 2,
+
+1563
+01:49:25.270 --> 01:49:26.270
+tenemos 59,
+
+1564
+01:49:26.270 --> 01:49:28.270
+que fueron pacificados por mi primero,
+
+1565
+01:49:28.270 --> 01:49:32.270
+y a segundo es 65, el tercer es 88.
+
+1566
+01:49:32.270 --> 01:49:33.270
+Y en el grupo 1,
+
+1567
+01:49:33.270 --> 01:49:34.270
+hay tres que fueron...
+
+1568
+01:49:34.270 --> 01:49:36.270
+tres de el grupo 1 que fueron pacificados en el 1,
+
+1569
+01:49:36.270 --> 01:49:40.270
+y tres del grupo 1 que fueron pacificados en el 2,
+
+1570
+01:49:40.270 --> 01:49:41.270
+y así,
+
+1571
+01:49:41.270 --> 01:49:42.270
+en el grupo 1,
+
+1572
+01:49:42.270 --> 01:49:43.270
+hay tres que fueron...
+
+1573
+01:49:43.270 --> 01:49:44.270
+que el grupo 1,
+
+1574
+01:49:44.270 --> 01:49:45.270
+tres,
+
+1575
+01:49:45.270 --> 01:49:49.540
+y básicamente ahí,
+
+1576
+01:49:49.540 --> 01:49:50.540
+y básicamente,
+
+1577
+01:49:50.540 --> 01:49:51.540
+ese es todo.
+
+1578
+01:49:51.540 --> 01:49:52.540
+Y a partir de ahí,
+
+1579
+01:49:52.540 --> 01:49:55.540
+podemos definir conclusiones.
+
+1580
+01:49:55.540 --> 01:49:57.540
+Encontramos que la silueta...
+
+1581
+01:49:57.540 --> 01:49:58.540
+si el método silueta,
+
+1582
+01:49:58.540 --> 01:49:59.540
+tienes bols de ín,
+
+1583
+01:49:59.540 --> 01:50:00.540
+y calizgar a base,
+
+1584
+01:50:00.540 --> 01:50:01.540
+y la estabilidad que os sieden
+
+1585
+01:50:01.540 --> 01:50:03.540
+y que cae igual a tres,
+
+1586
+01:50:03.540 --> 01:50:04.540
+un solo ínice,
+
+1587
+01:50:04.540 --> 01:50:05.540
+pueden añadear,
+
+1588
+01:50:05.540 --> 01:50:06.540
+de ahí el bols de ín...
+
+1589
+01:50:06.540 --> 01:50:08.540
+encontramos que eran medio inútil,
+
+1590
+01:50:08.540 --> 01:50:10.540
+hay que admirar los tamaños de las clases,
+
+1591
+01:50:10.540 --> 01:50:12.540
+que sean los menos similares,
+
+1592
+01:50:12.540 --> 01:50:14.540
+las estabilidad,
+
+1593
+01:50:14.540 --> 01:50:16.540
+y que cae igual a tres,
+
+1594
+01:50:16.540 --> 01:50:17.540
+el perfil externalizado
+
+1595
+01:50:17.540 --> 01:50:19.540
+y el árbol con un nivel de describir
+
+1596
+01:50:19.540 --> 01:50:21.540
+los grupos de términos químicos,
+
+1597
+01:50:21.540 --> 01:50:23.540
+y los grupos coinciden
+
+1598
+01:50:23.540 --> 01:50:24.540
+casi por completo con los cultivales.
+
+1599
+01:50:24.540 --> 01:50:26.540
+Hay un área de punto 90,
+
+1600
+01:50:26.540 --> 01:50:27.540
+aunque nunca se usan.
+
+1601
+01:50:27.540 --> 01:50:30.390
+Y ya,
+
+1602
+01:50:30.390 --> 01:50:31.390
+entonces, básicamente,
+
+1603
+01:50:31.390 --> 01:50:33.390
+este ejemplito que tenemos aquí,
+
+1604
+01:50:33.390 --> 01:50:35.390
+es un ejemplito de laboratorio,
+
+1605
+01:50:35.390 --> 01:50:37.390
+lo que ustedes tendrían...
+
+1606
+01:50:37.390 --> 01:50:38.390
+vean, le han continuado
+
+1607
+01:50:38.390 --> 01:50:40.390
+las instrucciones del mini proyecto,
+
+1608
+01:50:40.390 --> 01:50:43.390
+pero básicamente lo que hicimos aquí en este notebook,
+
+1609
+01:50:43.390 --> 01:50:44.390
+y también seco los notebooks anterior,
+
+1610
+01:50:44.390 --> 01:50:45.390
+si quieren,
+
+1611
+01:50:45.390 --> 01:50:46.390
+pues básicamente la estructura
+
+1612
+01:50:46.390 --> 01:50:48.390
+de la semana de los tres que entregar
+
+1613
+01:50:48.390 --> 01:50:49.390
+en el centro de una semana,
+
+1614
+01:50:49.390 --> 01:50:53.950
+es más que cuestión datos diferentes.
+
+1615
+01:50:53.950 --> 01:50:54.950
+Y,
+
+1616
+01:50:54.950 --> 01:50:56.950
+las partes de los Estados diferentes,
+
+1617
+01:50:56.950 --> 01:50:57.950
+también no me interesa tanto
+
+1618
+01:50:57.950 --> 01:50:58.950
+que hayan en programado,
+
+1619
+01:50:58.950 --> 01:51:00.950
+que lo hagan todos exactamente,
+
+1620
+01:51:00.950 --> 01:51:02.950
+que me están cosas nuevas,
+
+1621
+01:51:02.950 --> 01:51:03.950
+también lo que me interesa que estará
+
+1622
+01:51:03.950 --> 01:51:04.950
+a tener sacar resultados,
+
+1623
+01:51:04.950 --> 01:51:05.950
+y que estará bien detectado,
+
+1624
+01:51:05.950 --> 01:51:07.950
+esos resultados.
+
+1625
+01:51:07.950 --> 01:51:20.610
+¿Alguna duda, ahorita?
+
+1626
+01:51:20.610 --> 01:51:22.610
+¿Alguna duda, cuando hagamos
+
+1627
+01:51:22.610 --> 01:51:24.610
+la programación van a salir?
+
+1628
+01:51:24.610 --> 01:51:25.610
+Eso es un muy buen punto
+
+1629
+01:51:25.610 --> 01:51:28.610
+del que acabas de salir ahorita.
+
+1630
+01:51:28.610 --> 01:51:30.610
+Yo voy a responder dudas
+
+1631
+01:51:30.610 --> 01:51:32.610
+y, piel, me han arremantado a Rodrigo
+
+1632
+01:51:32.610 --> 01:51:33.610
+que no había visto.
+
+1633
+01:51:33.610 --> 01:51:35.610
+Puede responder dudas acerca de esto
+
+1634
+01:51:35.610 --> 01:51:37.610
+y del proyecto que si se atoran en algo,
+
+1635
+01:51:37.610 --> 01:51:39.610
+pero el último día que respondo dudas
+
+1636
+01:51:39.610 --> 01:51:41.610
+va a ser el martes.
+
+1637
+01:51:41.610 --> 01:51:44.610
+El un día antes de la entrega
+
+1638
+01:51:44.610 --> 01:51:46.610
+no resuelvo dudas,
+
+1639
+01:51:46.610 --> 01:51:48.610
+porque siempre llegan a ser último día
+
+1640
+01:51:48.610 --> 01:51:50.610
+al momento para sacar.
+
+1641
+01:51:50.610 --> 01:51:53.610
+Entonces, yo les puedo...
+
+1642
+01:51:53.610 --> 01:51:56.610
+si me escriben, les puedo...
+
+1643
+01:51:56.610 --> 01:51:58.610
+una duda y se les puedo contestar por correo.
+
+1644
+01:51:58.610 --> 01:52:01.610
+Si quieren con exigieren que hagamos
+
+1645
+01:52:01.610 --> 01:52:03.610
+una cita para que nos conectemos,
+
+1646
+01:52:03.610 --> 01:52:07.610
+podemos hacerla o al final de la sesión de mañana
+
+1647
+01:52:07.610 --> 01:52:09.610
+o del lunes o del martes,
+
+1648
+01:52:09.610 --> 01:52:11.610
+alguien quiere quedarse a ser preguntas,
+
+1649
+01:52:11.610 --> 01:52:14.610
+lo podríamos hacer por un dejarme de ahora para eso.
+
+1650
+01:52:14.610 --> 01:52:17.610
+Sólo un requisito pido para las preguntas.
+
+1651
+01:52:17.610 --> 01:52:19.610
+Ya sé que las hagamos después de la sesión
+
+1652
+01:52:19.610 --> 01:52:23.610
+o por escrito.
+
+1653
+01:52:23.610 --> 01:52:26.610
+Es que las preguntas sean concretas.
+
+1654
+01:52:26.610 --> 01:52:28.610
+No sé, vale que me digan.
+
+1655
+01:52:28.610 --> 01:52:29.610
+Es que no entiendo que está...
+
+1656
+01:52:29.610 --> 01:52:31.610
+No entiendo esto.
+
+1657
+01:52:31.610 --> 01:52:33.610
+O sea, no entiendo que es...
+
+1658
+01:52:33.610 --> 01:52:35.610
+¿Qué significa este método?
+
+1659
+01:52:35.610 --> 01:52:36.610
+Lo que quiero que me digan es,
+
+1660
+01:52:36.610 --> 01:52:38.610
+en este caso en particular,
+
+1661
+01:52:38.610 --> 01:52:39.610
+hice esto,
+
+1662
+01:52:39.610 --> 01:52:40.610
+tiene que haber hecho algo,
+
+1663
+01:52:40.610 --> 01:52:42.610
+y no me están en resultado que yo espero
+
+1664
+01:52:42.610 --> 01:52:43.610
+o de esa interpretación,
+
+1665
+01:52:43.610 --> 01:52:45.610
+el válido no válida,
+
+1666
+01:52:45.610 --> 01:52:48.610
+no vale hacer preguntas en abstracto a la aire.
+
+1667
+01:52:48.610 --> 01:52:51.610
+Tiene que estar las preguntas sobre el troc que hayan hecho
+
+1668
+01:52:51.610 --> 01:52:53.610
+con su trabajo.
+
+1669
+01:52:53.610 --> 01:52:55.610
+Estas detalles, hagan su programa,
+
+1670
+01:52:55.610 --> 01:52:57.610
+equivó que ense, a todo ense,
+
+1671
+01:52:57.610 --> 01:52:59.610
+y yo les puedo ayudar con eso.
+
+1672
+01:52:59.610 --> 01:53:02.610
+Pero no vale hacer preguntas teóricas antes de intentar el troc.
+
+1673
+01:53:02.610 --> 01:53:04.610
+Tiene que ser preguntas bien concretas
+
+1674
+01:53:04.610 --> 01:53:06.610
+en base a cosas que hayan hecho.
+
+1675
+01:53:06.610 --> 01:53:08.610
+Esas preguntas las les pondo.
+
+1676
+01:53:08.610 --> 01:53:10.610
+Las demás, preguntas más generales,
+
+1677
+01:53:10.610 --> 01:53:12.610
+quizás les pueda decir,
+
+1678
+01:53:12.610 --> 01:53:14.610
+revisa tal parte, revisa tal documento,
+
+1679
+01:53:14.610 --> 01:53:16.610
+pero no le voy a dedicar mucho.
+
+1680
+01:53:16.610 --> 01:53:18.610
+No voy a explicar todo otra vez.
+
+1681
+01:53:18.610 --> 01:53:19.610
+Tenemos las grabaciones,
+
+1682
+01:53:19.610 --> 01:53:21.610
+y si no salieron a dudas en las grabaciones,
+
+1683
+01:53:21.610 --> 01:53:22.610
+no hay que estar ahí.
+
+1684
+01:53:22.610 --> 01:53:24.610
+Bien, Rodrigo, ¿qué pasó?
+
+1685
+01:53:24.610 --> 01:53:27.610
+Una pregunta que creo que es obligada.
+
+1686
+01:53:27.610 --> 01:53:30.610
+¿Cuál es el criterio en esta materia
+
+1687
+01:53:30.610 --> 01:53:33.610
+para entrega de proyectos y tareas
+
+1688
+01:53:33.610 --> 01:53:36.610
+sobre la Asistencia con Intelisis Artificial?
+
+1689
+01:53:36.610 --> 01:53:41.610
+¿Se espera? ¿Se permiten? ¿Se permite? ¿Qué tanto?
+
+1690
+01:53:41.610 --> 01:53:43.610
+No entendí tu pregunta.
+
+1691
+01:53:43.610 --> 01:53:46.610
+¿El uso de algún asistencia para apoyarnos
+
+1692
+01:53:46.610 --> 01:53:48.610
+en la sesión de la tarea?
+
+1693
+01:53:49.610 --> 01:53:51.610
+Se es muy buena pregunta.
+
+1694
+01:53:51.610 --> 01:53:54.610
+De los que nos inteligen,
+
+1695
+01:53:54.610 --> 01:53:56.610
+son modelos grandes del lenguaje.
+
+1696
+01:53:56.610 --> 01:53:57.610
+Te refieres.
+
+1697
+01:53:57.610 --> 01:54:00.610
+Pero bueno, la gente le dice,
+
+1698
+01:54:00.610 --> 01:54:02.610
+pero es uno de los grandes del lenguaje.
+
+1699
+01:54:02.610 --> 01:54:04.610
+Puede usarlos,
+
+1700
+01:54:04.610 --> 01:54:07.610
+o sea, no voy a estar maldito lo que no lo hagan,
+
+1701
+01:54:07.610 --> 01:54:10.610
+pero sólo hay una cosa muy curiosa.
+
+1702
+01:54:10.610 --> 01:54:13.610
+Yo no tengo problema con que la gente utilices herramientas,
+
+1703
+01:54:13.610 --> 01:54:16.610
+pero les voy a decir dos cosas.
+
+1704
+01:54:17.610 --> 01:54:19.610
+Yo lo uso.
+
+1705
+01:54:19.610 --> 01:54:21.610
+Me ayuda a hacer las maminas de este curso.
+
+1706
+01:54:21.610 --> 01:54:25.610
+Pero hay una cosa importante que deben considerar ustedes.
+
+1707
+01:54:25.610 --> 01:54:28.610
+Esas herramientas son muy útiles cuando ya sabes del tema.
+
+1708
+01:54:28.610 --> 01:54:31.610
+Cuando no sabes del tema,
+
+1709
+01:54:31.610 --> 01:54:34.610
+te pueden llevar a lugares recónditos y oscuros
+
+1710
+01:54:34.610 --> 01:54:36.610
+de los que te va a costar, te va a costar.
+
+1711
+01:54:36.610 --> 01:54:39.610
+Entonces, usenlas.
+
+1712
+01:54:39.610 --> 01:54:42.610
+Si las van a usar, diga, me quiera asosar.
+
+1713
+01:54:42.610 --> 01:54:44.610
+Y tengan mucho cuidado.
+
+1714
+01:54:44.610 --> 01:54:49.610
+A mí se me hace más fácil y se me hace para que prendan
+
+1715
+01:54:49.610 --> 01:54:51.610
+y para que dan cosas.
+
+1716
+01:54:51.610 --> 01:54:56.610
+Si no experimentan a mano las herramientas,
+
+1717
+01:54:56.610 --> 01:54:59.610
+les va a costar trabajo entender cosas.
+
+1718
+01:54:59.610 --> 01:55:02.610
+Entonces, si pueden usarlas, pueden hacer eso.
+
+1719
+01:55:02.610 --> 01:55:04.610
+Por ejemplo, para hacer esa tarea,
+
+1720
+01:55:04.610 --> 01:55:07.610
+lo más fácil de sacar a la notebook que ya está hecho.
+
+1721
+01:55:07.610 --> 01:55:09.610
+Si tienen la duda de qué está pasando,
+
+1722
+01:55:09.610 --> 01:55:10.610
+bueno, por ejemplo,
+
+1723
+01:55:10.610 --> 01:55:12.610
+yo no sé qué hace este, por ejemplo,
+
+1724
+01:55:12.610 --> 01:55:15.610
+esta cosa que estamos aquí que se llama Silhouette Score.
+
+1725
+01:55:15.610 --> 01:55:20.610
+Entonces, te voy a preguntarle a su modelo grande del lenguaje
+
+1726
+01:55:20.610 --> 01:55:23.610
+y ese clodo en el OpenCV.
+
+1727
+01:55:23.610 --> 01:55:24.610
+Open.
+
+1728
+01:55:24.610 --> 01:55:25.610
+Open.
+
+1729
+01:55:25.610 --> 01:55:26.610
+Open.
+
+1730
+01:55:26.610 --> 01:55:27.610
+Open.
+
+1731
+01:55:27.610 --> 01:55:28.610
+OpenCV.
+
+1732
+01:55:28.610 --> 01:55:29.610
+OpenCV.
+
+1733
+01:55:29.610 --> 01:55:30.610
+OpenCV.
+
+1734
+01:55:30.610 --> 01:55:31.610
+OpenCV.
+
+1735
+01:55:31.610 --> 01:55:32.610
+OpenCV.
+
+1736
+01:55:32.610 --> 01:55:33.610
+OpenCV.
+
+1737
+01:55:33.610 --> 01:55:34.610
+OpenCV.
+
+1738
+01:55:34.610 --> 01:55:35.610
+OpenCV.
+
+1739
+01:55:35.610 --> 01:55:36.610
+OpenCV.
+
+1740
+01:55:36.610 --> 01:55:37.610
+OpenCV.
+
+1741
+01:55:37.610 --> 01:55:38.610
+OpenCV.
+
+1742
+01:55:38.610 --> 01:55:39.610
+OpenCV.
+
+1743
+01:55:39.610 --> 01:55:40.610
+OpenCV.
+
+1744
+01:55:40.610 --> 01:55:41.610
+OpenCV.
+
+1745
+01:55:41.610 --> 01:55:42.610
+Hola.
+
+1746
+01:55:42.610 --> 01:55:43.610
+Qué yapmış fue esto?
+
+1747
+01:55:43.610 --> 01:55:51.940
+¿Qué se dice Ray?
+
+1748
+01:55:51.940 --> 01:55:55.320
+¿Qué hace con esa camp What?
+
+1749
+01:55:55.320 --> 01:55:56.280
+¿C póngen?.
+
+1750
+01:55:56.280 --> 01:55:57.480
+Cócentera que dice
+
+1751
+01:55:57.480 --> 01:55:58.320
+¿Qué palabra es para nosotros?
+
+1752
+01:55:58.320 --> 01:56:01.320
+¿Cómo sabe cácticamente no?
+
+1753
+01:56:01.320 --> 01:56:04.320
+¿Qué hiciste eso?
+
+1754
+01:56:04.320 --> 01:56:06.320
+¿Qué se dice?
+
+1755
+01:56:06.320 --> 01:56:07.320
+Sí.
+
+1756
+01:56:07.320 --> 01:56:09.320
+¿Cómo sabe cíntenas encontrar?
+
+1757
+01:56:09.320 --> 01:56:10.320
+¿Qué puedes hacer aquí?
+
+1758
+01:56:10.320 --> 01:56:11.160
+Ojalá checked.
+
+1759
+01:56:11.160 --> 01:56:12.320
+¿Qué se lo dice?
+
+1760
+01:56:12.320 --> 01:56:13.320
+¿Qué te es?
+
+1761
+01:56:13.320 --> 01:56:14.160
+Yo loEXI NOM benim.
+
+1762
+01:56:14.160 --> 01:56:16.320
+¿Cómo va a lograr varias columnar,
+
+1763
+01:56:16.320 --> 01:56:17.320
+¿Qué está prejudiced?
+
+1764
+01:56:17.320 --> 01:56:24.680
+lo aprenden. Una cosa muy importante cuando estamos aprendiendo una un tema y eso es una
+
+1765
+01:56:24.680 --> 01:56:28.680
+pesa muy curiosa, una pesa un grupo de esas un curso de más y menos inteligencial artificial,
+
+1766
+01:56:28.680 --> 01:56:33.800
+donde las herramientas de inteligencial artificial no son útiles y son útiles, son valiosas
+
+1767
+01:56:33.800 --> 01:56:44.440
+cuando ya dominamos un tema, pero cuando no dominamos un tema lo mejor es hacerlo desde abajo,
+
+1768
+01:56:44.440 --> 01:56:51.760
+por mi entonces practicas, les y ese tiempo que le vas a dedicar a leer esto te va a dejar
+
+1769
+01:56:51.760 --> 01:56:56.200
+algo atrás, que si haces te olvidan los parámetros, pero te va a dejar que ese calder por ejemplo
+
+1770
+01:56:56.200 --> 01:57:00.960
+es una verdad que es muy bien armada porque todos los métodos tienen la misma interfaz y que
+
+1771
+01:57:00.960 --> 01:57:06.680
+funciona muy bien, aprende su montón de costes, entonces si se vale no pueden utilizar,
+
+1772
+01:57:06.680 --> 01:57:15.920
+díganme, díganme como se llama que lo usaron y como lo usaron, si lo van a usar, me pongan una
+
+1773
+01:57:15.920 --> 01:57:23.240
+nota y utilizamos tal modelo de lenguaje para asistirnos en la buscar el valor a fía o en la
+
+1774
+01:57:23.240 --> 01:57:28.400
+busca de estos métodos o para esto, también gustaría que la análisis de los datos no le
+
+1775
+01:57:28.400 --> 01:57:33.720
+pregunten en chat sepete, que crece a que te te como como como ves, que debiera poner aquí,
+
+1776
+01:57:33.720 --> 01:57:41.840
+no lo usen para eso, yo de manera aleatoria voy a realizar los tons de ama, puede realizar algunas
+
+1777
+01:57:41.840 --> 01:57:50.160
+cosas y si hay algunas cosas que a mí me parezca que sean, como se dice, que sean, no sé, que me
+
+1778
+01:57:50.160 --> 01:57:55.520
+de duda de qué tanto realmente aprendieron con respecto a eso, yo me voy a coincidir con la
+
+1779
+01:57:55.520 --> 01:58:01.600
+libertad de decir haber funerito llamar a algunas de ustedes y preguntarles algo en particular
+
+1780
+01:58:01.600 --> 01:58:07.080
+de cómo hicieron eso, entonces las herramientas de ella sepete no utilizar pero yo espero que
+
+1781
+01:58:07.080 --> 01:58:13.160
+ustedes entiendan que fue lo que hicieran, entonces si en alguna tarea que yo evalúo no me
+
+1782
+01:58:13.160 --> 01:58:19.360
+cuenta, que no entendieron, de alguna manera yo a las arriesas y decir lo que alguna cosa me parezca
+
+1783
+01:58:19.360 --> 01:58:25.640
+un poco rara o fuera de lugar, que esas yo les pregunte, oye, explícame porque hiciste esto o
+
+1784
+01:58:25.640 --> 01:58:33.040
+otro y pues es súper terminar que me convence que si aprendieron el tema, puede decirme pues esto es
+
+1785
+01:58:33.040 --> 01:58:40.720
+trabajo no refleja lo que aprendió y entonces merece una calificación menos, esa es la idea general,
+
+1786
+01:58:40.720 --> 01:58:46.440
+entonces se vale todo, yo no voy a estar pigeranos y lo usando, pero la idea está en que te atendrá
+
+1787
+01:58:46.440 --> 01:58:54.600
+a ser lo más a ustedes, se aprende más y eventualmente, para que suidan una maestría si no van a
+
+1788
+01:58:54.600 --> 01:59:00.040
+aprender, entonces muchas veces utilí, y esa es el equivocarse utilizando chaz, pt, yo tengo una
+
+1789
+01:59:00.040 --> 01:59:05.440
+estudiante de liceniatura con el que estudiamos, me hizo un proyecto final y el programa se
+
+1790
+01:59:05.440 --> 01:59:11.560
+exequivocó el escribir una fórmula en un programa, su problema no funcionaba por eso, pero el jamás
+
+1791
+01:59:11.560 --> 01:59:16.320
+hubo la rogada al ser de pensar que su código estaba mal y que si era un tipo en su código y jamás
+
+1792
+01:59:16.320 --> 01:59:21.080
+lo remiso, le pidió ayuda a chaz, pt y chaz, pt le dijo a, pasas que tienes muy resas,
+
+1793
+01:59:21.080 --> 01:59:29.000
+ya no vi dos otros datos, tiene meting método para avisar los datos y ese no es problema, y cuando
+
+1794
+01:59:29.000 --> 01:59:34.520
+realiza su código, lo ahora me digo es que esa fórmula está mal, tienes aquí te pasé la fórmula
+
+1795
+01:59:34.520 --> 01:59:40.920
+para hacer esa transformación del dinero de sistema, entonces es un caos, es un de esas tres,
+
+1796
+01:59:40.920 --> 01:59:45.800
+porque no entendía que era lo que estaba pasando mal, era que no era capaz de los datos,
+
+1797
+01:59:45.800 --> 01:59:51.240
+o de la mesa su código y simplemente por cortar pasos, luego uno no aprende o hace cosas mal,
+
+1798
+01:59:51.240 --> 01:59:56.880
+es mejor tapir, sorpresarse uno solo porque aprende uno más, que te ofrezarse con chaz, pt,
+
+1799
+01:59:56.880 --> 01:59:59.080
+porque cuando les grapizo en una conchaza que pt,
+
+1800
+02:00:00.000 --> 02:00:04.840
+no me he dado nada, mi chágtet de instares, entonces son los recomendaciones, ¿no?
+
+1801
+02:00:04.840 --> 02:00:10.720
+Si pueden utilizarlo, si lo usan, yo no tengo ningún problema, yo también lo uso, pero nada más,
+
+1802
+02:00:10.720 --> 02:00:17.480
+yo recomiendo que me digan, ¿cómo se dice? Que me digan los isletal modelo para tal cosa y me
+
+1803
+02:00:17.480 --> 02:00:22.160
+asistió de esta manera, ser muy útil se lo pusiera, estará parecente todo, muy bien,
+
+1804
+02:00:22.160 --> 02:00:27.220
+Iván.
+
+1805
+02:00:27.220 --> 02:00:32.700
+Que tal cosa, bueno, si es una pregunta rápida, ¿anas son dos preguntas basados en lo último de
+
+1806
+02:00:32.700 --> 02:00:41.100
+comentó de las rouletas rusas para seleccionar a los candidatos a ser evaluados?
+
+1807
+02:00:41.100 --> 02:00:49.220
+Y la otra, y la otra, y la otra es sobre la entrega del vídeo será que lo pueda compartir,
+
+1808
+02:00:50.220 --> 02:00:56.340
+tan pronto como les ha posible si es posible mañana, porque lo pregunto, porque no te que la clase
+
+1809
+02:00:56.340 --> 02:01:05.500
+de hoy dio todos los tips para que la entrega contempla todos los las cuestiones que están en el
+
+1810
+02:01:05.500 --> 02:01:13.260
+microproyecto, sobre todo las de los métodos y me imagino que la parte que va a evaluar es lo que
+
+1811
+02:01:13.260 --> 02:01:21.900
+no te de la clase de hoy, entonces si me parecería como que bastante facilitar, no tenerlo lo más
+
+1812
+02:01:21.900 --> 02:01:29.220
+franto posible. Sí, no te preocupes, yo lo comparto mañana. Ay no le pique grabar, a verdad
+
+1813
+02:01:29.220 --> 02:01:35.740
+a la creyarnas y le pique la mañana de las comparto primero. Gracias, Robert. Y la otra
+
+1814
+02:01:35.740 --> 02:01:44.140
+pregunta es ¿chispas habrá manera de saber quién va a quede? Bueno, más bien, voy a cambiar
+
+1815
+02:01:44.140 --> 02:01:49.460
+la pregunta, yo estoy haciendo controles de lectura, entonces hay manera de ganar punto
+
+1816
+02:01:51.400 --> 02:01:59.990
+de ganar, perdón, se va a coger tu micrófono. ¿Qué pasó? Sí, le he comentado, estoy haciendo
+
+1817
+02:01:59.990 --> 02:02:06.110
+controles de lectura, hay manera de ganar puntos con eso, estoy haciendo cuanto la solución,
+
+1818
+02:02:06.110 --> 02:02:12.590
+mi propia solución, algoritmo creado, mi entendimiento de lo que es camedias, mi entendimiento de lo que es
+
+1819
+02:02:12.590 --> 02:02:19.910
+camedias con gaucianas, etcétera, etcétera. Eso lo podemos discutir, eso lo podemos discutir después,
+
+1820
+02:02:19.910 --> 02:02:26.990
+yo esperaría que todos los vayan bien desde principio, pero si hubiera una forma de rescarte o de
+
+1821
+02:02:26.990 --> 02:02:32.750
+algo sería a través de un examen podríamos tener extra para ganar puntos, es frecicienten que les
+
+1822
+02:02:32.750 --> 02:02:38.070
+va mal al final, pero eso sería hasta el final del curso, ¿no? Es otra cosa, porque lo
+
+1823
+02:02:38.070 --> 02:02:44.870
+pregunto a esta saltura, porque todo esto es una cuestión de tiempo, entonces el tiempo es el
+
+1824
+02:02:44.870 --> 02:02:50.790
+recurso, no renovable, más valioso que tenemos y si tenemos la fortuna de aprovecharlo desde ahora,
+
+1825
+02:02:50.790 --> 02:02:57.870
+yo creo que es más fructípero, sobre todo si el punto es evaluar en la aprendizaje, es lo que yo,
+
+1826
+02:02:57.870 --> 02:03:04.070
+al menos, me ha dado... Sí es verdad, pero normalmente para aprovechar mejor el tiempo, trata de ser,
+
+1827
+02:03:04.070 --> 02:03:08.270
+tratan de hacer sus prácticas muy bien y que les salgan muy bien, aprovechen las tiempos de
+
+1828
+02:03:08.270 --> 02:03:13.190
+su manera. Otra cosa importante que les quería comentar, antes de mi ya terminó suerte con Ivan,
+
+1829
+02:03:13.190 --> 02:03:22.950
+con Emilio, debe de alguna cosa antes que me les había comentado y es que el tercer
+
+1830
+02:03:22.950 --> 02:03:28.390
+module se los cuenta el principio si no se lo va a lo comentar, el tercer evaluación iba a ser
+
+1831
+02:03:28.390 --> 02:03:32.590
+una práctica como esta, pero en verdad es la práctica que va a ser una bien una cosa como más
+
+1832
+02:03:32.590 --> 02:03:39.350
+integradora como un tipo de examen general, porque no nos va a dar tiempo de evaluar, porque como
+
+1833
+02:03:39.350 --> 02:03:44.750
+vienen las vacaciones, voy a contar menos tiempo para costarse entreguen y para que yo evalube,
+
+1834
+02:03:44.750 --> 02:03:50.390
+entonces va a ser el derecho, el tercer, el tercer conoce a más, el evaluación del tercer
+
+1835
+02:03:50.390 --> 02:03:55.030
+module no va a ser un mini proyecto, sino que va a ser más comunexamente conocimientos del
+
+1836
+02:03:55.030 --> 02:04:00.990
+module particular. Esa es una oposivamente ori conducción múltiples, nada más complicado. Bien,
+
+1837
+02:04:00.990 --> 02:04:08.910
+Emiliano. Sí, profe buenas noches. En la clase de aprendizaje
+
+1838
+02:04:08.910 --> 02:04:15.910
+supervisado una parte, una, la que mencionaba el profe, una parte fundamental era la idea
+
+1839
+02:04:15.910 --> 02:04:24.510
+de esta de entrenamiento y prueba y validarlo y la idea de validaciones y todas las técnicas que existían
+
+1840
+02:04:24.510 --> 02:04:34.270
+de de validación y pues prácticamente era pues no forzoso pero sí era digamos muy riguroso
+
+1841
+02:04:35.270 --> 02:04:40.870
+usar la validación tanto como tener un buen modelo, pues para ver el desempeño.
+
+1842
+02:04:40.870 --> 02:04:49.420
+En estas fringas que nos habló ahora, yo tengo un caso práctico aquí, digamos que en la
+
+1843
+02:04:49.420 --> 02:04:53.700
+chamba y si más es muy complicado al menos usar las basadas en distancias,
+
+1844
+02:04:55.700 --> 02:05:05.060
+te puede usar algunas, puedes saltarme otras, puedo mejorar alguna manera la distancia,
+
+1845
+02:05:05.060 --> 02:05:09.380
+no sé el opinión, tiene un respecto. Es que no te puedo contestar porque no que uno es que el
+
+1846
+02:05:09.380 --> 02:05:15.020
+problema que tienes, entonces tendría que sentarme a revisar el el problema contigo.
+
+1847
+02:05:15.020 --> 02:05:24.980
+Y sencillamente es este tengo demasiadas demasiadas columnas numéricas que son importantes y alrededor
+
+1848
+02:05:24.980 --> 02:05:31.940
+de este, pues no sé como más de escenas de miles de grupos que quiero hacer. No, no, no,
+
+1849
+02:05:31.940 --> 02:05:36.300
+no sé nada de miles de grupos, escenas de miles de observaciones que tengo. Lo podemos
+
+1850
+02:05:36.300 --> 02:05:39.500
+practicar ahorita pero... Pero sencillamente lo que quería que me...
+
+1851
+02:05:39.500 --> 02:05:44.900
+Lo de la temática de eso, así que es una excrement corregible o practicamos y si te puede
+
+1852
+02:05:44.900 --> 02:05:50.820
+ayudar alguna manera que beneficiese al curso, estaría bien, si no podemos considerar consultoría
+
+1853
+02:05:50.820 --> 02:05:57.500
+no ya, ya hace una factura de esto. Es la olvroma. Y tienen por el, estoy diciendo olvroma, si ustedes
+
+1854
+02:05:57.500 --> 02:06:02.020
+no tienen problemas de trabajo o problemas prácticos que les pueden servir, podemos que se
+
+1855
+02:06:02.020 --> 02:06:07.580
+hace un espacio para que no les pongan, pero si le van a exponer, traigan datos o traigan ya algo
+
+1856
+02:06:07.580 --> 02:06:13.220
+tiempo para practicarlo. No, sólo podemos quizás dar espacio después para hacer eso. Si quieres
+
+1857
+02:06:13.220 --> 02:06:17.700
+pueden mandarme los datos por correo y yo lo comento en la clase que entra o de cualquier forma
+
+1858
+02:06:17.700 --> 02:06:22.380
+manera posible, ¿no? Pero si habría que revisarlo, es una persona que no te pudiera contestar ahorita,
+
+1859
+02:06:22.380 --> 02:06:26.060
+porque no sé qué problema ni nada, toda la idea sea ni nada. No, lo que yo que me quiero
+
+1860
+02:06:26.060 --> 02:06:37.140
+respondir es que quetan dentro de todas las técnicas de aprendizaje no supervisado, que
+
+1861
+02:06:37.140 --> 02:06:43.660
+que que que tan dentro está la idea de la validación, porque yo me acuerdo mucho que en la otra era casi
+
+1862
+02:06:43.660 --> 02:06:47.980
+del ley, desde el principio partíamos el conjunto de datos para ver qué onda.
+
+1863
+02:06:47.980 --> 02:06:51.740
+Bueno, si es lo que acabamos de ver hoy, precisamente la validación es que tenemos que no tener,
+
+1864
+02:06:51.740 --> 02:06:56.260
+entonces sabemos qué clase es con el y al final terminamos con una clasificación, decimos
+
+1865
+02:06:56.260 --> 02:07:01.100
+ese dato, pero tenese a esta clase o a este tequetax un valor a ser acto que las terminamos a la clase.
+
+1866
+02:07:01.100 --> 02:07:06.820
+Y ahí me todos para validar si esa partición quisimos de común de todos datos, esa de cual,
+
+1867
+02:07:06.820 --> 02:07:11.220
+¿no? Entonces si hay una técnica de validación, pero son diferentes a las técnicas que usamos con
+
+1868
+02:07:11.220 --> 02:07:16.300
+datos, o no hacemos aprendizaje supervisado, porque ahí si conozaremos las etiquetas a las que
+
+1869
+02:07:16.300 --> 02:07:19.620
+venmos y edad.
+
+1870
+02:07:19.620 --> 02:07:21.990
+Con eso.
+
+1871
+02:07:21.990 --> 02:07:27.100
+Ok, saludate el pregunta.
+
+1872
+02:07:27.100 --> 02:07:31.420
+Muy bien, entonces dejo de grabar ahorita y nos vemos mañana, comenzamos tema nuevo, que
+
+1873
+02:07:31.420 --> 02:07:35.100
+es reducciones de dinacionalidad y practicamos mañana.
+
+1874
+02:07:35.100 --> 02:07:36.100
+Buenas noches.
+
+1875
+02:07:36.100 --> 02:07:38.100
+Hasta mañana, profe de buenas noches.
+
+1876
+02:07:38.100 --> 02:07:39.100
+Gracias por ver.
+
+1877
+02:07:39.100 --> 02:07:40.100
+Gracias.
+
+1878
+02:07:40.100 --> 02:07:41.100
+Hasta mañana.
+1879
+02:07:41.100 --> 02:07:42.100
+Hasta mañana.
