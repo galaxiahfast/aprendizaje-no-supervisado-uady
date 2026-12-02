@@ -1,0 +1,324 @@
+WEBVTT
+
+01:45:17.000 --> 01:45:27.000
+Ya saber cuántas clases existen sino que empieza ahorita el algoritmo cómo funciona, es que nosotros definimos queremos que haya clases de partir de esas clases
+
+01:45:27.000 --> 01:45:36.000
+Yo construyo, ¿cómo se llama? a pesar de que tengamos clases, yo encuentro, clasifico los elementos, ¿no? Y esa capa puede ser un poco arbitraria.
+
+01:45:36.000 --> 01:45:48.000
+En este otro método también cuestiones sanitarias, pero funciona al revés a partir de los datos, yo empiezo a agrupar aquellas que son similares entre sí. Entonces construye de abajo hacia arriba, empieza a agrupar datos similares
+
+01:45:48.000 --> 01:45:50.000
+para construir
+
+01:45:50.000 --> 01:45:56.000
+grupos básicamente para encontrar grupos, pero se encuentra de abajo hacia arriba, no de arriba hacia abajo.
+
+01:45:56.000 --> 01:46:02.000
+indica medios decimos hay tantas sea clases y tratamos de partir las clases entre sí
+
+01:46:02.000 --> 01:46:12.000
+en este técnicas de agrupamiento decimos bueno aquí hay grupos, hay datos y podemos calcular las distancias entre ellos y podemos agrupar aquellos que se van siendo similares.
+
+01:46:12.000 --> 01:46:18.000
+Cada uno de los grupos pequeños que encontremos los podemos unir entre sí y es da una estructura jerárquica muy interesante
+
+01:46:18.000 --> 01:46:23.000
+Pero eso si quiere ya lo vemos, lo vemos, no, si quiere, vamos a ver mañana
+
+01:46:23.000 --> 01:46:26.000
+Lo vamos a ver mañana
+
+01:46:26.000 --> 01:46:29.000
+Y pues, sería todo
+
+01:46:29.000 --> 01:46:33.000
+ustedes tengan alguna pregunta, alguna duda.
+
+01:46:33.000 --> 01:46:34.000
+Yeah.
+
+01:46:34.000 --> 01:46:35.000
+Sí, profe, de mi parte.
+
+01:46:35.000 --> 01:46:36.000
+Perdón, Ariana.
+
+01:46:36.000 --> 01:46:38.000
+Sí, buenas noches, profesor, este, sí
+
+01:46:38.000 --> 01:46:40.000
+Muy buenas noches
+
+01:46:40.000 --> 01:46:55.000
+De presentó dos dos notebooks, una que se llama ejemplo umbral inicialization, creo que era imagen y mini cammings, ya revisé el repositorio, pero no veo que estén ahí. Estos notebooks también nos las va a compartir
+
+01:46:55.000 --> 01:47:09.000
+This de poner dos ejemplos prácticos
+
+01:47:09.000 --> 01:47:16.000
+Y, ¿cómo se dice? Y los hizo hoy en la mañana, pero no los he subido, pero sí los voy a subir ambos ejemplos
+
+01:47:16.000 --> 01:47:17.000
+Ah, de acuerdo, profesor, muchas gracias, era eso
+
+01:47:17.000 --> 01:47:34.000
+Y también este del de este, bueno, es construyan ustedes a partir de las láminas que también ha subido, les voy a subir ahorita, pero no lo hagan de hoy a mañana, tienen el fin de semana quizás para empezar a jugar con esto, pero yo voy a subir los dos notebooks
+
+01:47:34.000 --> 01:47:37.000
+Muy bien.
+
+01:47:37.000 --> 01:47:45.000
+Andrés Arcos tiene de la mano levantada
+
+01:47:45.000 --> 01:47:46.000
+A ver qué pasó
+
+01:47:46.000 --> 01:47:56.000
+tengo una consulta, hace ratito con qué, bueno, en el ejemplo del experto nuevo estaba buscando nuevas especies
+
+01:47:56.000 --> 01:48:01.000
+En ese caso, si tenemos un nuevo clúster como
+
+01:48:01.000 --> 01:48:05.000
+Interpretamos o cómo sería la forma de
+
+01:48:05.000 --> 01:48:10.000
+de identificar las características de ese nuevo clúster
+
+01:48:10.000 --> 01:48:22.000
+Bueno, pues, es un punto que eres el caso de las flores, no tienes mediciones de flores y tú tienes muchas mediciones de flores y tú sabes que hay una especie de repente utilizas tu algoritmo
+
+01:48:22.000 --> 01:48:28.000
+Dices, bueno, yo encuentro que hay, si lo corro con 3 especies, me crea 3 grupos
+
+01:48:28.000 --> 01:48:35.000
+Y dice que hay tres grupos de flores diferentes, pues es bueno, lo corro con 4 y me da 4, que hay 4 clústers
+
+01:48:35.000 --> 01:48:39.000
+y ves que 2 de los closter nuevo que antes no aparecía
+
+01:48:39.000 --> 01:48:43.000
+podría ser, podrías ver que podría ser una partición de otro closet
+
+01:48:43.000 --> 01:48:56.000
+Y ahí es donde yo estoy inventado porque yo no soy biólogo, pero estoy pensando que es una forma de explorar datos, es una forma que podría un biólogo, quizás decir este grupo es significativo y es una diferencia de este otro grupo
+
+01:48:56.000 --> 01:49:13.000
+Creo, entiendo, más que nada yo por lecturas que tengo de libros de, ¿cómo se llaman, de diversión científica y por mi contacto constante con globos porque mi esposa es bióloga, mi hermano es biólogo, los amigos de mi esposa son biólogos y todo ese tipo de, me encanta mucho leer
+
+01:49:13.000 --> 01:49:24.000
+Libros de temas de biología, hay un gran escritor que se llama Stephen Y Gol que escribe muchos libros de, de ciencia, divolución científica, pero era palentiólogo y en particular hacía cosas de evolución.
+
+01:49:24.000 --> 01:49:31.000
+Entonces como que todo ese tipo de cosas me ha permeado y por eso me atrevo a decir eso, aunque yo no soy especialista en el, en el hecho.
+
+01:49:31.000 --> 01:49:46.000
+Básicamente tú buscas que las especies formen grupos compactos de propiedades y de repente encuentras que hay una nueva especie porque es casi igual, pero diferente, ¿no? Entiendo que eso lo hacen actualmente no a nivel de mediciones así, sino incluso con analizando ADN y ese tipo de cosas.
+
+01:49:46.000 --> 01:50:02.000
+Pero bueno, espero que un biólogo no vea esto porque seguramente me recomiende muchas cosas, pero lo que me interesa más es el espíritu, ¿no? nosotros, un experto puede conocer cosas y puede saber que hay un cierto número de grupos y puede encontrar que hay un grupo nuevo, ¿no? Una gente que analiza emociones o que analiza
+
+01:50:02.000 --> 01:50:14.000
+Como la gente se manifiesta en redes sociales, por ejemplo, que está analizando datos de una red social y decir, bueno, podemos agrupar que tenemos estos grupos y de repente entra un nuevo grupo que es diferente a los demás.
+
+01:50:14.000 --> 01:50:29.000
+Pues podrías yo por hacer analogía un poquito con eso, no puedo probar con más, yo sé que hay 4 grupos y si utilizo el algoritmo de camellos con esos datos me va a clasificar muy bien esos 4 grupos, pero si le meto un 5, a lo mejor
+
+01:50:29.000 --> 01:50:40.000
+Lo que consideraba que era una clase me va a dividir en otra clase y eso es útil sobre todo cuando no podemos visualizar los datos porque los datos tienen muchísimas dimensiones
+
+01:50:40.000 --> 01:50:56.000
+entonces el hecho de probar con varios valores de acá puede funcionar y quizás la prueba de silueta o la prueba de esta, eventualmente me sale que sí, que el número ideal no es 4 como yo pensaba, sino sigo como yo pensaba, y en ese sentido es el valor del algoritmo de camellos, que es una herramienta
+
+01:50:56.000 --> 01:50:58.000
+para explorar cosas
+
+01:50:58.000 --> 01:51:00.000
+No sé si quedó claro.
+
+01:51:00.000 --> 01:51:04.000
+Para Adrián. Adrián era Andrés
+
+01:51:04.000 --> 01:51:07.000
+Andrés Andrés, sí, profe, sí, de acuerdo
+
+01:51:07.000 --> 01:51:08.000
+Looking.
+
+01:51:08.000 --> 01:51:11.000
+Iván, ¿qué pasó? Iván.
+
+01:51:11.000 --> 01:51:12.000
+Buenas noches.
+
+01:51:12.000 --> 01:51:22.000
+Buenas noches. Entonces, bueno, basado en lo que dice ahorita es clasificación o es agrupación o sería ambos o tiene la capacidad de ser ambos
+
+01:51:22.000 --> 01:51:23.000
+Okay.
+
+01:51:23.000 --> 01:51:27.000
+Cuando comienzas, comienzas con un conjunto de datos que no conoces y cuando corres el algoritmo que a medios los agrupas en clases
+
+01:51:27.000 --> 01:51:44.000
+Entonces, en ese sentido, creas las clases, no es que tú decidas las clases, sino que se crean unas clases. Y ya que tienen esas clases, tú puedes hacer clasificación. Tienes, te llega un nuevo dato y dices, bueno, este dato, ¿a cuál de las clases te parece más? La distancia entre este nuevo dato y las clases que conozco.
+
+01:51:44.000 --> 01:51:49.000
+A cuál se parece más? Entonces, puedes empezar a asignar a clases que ya conoces
+
+01:51:49.000 --> 01:51:50.000
+Entonces.
+
+01:51:50.000 --> 01:51:52.000
+Pero primero tienes que construir estas clases
+
+01:51:52.000 --> 01:51:53.000
+And
+
+01:51:53.000 --> 01:52:02.000
+Entonces, en ambas cosas, primero es agrupamiento y ya que tienes un conjunto de datos agrupados, puedes ocuparlo para clasificar datos que nuevos que van llegando
+
+01:52:02.000 --> 01:52:03.000
+Okay.
+
+01:52:03.000 --> 01:52:12.000
+Quizás eventualmente valdría la pena, ya que reciben muchos datos, quizás volver a ejecutar el algoritmo otra vez para ver si hay, si hubo modificaciones o no, pero nada más.
+
+01:52:12.000 --> 01:52:13.000
+Muy bien.
+
+01:52:13.000 --> 01:52:18.000
+Okay, entonces, si está abierto el algoritmo a recibir nuevos datos, aun cuando ya
+
+01:52:18.000 --> 01:52:19.000
+Sí,
+
+01:52:19.000 --> 01:52:24.000
+No tanto el algoritmo, el algoritmo no más entrena, pero el uso que le demos el algoritmo nos permite hacer eso
+
+01:52:24.000 --> 01:52:36.000
+Okay, es que estoy tratando de ubicar la línea de tiempo del proceso siempre recibes el dataset, terminas con una clasificación, terminas, no voy a decir de nuevo, terminas con un agrupamiento
+
+01:52:36.000 --> 01:52:37.000
+-
+
+01:52:37.000 --> 01:52:51.000
+Y obviamente, si tu data set se renueva, se incrementa, cambia, puedes volverlo a correr y, obviamente, vas a poder recibir otro nuevo agrupamiento. Estoy entendiendo lo bien
+
+01:52:51.000 --> 01:52:59.000
+Si es así, bueno, eso es la forma en que uno podría utilizarlo, aunque el algoritmo en sí es hasta encontrar las clases
+
+01:52:59.000 --> 01:53:03.000
+okay, okay.
+
+01:53:03.000 --> 01:53:08.000
+Muy bien, podemos seguir condovani
+
+01:53:08.000 --> 01:53:10.000
+Toovani
+
+01:53:10.000 --> 01:53:11.000
+Buenas noches.
+
+01:53:11.000 --> 01:53:15.000
+Sí, profe, buenas noches, este, ¿dónde puedo consultar las grabaciones de las clases
+
+01:53:15.000 --> 01:53:31.000
+Las grabaciones de las clases se las voy a estar enviando por correo electrónico a la lista que tengo, les envié las de la clase anterior, se las envié por correo, todos. Si alguno no le han llegado mis correos, escríbanme arromero@correoguadi.mx
+
+01:53:31.000 --> 01:53:35.000
+El romero arroba war
+
+01:53:35.000 --> 01:53:36.000
+Ok, copiar
+
+01:53:36.000 --> 01:53:38.000
+correo punto M X
+
+01:53:38.000 --> 01:53:40.000
+Correcto.
+
+01:53:40.000 --> 01:53:41.000
+Sería esto
+
+01:53:41.000 --> 01:53:43.000
+Muchas gracias.
+
+01:53:43.000 --> 01:53:55.000
+Si alguien no le ha llegado, las romero de Espinosa Romero, que es mi primer apellido en mi segundo apellido Espinos
+
+01:53:55.000 --> 01:53:57.000
+Correo punto
+
+01:53:57.000 --> 01:54:13.000
+Guadi punto M X no la subo a la plataforma porque el zoom te genera la liga y una password en particular, entonces como que me da cosa subir a una, a una página pública la gente va a estar descargando
+
+01:54:13.000 --> 01:54:22.000
+Todo resulte van a cobrar más en suma, entonces mejor se las envío directamente a los miembros del grupo
+
+01:54:22.000 --> 01:54:28.000
+Ok, entonces, si tienen duda, no les llegan mis correos, escríbanme a esto
+
+01:54:28.000 --> 01:54:48.000
+Y si no les llegan mis, si aún así no les contesto, escríbanle al coordinador de posgrado, que es posgrado.fmart@correomx para que él me reenvíe sus correos, ¿no? Luego pasan cosas raras que el correo de la UADI filtra correos, pero si no les llega, enviarnos por allá.
+
+01:54:48.000 --> 01:54:54.000
+Muy bien, ¿alguna otra pregunta?
+
+01:54:54.000 --> 01:54:55.000
+Okay.
+
+01:54:55.000 --> 01:54:57.000
+Solo una muy rápidamente para lo del la práctica de iris en el material ya viene todo lo que el data set y todo eso, ¿no?
+
+01:54:57.000 --> 01:55:00.000
+No puedo hablar un poco más fuerte, no te alcanzo a escuchar
+
+01:55:00.000 --> 01:55:16.000
+Sí que para el, el caso de la práctica que vamos a hacer con iris ahí en el material está todo el data set y todo para que podamos hacer, este, la experimentación con eso
+
+01:55:16.000 --> 01:55:17.000
+Ah, okay.
+
+01:55:17.000 --> 01:55:23.000
+Si tienen instalado ese calendario forma parte del dataset forma parte de ese calendario entonces pueden utilizar directamente. Estas no es una cosa que yo les voy a evaluar, simplemente es recomendable que lo que lo hagan. Va a haber un proyecto donde se van a decir, voy a evaluar
+
+01:55:23.000 --> 01:55:35.000
+Pero es básicamente está al final de las, de las, ¿cómo se llama? Está al final de las, de las láminas que voy a subir al rato
+
+01:55:35.000 --> 01:55:50.000
+y córralo, o sea, hablan se ambiente de trabajo con Júpiter, con Colab, con lo que sea que utilicen, con ondas, lo que sea, y prueben el programa y lo que está ahí, y vean como funciona
+
+01:55:50.000 --> 01:55:51.000
+Muy bien.
+
+01:55:51.000 --> 01:55:52.000
+Okay, de acuerdo, gracias.
+
+01:55:52.000 --> 01:56:00.000
+Alguna otra pregunta?
+
+01:56:00.000 --> 01:56:03.000
+Bueno, pues, si no es todo, nos vemos mañana a las 6
+
+01:56:03.000 --> 01:56:10.000
+Y pues, gusto de otra vez estar con ustedes, voy a detener la grabación ahorita
+
+01:56:10.000 --> 01:56:11.000
+Gracias
+01:56:11.000 --> 01:56:12.000
+No de la mañana
+
+01:56:12.000 --> 01:56:13.000
+Muchas gracias
+
+01:56:13.000 --> 01:56:14.000
+Well, which is
+
+01:56:14.000 --> 01:56:16.000
+Mañana, profe.
+
+01:56:16.000 --> 01:56:16.000
+Gracias
