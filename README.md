@@ -17,8 +17,8 @@ Repositorio personal para organizar apuntes, prácticas y proyectos de la materi
 
 - Presentaciones y apuntes de las **sesiones 1 a 8**.
 - Siete laboratorios oficiales con una guía breve para cada práctica.
-- Enunciado, datos y lista de control del **Miniproyecto 1**.
-- Grabaciones de las sesiones 1 a 6 organizadas localmente; los archivos multimedia y chats están excluidos de GitHub.
+- **Miniproyecto 1** completado, ejecutado y revisado contra los criterios oficiales.
+- Grabaciones de las sesiones 1 a 8 organizadas localmente; los archivos multimedia y chats están excluidos de GitHub.
 
 Empieza por el [resumen de unidades](unidades-materia/resumen-unidades.md) o por la [guía del Miniproyecto 1](proyectos-materia/miniproyecto-01-agrupamiento/resumen-miniproyecto-01.md).
 

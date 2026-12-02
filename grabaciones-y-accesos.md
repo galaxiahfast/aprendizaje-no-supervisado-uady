@@ -11,7 +11,7 @@ Las grabaciones de **Aprendizaje No Supervisado no están alojadas en el reposit
 
 ## Copias descargadas y organizadas
 
-Ya están guardadas localmente las grabaciones de las **sesiones 1 a 6**, dentro de la carpeta correspondiente a cada clase en `unidades-materia`. Cada una contiene video, audio y chat; las primeras tres incluían subtítulos originales y para las sesiones 4 a 6 se generó una transcripción local.
+Ya están guardadas localmente las grabaciones de las **sesiones 1 a 8**, dentro de la carpeta correspondiente a cada clase en `unidades-materia`. Cada una contiene video, audio y chat; las primeras tres incluían subtítulos originales y para las sesiones 4 a 8 se generó una transcripción local.
 
 El [índice local](z-asistente/archivo-de-videos.md) muestra fechas, duración aproximada y carpeta. Los archivos multimedia y chats permanecen excluidos de GitHub.
 

@@ -10,7 +10,7 @@
 ## Estado al 2 de diciembre de 2026
 
 - Sesiones con presentación y apuntes: 1 a 8.
-- Sesiones con grabación local: 1 a 6.
+- Sesiones con grabación local: 1 a 8.
 - Prácticas organizadas: 1 a 7.
 - Proyecto publicado: Miniproyecto 1.
 

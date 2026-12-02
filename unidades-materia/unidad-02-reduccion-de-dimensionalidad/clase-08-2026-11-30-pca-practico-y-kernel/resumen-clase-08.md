@@ -20,3 +20,11 @@ Aplica PCA en un espacio de características implícito mediante un kernel. El k
 Randomized SVD aproxima componentes dominantes; IncrementalPCA procesa lotes; TruncatedSVD trabaja bien con matrices dispersas y no exige centrar explícitamente.
 
 Una buena práctica compara varianza, reconstrucción, tiempo y utilidad posterior, no sólo una imagen atractiva en dos dimensiones.
+
+## Aclaraciones de la sesión
+
+- Cambiar de base no pierde información si se conservan todas las componentes; la pérdida aparece al descartar componentes.
+- Cada componente es una combinación lineal de las variables originales.
+- Una proyección llamativa puede inducir a encontrar patrones inexistentes; conviene evitar la apofenia y respaldar la lectura con métricas.
+- Correlación y cargas compartidas no implican causalidad.
+- Kernel PCA facilita estructuras no lineales, pero reduce la interpretación directa que sí ofrecen las cargas de PCA lineal.

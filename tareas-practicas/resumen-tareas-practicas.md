@@ -20,7 +20,7 @@ Los notebooks son copias del material público del profesor. Antes de estudiar o
 
 | Entregable | Estado |
 | --- | --- |
-| Miniproyecto 1 — Agrupamiento | Enunciado publicado |
+| Miniproyecto 1 — Agrupamiento | Completado y ejecutado |
 | Miniproyecto 2 — Reducción de dimensionalidad | Pendiente de publicación |
 | Miniproyecto 3 — Detección de anomalías | Pendiente de publicación |
 

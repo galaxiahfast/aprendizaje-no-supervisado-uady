@@ -25,14 +25,17 @@ La columna `variedad` **no se usa** para escalar, elegir `k`, ajustar parámetro
 
 ## Lista de control
 
-- [ ] Semillas fijas en todo proceso aleatorio.
-- [ ] Decisiones explicadas en Markdown, no sólo código.
-- [ ] Parámetros justificados y ruido tratado explícitamente.
-- [ ] Figuras con título, ejes y leyenda.
-- [ ] Resultados visibles después de reiniciar y ejecutar todo.
-- [ ] Recomendación sustentada en geometría, métricas, estabilidad e interpretación.
+- [x] Semillas fijas en todo proceso aleatorio.
+- [x] Decisiones explicadas en Markdown, no sólo código.
+- [x] Parámetros justificados y ruido tratado explícitamente.
+- [x] Figuras con título, ejes y leyenda.
+- [x] Resultados visibles después de reiniciar y ejecutar todo.
+- [x] Recomendación sustentada en geometría, métricas, estabilidad e interpretación.
 
 ## Archivos de apoyo
 
 - `enunciado-miniproyecto-01-agrupamiento.pdf`: instrucciones oficiales.
 - `seeds-dataset.csv`: copia local de los datos.
+- `seeds_dataset.txt`: archivo original de UCI usado por el notebook.
+- `MP1_Ortiz_Rivero_Julian_Emiliano.ipynb`: entrega final ejecutada.
+- `revision-criterios-miniproyecto-01.md`: correspondencia entre rúbrica y secciones.

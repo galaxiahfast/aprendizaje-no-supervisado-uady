@@ -1,0 +1,5009 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:08.240
+ahí estará. Bien, estamos en la sesión de lunes 30 de noviembre, la sesión 8 de este
+
+2
+00:00:08.240 --> 00:00:15.580
+curso. Estamos ya dejamos grabando y estamos habilitando a tendiendo dudas que hayan tenido
+
+3
+00:00:15.580 --> 00:00:21.360
+con respecto al, como se dice, al al miliproyecto que de la sesión un nuevo antes de entera
+
+4
+00:00:21.360 --> 00:00:27.880
+en materia con material de esta sesión. Ariana malenmente no recordó que no se agravando,
+
+5
+00:00:27.880 --> 00:00:31.920
+entonces ya se han grabando ahora sí, no se perdieron de mucho, pero si es una pregunta
+
+6
+00:00:31.920 --> 00:00:37.160
+que hizo Irving acerca de dudas que tenía en cuanto a los métodos, la pregunta que hizo Irving
+
+7
+00:00:37.160 --> 00:00:42.000
+era si eran dos o cuatro grupos, más que nada como yo me entendí Irving me pueda corregir
+
+8
+00:00:42.000 --> 00:00:47.920
+y se me equivoco, es que si tienen certidumbre por los resultados que encuentran, no es tanto
+
+9
+00:00:47.920 --> 00:00:52.920
+puede ser que duden de que el resultado que obtengan es correcto, no? La mejor que pueden hacer
+
+10
+00:00:52.920 --> 00:00:58.400
+es verificar que el procedimiento o lo que están haciendo está, están haciendo bien y que
+
+11
+00:00:58.400 --> 00:01:03.960
+están entendiendo lo que están haciendo y simplemente resultados tu tengan el reporte, los
+
+12
+00:01:03.960 --> 00:01:09.040
+documentelos en su notebook y escriban eso fue lo que me respondía Irving con nuestro
+
+13
+00:01:09.040 --> 00:01:12.960
+aspecto de su pregunta y Miguel iba a quedar intervíner ahorita, Miguel.
+
+14
+00:01:12.960 --> 00:01:18.480
+Si era algo muy relacionado porque sí evalué los datos con el método de codos, hiloeta,
+
+15
+00:01:18.480 --> 00:01:24.960
+devis, calinsky y busy y como tal ninguno se puso de acuerdo, entonces ha puesto que cada
+
+16
+00:01:24.960 --> 00:01:29.040
+denunció de que sólo tenemos que reportar y funcionar eso.
+
+17
+00:01:29.040 --> 00:01:32.640
+Y tome en el cuento lo que está en las notas, no había varias indicaciones acerca de qué
+
+18
+00:01:32.640 --> 00:01:38.360
+lo que pasaba y bueno, y vean también ustedes con si hay, si no son iguales todos los
+
+19
+00:01:38.360 --> 00:01:45.280
+métodos, pero entonces quizás visualizar de alguna manera los datos son tres edinciones,
+
+20
+00:01:45.280 --> 00:01:54.040
+pero siempre podemos empezar a graficar dimensiones contra dimensión y ver qué les parecen ustedes,
+
+21
+00:01:54.040 --> 00:01:59.320
+es un poco complicado, quizás con material de pc, no puede utilizar para reducir las dimensiones
+
+22
+00:01:59.320 --> 00:02:03.120
+y ver qué es lo que pasa, pero no es el objetivo que se impese a aparecer porque eso es
+
+23
+00:02:03.120 --> 00:02:10.860
+otro tema completamente diferente, pero básicamente reporte lo que contrataron y ya está.
+
+24
+00:02:10.860 --> 00:02:15.280
+Está bien profe, en mi caso yo tengo ahorita tres candidatos para acá, está bien si ejecuto
+
+25
+00:02:15.280 --> 00:02:18.440
+para cada uno, el digo, este fue mejor.
+
+26
+00:02:18.440 --> 00:02:23.720
+Pues sí puedes decir eso fue mejor bajo este criterio o este comentario, bajo este criterio
+
+27
+00:02:23.720 --> 00:02:29.120
+es yo tuve que el número ideal de clases es tanto bajo este criterio, ustedes saben que
+
+28
+00:02:29.120 --> 00:02:33.100
+son tres clases, porque se los sabemos que los datos del vino son datos etiquetas, a
+
+29
+00:02:33.100 --> 00:02:38.200
+no era de las semillas, son datos de semillas, ya está etiqueta, esas datos de las semillas,
+
+30
+00:02:38.200 --> 00:02:43.720
+entonces hay tres clases de semillas, entonces eso nos puede dar un poquito una idea de
+
+31
+00:02:43.720 --> 00:02:48.600
+qué también o qué está mal y por qué se la conoce de un dos y un dos y cuatro, esos
+
+32
+00:02:48.600 --> 00:02:52.440
+tipos de cosas pueden ayudar un poquito, no?
+
+33
+00:02:52.440 --> 00:02:57.440
+Y sí pueden probar con varios y documentar, hacer todos y documentar todos, lo como ustedes
+
+34
+00:02:57.440 --> 00:02:58.440
+lo vean mejor.
+
+35
+00:02:58.440 --> 00:03:05.440
+Estoy en el vivenco, Ivan levantó la mano, tiene la mano levantado, levantada la mano.
+
+36
+00:03:05.440 --> 00:03:11.280
+Bueno, estar a suave, preguntar rápido, la fecha al final le entrega es mañana, miércoles
+
+37
+00:03:11.280 --> 00:03:13.280
+jueves, el jueves.
+
+38
+00:03:13.280 --> 00:03:15.880
+A ver, los jueves hayos que va a tener una semana, ¿no?
+
+39
+00:03:15.880 --> 00:03:16.880
+Ok, perfecto.
+
+40
+00:03:16.880 --> 00:03:21.260
+Pero de hecho, si lo dejamos el jueves, entonces sí yo pondría el espacio para que lo suban
+
+41
+00:03:21.260 --> 00:03:29.160
+a jueves, antes de jueves, para que suban el notebook, pasamos de la manera, pasamos
+
+42
+00:03:29.160 --> 00:03:35.560
+una forma de Google Cloud para que suban, digo, de Google Forms, para que suban su notebook
+
+43
+00:03:35.560 --> 00:03:36.560
+y ya está.
+
+44
+00:03:36.560 --> 00:03:42.000
+Entonces, antes del jueves estaría la forma, pero el jueves es la fecha libre.
+
+45
+00:03:42.000 --> 00:03:43.000
+Se la fecha el invite.
+
+46
+00:03:43.000 --> 00:03:44.000
+Ok, gracias.
+
+47
+00:03:44.000 --> 00:03:50.240
+Pues se le quiera subirlo antes, puede hacer, pero fecha sería el jueves a media noche y
+
+48
+00:03:50.240 --> 00:03:53.720
+es cuando se sierra la recepción de trabajos.
+
+49
+00:03:53.720 --> 00:03:57.240
+Muy bien, seguimos con Rafael, ¿tiene una pregunta?
+
+50
+00:03:57.240 --> 00:04:03.920
+Sí, pero hay algún tema, si ya que veamos PCA, si a la hora de hacer los que os
+
+51
+00:04:03.920 --> 00:04:09.040
+del para visualizarlos lo apliquemos o de Disney igual, ¿puedo explicarlo?
+
+52
+00:04:09.040 --> 00:04:16.320
+Sí, ya lo estamos viendo y creo que te sea útil, puedes utilizarlo, pero yo no te
+
+53
+00:04:16.320 --> 00:04:20.080
+voy a amarrar a los manos para que no hagas conocido las herramientas que vamos conociendo
+
+54
+00:04:20.080 --> 00:04:21.080
+para hacer eso, ¿no?
+
+55
+00:04:21.080 --> 00:04:26.040
+Pero el momento de evaluar, a mí te da que tomen la evaluación, o sea, te puedo ayudar
+
+56
+00:04:26.040 --> 00:04:29.840
+para que tengas una intrición, pero no lo pongas como parte del reporte, porque no
+
+57
+00:04:29.840 --> 00:04:30.840
+le hemos visto únicamente, ¿no?
+
+58
+00:04:30.840 --> 00:04:33.600
+Y va a ser más difícil evaluar eso.
+
+59
+00:04:33.600 --> 00:04:37.800
+Entonces, usen las herramientas para explorar, si tienes un SAP, para ver qué es lo que
+
+60
+00:04:37.800 --> 00:04:43.360
+encuentra con el PCA, si les puede servir, haganlo, pero que no foren parte del reporte,
+
+61
+00:04:43.360 --> 00:04:47.760
+que se irá nada más para que ustedes vayan viendo formados en intrición, ¿no?
+
+62
+00:04:47.760 --> 00:04:50.440
+Y pueden poner simplemente, ¿cómo se llama?
+
+63
+00:04:50.440 --> 00:04:54.600
+Ponga el simplemente en el código usando PCA, no estoy en los cuentos de esto, pero no
+
+64
+00:04:54.600 --> 00:04:59.800
+pongan el código de PCA de nada, porque si no, se me va a ir a contar un poco más,
+
+65
+00:04:59.800 --> 00:05:01.600
+separar las cosas, el momento de evaluar.
+
+66
+00:05:01.600 --> 00:05:05.560
+Oh, qué por favor, gracias.
+
+67
+00:05:05.560 --> 00:05:06.560
+Muy bien.
+
+68
+00:05:06.560 --> 00:05:10.040
+¿Andrés, Arcos Escudero, tiene una pregunta?
+
+69
+00:05:10.040 --> 00:05:11.920
+Sí, profero una consulta.
+
+70
+00:05:11.920 --> 00:05:18.360
+En la parte de exploración, dice que para ver la diferencia entre escalar y no escalar
+
+71
+00:05:18.360 --> 00:05:25.160
+los datos, que utilizemos un método, que puede usar solo dos variables, o tengo que utilizar
+
+72
+00:05:25.160 --> 00:05:27.760
+todo el conjunto de datos.
+
+73
+00:05:27.760 --> 00:05:31.160
+Pues, ¿puedes hacer lo que quieras?
+
+74
+00:05:31.160 --> 00:05:35.560
+En realidad sería poder escalar todos los datos que todos los datos tienen la misma escala,
+
+75
+00:05:35.560 --> 00:05:41.000
+o puede decir, yo prefiero usar esos datos por una justificación que te consideras adecuada.
+
+76
+00:05:41.000 --> 00:05:42.720
+Entonces, eso realmente es una cosa.
+
+77
+00:05:42.720 --> 00:05:47.960
+El chezo es que la justificación sea, me invase a algo que te permite tomar esa decisión.
+
+78
+00:05:47.960 --> 00:05:51.960
+Y lo único que tienes que hacer es documentar porque lo hiciste así, ¿no?
+
+79
+00:05:51.960 --> 00:05:56.400
+Ah, por favor, por ejemplo.
+
+80
+00:05:56.400 --> 00:05:58.880
+Cristina, ¿tienes una pregunta?
+
+81
+00:05:58.880 --> 00:06:06.520
+Para los que van a asmechar en el lado caso, que por ejemplo, que entrega la tarea
+
+82
+00:06:06.520 --> 00:06:11.160
+o la posibilidad de que veo cuatro o seis, se me cuatrapean los tiempos de la tarea
+
+83
+00:06:11.160 --> 00:06:14.960
+entregar los después de la fecha de límite por un punto de femenort, o una vez que se cierre
+
+84
+00:06:14.960 --> 00:06:16.960
+la plataforma, ya no se aceptan las áreas.
+
+85
+00:06:16.960 --> 00:06:20.440
+Eso es una pregunta difícil, no hemos definido eso.
+
+86
+00:06:20.440 --> 00:06:24.440
+Seguramente, si se las voy a aceptar, pero obviamente va a haber una penalización, pero
+
+87
+00:06:24.440 --> 00:06:27.920
+la penalización prefiero que lo entregan a tiempo todos.
+
+88
+00:06:27.920 --> 00:06:28.920
+¿Ok?
+
+89
+00:06:28.920 --> 00:06:33.120
+Es un día de haber hecho un porca eso no estaba en la plataforma, pero no es que abrirla
+
+90
+00:06:33.120 --> 00:06:36.080
+nuevamente para que sea el plataforma va a ser.
+
+91
+00:06:36.080 --> 00:06:37.080
+¿Ok?
+
+92
+00:06:37.080 --> 00:06:40.640
+Entonces, tenemos que ver de alguna otra manera.
+
+93
+00:06:40.640 --> 00:06:43.080
+Tenerlo a tiempo y ganas.
+
+94
+00:06:43.080 --> 00:06:47.160
+¿Y van a tener el mano levantada o no ha bajado?
+
+95
+00:06:47.160 --> 00:06:48.960
+¿Vas a ser muy muy vano en el primer?
+
+96
+00:06:48.960 --> 00:06:50.520
+Sí, es una nueva pregunta.
+
+97
+00:06:50.520 --> 00:06:51.520
+Ah.
+
+98
+00:06:51.520 --> 00:06:56.040
+Lo que pasó, es que acaban de preguntarlo de PCA, yo ya había avanzado bastante con lo
+
+99
+00:06:56.040 --> 00:07:03.400
+de PCA agregándolo al favorismo, entonces, que hago lo que he toco y pues lo he hecho todo.
+
+100
+00:07:03.400 --> 00:07:08.880
+Dei, una masquita a los hijos, no creo que es de, no debe ser una parte importante.
+
+101
+00:07:08.880 --> 00:07:12.280
+Tu reporto porque PCA no es lo que estamos evaluando en esta cosa.
+
+102
+00:07:12.280 --> 00:07:15.840
+O sea, pueden jugar con los datos, que no los datos ahí pueden abrir PCA y jugar que
+
+103
+00:07:15.840 --> 00:07:21.320
+es lo que lo habrá en la ser compecea, pero no lo pongan como parte de su trabajo,
+
+104
+00:07:21.320 --> 00:07:23.880
+estamos evaluando una parte que era clasera inúnicamente.
+
+105
+00:07:23.880 --> 00:07:24.880
+¿No?
+
+106
+00:07:24.880 --> 00:07:30.120
+Ya ve que en la tarde le preguntaba sobre que había en la matriz de correlación
+
+107
+00:07:30.120 --> 00:07:35.080
+encontré que había variables que estaban ofreciendo información que podía ser redundante.
+
+108
+00:07:35.080 --> 00:07:41.560
+Entonces, pense, bueno, pues tal vez puedes explorar usando PCA para reducir el...
+
+109
+00:07:41.560 --> 00:07:46.000
+Sí, por eso, sospecha que se va haciendo algo así, pero no, no se pongan ahorita a
+
+110
+00:07:46.000 --> 00:07:47.000
+tantos seres.
+
+111
+00:07:47.000 --> 00:07:49.880
+¿Qué van a poner los datos en contra de esto?
+
+112
+00:07:49.880 --> 00:07:54.280
+Pero tendrá que hacerlo como si, como va a ser al tantamiento del problema, ¿no?
+
+113
+00:07:54.280 --> 00:07:59.160
+O sea, no PCA no debe ser parte de su poseso que estamos haciendo ahorita.
+
+114
+00:07:59.160 --> 00:08:00.160
+¿Ok?
+
+115
+00:08:00.160 --> 00:08:05.000
+Entonces, el van a mente lo que yo voy a evaluar cuando me traigo sus trabajos es que
+
+116
+00:08:05.000 --> 00:08:10.120
+va a realizar pecólico funcione y que hace herramientas que vimos en el módulo, las
+
+117
+00:08:10.120 --> 00:08:12.040
+estén usando correctamente, ¿no?
+
+118
+00:08:12.040 --> 00:08:16.760
+Entonces, si ustedes pueden usar PC, pueden usar PCA, que no les voy a parar a las manos
+
+119
+00:08:16.760 --> 00:08:23.080
+para que no lo usen, para que tengan quizás un insight, un vistazo hacia adelante o mejor
+
+120
+00:08:23.080 --> 00:08:26.680
+de los datos, pues lo pueden hacer, pero no debe ser parte del reporte en mi de lo que
+
+121
+00:08:26.680 --> 00:08:28.000
+entreguen, a eso no refiero.
+
+122
+00:08:28.000 --> 00:08:44.850
+Ok, muy bien, ¿seríamos todos bien y aquí?
+
+123
+00:08:44.850 --> 00:08:49.290
+Pues bien, entonces vamos a comenzar con el ya de hoy, antes de continuar quisiera ser
+
+124
+00:08:49.290 --> 00:08:56.490
+un pequeño recordatorio de básicamente que es el método de PCA y voy a hacerlo rápidamente
+
+125
+00:08:56.490 --> 00:09:00.250
+y vamos a pasar directamente a lo que vamos a ver el día de hoy.
+
+126
+00:09:00.250 --> 00:09:06.910
+Vamos a ver, no creo que nos alcanzan de ver todo lo que dice que la sesión 8, pero
+
+127
+00:09:06.910 --> 00:09:15.310
+trataremos, pero básicamente lo que quiero es que quede bien claro básicamente las
+
+128
+00:09:15.310 --> 00:09:16.790
+cosas importantes de PCA.
+
+129
+00:09:16.790 --> 00:09:21.750
+Entonces vamos a pasar rápidamente a las láminas, permiten un segundo, les comparto
+
+130
+00:09:21.750 --> 00:09:34.410
+la pantalla, que están las láminas, que están mi tableta de dibujo.
+
+131
+00:09:34.410 --> 00:09:44.970
+Entonces, hayamos comentado que como tenemos datos, tenemos un eje X y un eje Y, y
+
+132
+00:09:44.970 --> 00:09:53.010
+pensamos que eje X, lo podemos definir a partir de dos vectores enormales que es el vector
+
+133
+00:09:53.010 --> 00:09:59.490
+de referencia de sus datos, que va a ser un vector que va a ser el vector 1,0 y el vector
+
+134
+00:09:59.490 --> 00:10:05.290
+0,1, y esta matriz definen a este sistema de coordenadas, es un vector que va en la dirección
+
+135
+00:10:05.290 --> 00:10:06.890
+0,1 y 1,0.
+
+136
+00:10:06.890 --> 00:10:18.050
+Y habíamos quedado que teníamos quizás varios datos que estaban representados en este espacio,
+
+137
+00:10:18.050 --> 00:10:24.650
+y el problema estaba sin que eran datos bidimensionales y que bueno, básicamente los datos bidimensionales
+
+138
+00:10:24.650 --> 00:10:35.370
+cada uno de estos elementos era una coordenada que tendríamos por ejemplo aquí X, X como
+
+139
+00:10:35.370 --> 00:10:42.840
+lleno, es darle un índice subíndice para que no se los separas, no le que esta es X5,
+
+140
+00:10:42.840 --> 00:10:47.000
+como Y5, y eso es una coordenada en particular.
+
+141
+00:10:47.000 --> 00:10:54.100
+Y es de coordenada en particular, sabemos que tiene una componente X, que es de componente
+
+142
+00:10:54.100 --> 00:11:01.760
+que se proyecta acá abajo y tiene una componente Y que es la que se proyecta acá abajo.
+
+143
+00:11:01.760 --> 00:11:11.400
+Y esa proyección se proyecta en el eje X de esta manera o en el eje Y de esta manera.
+
+144
+00:11:11.400 --> 00:11:16.480
+Una forma de pensar en esta coordenada X y Y que nos puede servir para entender mejor
+
+145
+00:11:16.480 --> 00:11:21.680
+que no te está pasando es que podemos decir que la coordenada, voy a escribirla aquí como
+
+146
+00:11:21.680 --> 00:11:27.560
+si fuera un vector, la coordenada digamos que este cebo puede tener aquí una nota y este
+
+147
+00:11:27.560 --> 00:11:28.920
+es el centro.
+
+148
+00:11:28.920 --> 00:11:34.360
+EGX, esa columna y igual otra columna, es el eje Y.
+
+149
+00:11:34.360 --> 00:11:42.040
+Entonces, nos vamos a ver por el nodio de cerca la coordenada X5 y la coordenada Y5,
+
+150
+00:11:42.040 --> 00:11:50.360
+si nos fuéramos con un vector, lo podemos escribir como esto que tenemos aquí va a ser
+
+151
+00:11:50.360 --> 00:11:54.640
+X5 y esto va a ser Y5, que es la proyección.
+
+152
+00:11:54.640 --> 00:12:05.900
+Entonces, esta coordenada, esta coordenada que tenemos aquí la podemos representar como
+
+153
+00:12:05.900 --> 00:12:26.440
+X5 que multiplica al vector 1,0 más el escalar Y5 que multiplica al vector 0,1.
+
+154
+00:12:26.440 --> 00:12:32.640
+Si lo ven es como que este es un punto y eso que básicamente podemos pensar que
+
+155
+00:12:32.640 --> 00:12:34.520
+pasa cuando hacemos una suma.
+
+156
+00:12:34.520 --> 00:12:39.040
+Nosotros lo que hacemos es que nos movemos en esta dirección en X y luego nos movemos
+
+157
+00:12:39.040 --> 00:12:41.280
+en esta dirección en Y.
+
+158
+00:12:41.280 --> 00:12:47.360
+Lo que estamos hablando, avanzamos desde el origen de nuestro sistema, avanzamos X5 en
+
+159
+00:12:47.360 --> 00:12:57.410
+la dirección 1,0 y luego avanzamos aquí le poseye Y, no sé por qué le poseye Y, y luego
+
+160
+00:12:57.410 --> 00:13:06.810
+le ponemos Y5, le ponemos Y5 en la otra dirección.
+
+161
+00:13:06.810 --> 00:13:11.690
+Es básicamente como una suma de vectores, cuando nosotros teníamos un vector, si tenemos
+
+162
+00:13:11.690 --> 00:13:20.770
+un vector, vamos a pensar un vector A y tenemos un vector B, la forma de sumar esos dos
+
+163
+00:13:20.770 --> 00:13:27.050
+vectores era simplemente poniendo uno detrás de otro, se acuerdan de sus clases que
+
+164
+00:13:27.050 --> 00:13:36.560
+que se volvieron en la escunda, es que básicamente era este vector A y luego este vector B lo
+
+165
+00:13:36.560 --> 00:13:48.320
+poníamos después, y la suma nos daba el vector A más B, entonces A más B es igual
+
+166
+00:13:48.320 --> 00:13:54.230
+a más B y ya vamos a un punto, ya que es lo mismo en las coordenadas, nosotros podemos
+
+167
+00:13:54.230 --> 00:13:58.590
+pensar como se fueron vectores, que no son vectores, pero esta notación nos puede servir
+
+168
+00:13:58.590 --> 00:14:02.030
+para esto y lo podemos ver de esta manera.
+
+169
+00:14:02.030 --> 00:14:07.430
+Entonces ese problema, es la cosa de la representación que es importante para entender
+
+170
+00:14:07.430 --> 00:14:12.310
+este vector B, cuando hablamos de coordenadas o de datos que están en un inespacio, lo podemos
+
+171
+00:14:12.310 --> 00:14:16.990
+ver que tienen varios componentes, cada una de las dimensiones, usualmente las dimensiones
+
+172
+00:14:16.990 --> 00:14:22.190
+en los datos que tenemos, se representan como ejes que son octonormales, sí sí, tenemos
+
+173
+00:14:22.190 --> 00:14:28.830
+tres dimensiones, tenemos tres tres dimensiones, o octonormales, si tenemos cinco dimensiones,
+
+174
+00:14:28.830 --> 00:14:33.710
+esas matrices que tenemos aquí, si tenemos cuatro dimensiones, tenemos una matrices que
+
+175
+00:14:33.710 --> 00:14:46.350
+va a ser 1, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, y esa es un espacio y sería
+
+176
+00:14:46.350 --> 00:14:53.350
+el eje X, el eje Z y bueno, básicamente más eje, eje W, eje, W, eje M, no sé,
+
+177
+00:14:53.350 --> 00:14:57.510
+pero es un cada uno de esos corresponde a una nueva dimensión, y cuando representamos
+
+178
+00:14:57.510 --> 00:15:02.990
+datos, asumimos que son así octonales y que están representados en multipres dimensiones.
+
+179
+00:15:02.990 --> 00:15:10.430
+Ahora, el existe de PCA, que es que decimos, bueno, aquí tenemos datos que son mucho más,
+
+180
+00:15:10.430 --> 00:15:13.910
+varias mucho más en una dirección que en otra dirección.
+
+181
+00:15:13.910 --> 00:15:22.150
+Entonces, lo que nosotros hacíamos, primero con nuestros datos, era lo siguiente, voy
+
+182
+00:15:22.150 --> 00:15:36.830
+a copiar este diagrama de acá, lo que hacemos nosotros con nuestros datos era que permitan
+
+183
+00:15:36.830 --> 00:15:46.660
+un tito, vamos a cambiar el escala a esto, ahí se me fue, ya vamos a poner esto en una escala
+
+184
+00:15:46.660 --> 00:15:59.630
+mucho mejor, más adecuada, listo. Y esto lo podíamos mover acá, entonces tenemos, tenemos
+
+185
+00:15:59.630 --> 00:16:05.030
+nuestros datos como estábamos, como teníamos antes aquí, voy a quitar esto de acá, no lo
+
+186
+00:16:05.030 --> 00:16:11.030
+puedo borrar al parecer, porque es el capítulo de esta cosa, pero bueno, esos datos que
+
+187
+00:16:11.030 --> 00:16:16.150
+teníamos aquí al final de cuentas son esos datos que estábamos aquí, cuando nosotros
+
+188
+00:16:16.150 --> 00:16:25.610
+analizamos, ¿qué pasa? Porque no puedo hacer nada lista, a esto no puedo copiar sobre
+
+189
+00:16:25.610 --> 00:16:33.800
+eso, no puedo copiar sobre eso. No, por bien, tenemos nuestros datos aquí, lo primero
+
+190
+00:16:33.800 --> 00:16:37.960
+que hacíamos era que los hubuíamos al origen, o sea, cuando obtenemos los datos, los datos
+
+191
+00:16:37.960 --> 00:16:43.960
+quedaban en el origen, porque hacíamos, cuando calculamos la varianza, la varianza
+
+192
+00:16:43.960 --> 00:16:48.240
+primero restaba los datos para que quedaran en el origen, entonces los datos nos iban
+
+193
+00:16:48.240 --> 00:16:55.640
+a quedar en algo como lo siguiente, nos iban a quedar un eje X, un eje y perdón, si
+
+194
+00:16:55.640 --> 00:17:10.340
+va a quedar un eje X, el eje X y los datos nos iban a quedar distribuidos alrededor del centro
+
+195
+00:17:11.820 --> 00:17:19.380
+de nuestro marco de refrensión. Y ahora habíamos quedado que la varianza era la
+
+196
+00:17:19.380 --> 00:17:23.540
+proyección, la varianza en X era la proyección, en esta dirección la varianza y llera la
+
+197
+00:17:23.540 --> 00:17:27.700
+proyección en la dirección del eje Y, y lo que nosotros queríamos hacer era que de
+
+198
+00:17:27.700 --> 00:17:34.980
+estos datos nosotros calculábamos la matriz de covarianza. Partir de esta cosa, nosotros
+
+199
+00:17:34.980 --> 00:17:47.310
+calculábamos la matriz de covarianza que llamamos sigma con series. Y lo que quedamos
+
+200
+00:17:47.310 --> 00:17:52.750
+importante, una paz importante del análisis que hacíamos es que si nosotros hacíamos la
+
+201
+00:17:52.750 --> 00:17:57.790
+matriz de covarianza, la calculábamos los vectores propios y los valores propios de esa matriz
+
+202
+00:17:57.790 --> 00:18:17.270
+sigma, esto es encontramos una vector B que multiplicado por sigma, nos diera lambda multiplicado por
+
+203
+00:18:17.270 --> 00:18:30.200
+B, pero es al revés, es B por lambda, es al revés de sigma por lambda, encontramos un vector
+
+204
+00:18:30.760 --> 00:18:37.100
+sigma que multiplicada por un vector B y va a ser igual a lambda por ese vector,
+
+205
+00:18:37.100 --> 00:18:46.060
+entonces esos vectores B y van a ser las vectores, estos vectores si los ponemos todos juntos,
+
+206
+00:18:46.060 --> 00:18:55.460
+los podríamos escribir como una matriz de 1, de 2, de 3, así hasta BN, que sea lo que nosotros
+
+207
+00:18:55.460 --> 00:18:59.460
+tengamos. En ese caso, como son dos dimensiones, sólo va a haber dos vectores y cada
+
+208
+00:18:59.460 --> 00:19:04.860
+genvector va a tener dos elementos únicamente, una característica de los sigian vectores eran que eran
+
+209
+00:19:04.860 --> 00:19:10.860
+vectores o ortomormales, que significa que va a eso, que la magnitud de cada columna de esta
+
+210
+00:19:10.860 --> 00:19:21.580
+matriz va a ser 1 y que cada vector era perpendicular a cualquiera de nosotros, esto es la norma
+
+211
+00:19:22.540 --> 00:19:30.220
+si B y es un pertenezón, es un eje vector, la norma de B y, la norma de B va a ser igual a 1 y
+
+212
+00:19:30.220 --> 00:19:44.340
+otra característica es de que B y producto punto con B j, o si quieren ponerlo como B y
+
+213
+00:19:44.340 --> 00:19:53.580
+respuesta multiplicado por B j como una multiplicación matricial, esto siempre va a ser igual a 0 para y
+
+214
+00:19:53.580 --> 00:20:02.220
+diferente de J, si fuera igual a J sería que sería el producto punto de vector consigo mismo y nos va a
+
+215
+00:20:02.220 --> 00:20:08.340
+dar 1 porque es la definición de la norma, la derrase cuadrada de eso es la definición de la norma y nos da 1,
+
+216
+00:20:08.340 --> 00:20:16.700
+entonces estos son vectores ortomormales, vamos a poner aquí de color morado, los dos vectores que
+
+217
+00:20:16.700 --> 00:20:21.500
+hubiamos encontrados es lo que ahora nos da matriz y calcularmos con respecto a lo matriz de coberías de su
+
+218
+00:20:21.500 --> 00:20:31.540
+datos, nos quedaría que un vector, todos esos vectores van a partir de origen, un vector va a pasar por aquí
+
+219
+00:20:32.500 --> 00:20:42.020
+y el otro vector como es ortomormal va a pasar 90 grados con respecto a este otro vector, vamos a
+
+220
+00:20:42.020 --> 00:20:48.260
+pensar que ese es el eje vector 1 que corresponde a la varia a la lambda 1 más grande, la eje
+
+221
+00:20:48.260 --> 00:20:54.380
+en valor más grande y esto va a ser el de todos, y entonces lo que vemos aquí es que cuando seamos
+
+222
+00:20:54.380 --> 00:21:01.180
+esa transformación, lo único que estamos haciendo es que estamos generando estos datos, esta matriz
+
+223
+00:21:01.180 --> 00:21:08.860
+B, esta matriz B en este caso tenemos que esos datos estaban representados con respecto a un matriz que
+
+224
+00:21:08.860 --> 00:21:18.060
+era 1, 0, 0, 1, cuando nosotros encontramos esos vectores B lo que pasa que nosotros podemos
+
+225
+00:21:18.060 --> 00:21:31.500
+multiplicar esos puntos que tenemos acá, por la matriz de los vectores que sería B1, B2 y
+
+226
+00:21:31.500 --> 00:21:37.300
+ahora esos puntos que están representados con respecto a este marco de referencia, a que me
+
+227
+00:21:37.300 --> 00:21:42.780
+refiero con esto, esas coordenadas van a solicir las mismas que tenemos aquí, pero si nosotros agarramos
+
+228
+00:21:42.780 --> 00:21:51.540
+estas coordenadas y la multiplicamos por B1, B2 es exactamente lo mismo que hacemos hace rato, esto es
+
+229
+00:21:51.540 --> 00:21:59.140
+podemos decir que una coordenada de estas va a ser igual a la coordenada componente x de la
+
+230
+00:21:59.140 --> 00:22:15.030
+coordenada por B1 más la componente y de esa coordenada y por B2 y esto nos va a dar una coordenada
+
+231
+00:22:16.270 --> 00:22:27.030
+x y prima y y prima que sería la representación de esas coordenadas rojas pero con respecto a este
+
+232
+00:22:27.030 --> 00:22:31.710
+marco de referencia, por ejemplo, esa coordenada que tenemos aquí, vamos a poner que esa distancia de
+
+233
+00:22:31.710 --> 00:22:38.630
+aquí fuera 1,1, entonces esa es la posición 1,1 pero en el marco de referencia pues esto va a ser
+
+234
+00:22:38.630 --> 00:22:46.070
+la coordenada componente y lleva a 0 y la componente x va a ser a 1,1, tiene que ser más o menos raíz de 2,
+
+235
+00:22:46.710 --> 00:22:52.870
+esto es podemos las coordenadas que nosotros tenemos aquí, las coordenadas x y llegue a partir de lo
+
+236
+00:22:52.870 --> 00:22:59.630
+cuatro a los nuestros datos, nosotros podríamos multiplicarnos por la matriz de gemectores y
+
+237
+00:23:00.190 --> 00:23:10.950
+encontrará sus coordenadas con respecto al nuevo sistema rotado y la parte interesante de esta es de que cuando hacemos esto
+
+238
+00:23:10.950 --> 00:23:17.070
+estamos representando los mismos datos pero con respecto al nuevo sistema de coordenadas y la ventaja de ese nuevo sistema
+
+239
+00:23:17.070 --> 00:23:24.310
+de coordenadas es que los ejes corresponden o se ajustan mejor a los datos de tal manera que se minimiza
+
+240
+00:23:25.950 --> 00:23:31.790
+la proyección que hay sobre esto, entonces cuando vemos en este caso decimos bueno yo puedo agarrar y si
+
+241
+00:23:31.790 --> 00:23:38.790
+tenemos datos aquí puedo eliminar la componente v2 de sus datos que yo convertí y ya eliminé una dimensión,
+
+242
+00:23:38.790 --> 00:23:47.390
+cuando tenemos múltiples dimensiones no únicamente 2 y no tenemos 10 o 20 o 100 o 1000 dimensiones,
+
+243
+00:23:47.390 --> 00:23:53.870
+este proceso es muy útil porque nos permite simplificar mucho las cosas, entonces el análisis de
+
+244
+00:23:53.870 --> 00:24:03.620
+p sea y que consiste básicamente tenemos datos a partir de los datos que lo que hacemos
+
+245
+00:24:05.360 --> 00:24:22.440
+calculamos su matriz de cobranza que es la sigma calculamos los
+
+246
+00:24:22.440 --> 00:24:41.000
+hay que los valores y los eigenvectores los eigen valores que usamos representamos con una
+
+247
+00:24:41.000 --> 00:24:52.080
+landa si hay si esos datos tienen en dimensiones en en dimensiones, vemos en en de dimensiones
+
+248
+00:24:52.080 --> 00:25:01.330
+para que se más porque va a darlos para otras cosas en de dimensiones, lo que calculamos en
+
+249
+00:25:01.330 --> 00:25:07.170
+los múltiples de cobranza que va a ser de tamaño de xd que aquí vamos a encontrar calculamos
+
+250
+00:25:07.170 --> 00:25:22.330
+de van a ser de deigen vectores y van a ser deigen vectores, entonces los gem valores son
+
+251
+00:25:22.330 --> 00:25:50.740
+corresponden a la varianza sobre el nuevo marco político ordenadas que está definido por los
+
+252
+00:25:50.740 --> 00:26:04.610
+genvectores de 1, de 2, de 1 hasta vd y los eigenvectores ya no se escribir,
+
+253
+00:26:07.950 --> 00:26:25.280
+eigenvectores, vd y corresponden a definen el nuevo marco de referencia, definen el nuevo marco de
+
+254
+00:26:25.280 --> 00:26:37.610
+referencia y los gem valores corresponden a las varianzas que corresponden a esos marcos de
+
+255
+00:26:37.610 --> 00:27:00.520
+referencia, así como antes teníamos, así como antes teníamos una, tenemos aquí x y y ya que
+
+256
+00:27:00.520 --> 00:27:10.280
+tenemos esta sería la cima x y esta sería la cima y contemos datos como estos, la metrisa
+
+257
+00:27:10.280 --> 00:27:19.580
+de cobranza habíamos quedado, en este caso esta cima tendría una forma como cima x al cuadrado,
+
+258
+00:27:19.580 --> 00:27:29.380
+cima y al cuadrado y aquí iría otro valor, que en este caso sería, debamos que sería roo 1, 2 por
+
+259
+00:27:29.380 --> 00:27:39.500
+cima 1, cima 2, aquí también sería lo mismo, roo 1, 2 por cima 1, signados, cuando nosotros encontramos
+
+260
+00:27:39.500 --> 00:27:48.580
+la metrisa de cobranza, hacemos el mapo y convertimos los datos a nuevo marco de referencia, lo que
+
+261
+00:27:48.580 --> 00:27:57.660
+vamos a encontrar es que la metrisa de cobranza de los datos proyectados aquí van a ser lambda 1,
+
+262
+00:27:58.860 --> 00:28:06.460
+lambda 2 y los términos que están acá van a ser igual a seco, significa que la metrisa de cobranza es
+
+263
+00:28:06.460 --> 00:28:18.700
+mucho más simple, no se manifiesta la correlación, sino que nos quedó una cosa como esta, hasta aquí
+
+264
+00:28:18.700 --> 00:28:24.460
+estamos claros y entonces el objetivo de esto era calcular, si el cuarenta 3a es a cargar, calcular
+
+265
+00:28:24.460 --> 00:28:31.810
+marquiles de cobranza, calcular ejemplores, ejemectores y los ejemectores nos definieron no marco de
+
+266
+00:28:31.810 --> 00:28:36.770
+referencia y en base a los ejem valores que los ejemalores codifican la varianza sobre el nuevo
+
+267
+00:28:36.770 --> 00:28:43.370
+marco de referencia, nosotros podemos decir, bueno, hay algunos, algunas dimensiones que no
+
+268
+00:28:43.370 --> 00:28:49.810
+contribuyen para nada o muy poco a la variación que hay en los datos, entonces el objetivo de PCA
+
+269
+00:28:49.810 --> 00:28:56.690
+es eso, analizamos esos datos que teníamos esos ejemectores y función de los ejemalores asociadas
+
+270
+00:28:56.690 --> 00:29:01.450
+de aquellos que tenían ejem valores pequeñitos, que significaba que tenían varianza pequeña,
+
+271
+00:29:01.450 --> 00:29:09.130
+lo hacíamos simplemente a eliminar y eso nos permitía reducir dimensiones, la pregunta que
+
+272
+00:29:09.130 --> 00:29:14.530
+comentamos un poquito la impresión de la clase estrasada era cuántos vamos a eliminar, cuántos
+
+273
+00:29:14.530 --> 00:29:20.610
+nos vamos a quedar y eso es parte de lo que vamos a discutir el día de hoy, ¿de acuerdo?
+
+274
+00:29:20.610 --> 00:29:27.660
+ella es una pregunta con respecto a esta, fue una pequeña recapitulación de lo que haíamos visto hasta
+
+275
+00:29:27.660 --> 00:29:37.180
+ahorita, hasta ahorita, pregunto, estoy viendo ahorita los comentarios, lo que andré es Arcos,
+
+276
+00:29:37.180 --> 00:29:41.300
+pregunta, hay una experiencia de información con la sequea en vea del marco de referencia a otro,
+
+277
+00:29:41.300 --> 00:29:47.020
+no hay experiencia de información, realmente los datos simplemente se representan con respecto a
+
+278
+00:29:47.020 --> 00:29:52.780
+una nueva macro de referencia y se pueden recuperar todos los datos cuando lo regresamos,
+
+279
+00:29:52.780 --> 00:29:59.260
+cuando quitamos dimensiones, sí puede ver un poco de experiencia de información, pero precisamente
+
+280
+00:30:00.000 --> 00:30:05.880
+esa información que se pierde no es muy representativa de los datos.
+
+281
+00:30:06.440 --> 00:30:09.000
+Entonces, si pudiera haber, cuando eliminamos dinosiones,
+
+282
+00:30:09.240 --> 00:30:11.040
+si pudierías perderse algo de información,
+
+283
+00:30:11.280 --> 00:30:15.000
+propuestamente PCA nos permite eliminar aquella información
+
+284
+00:30:15.240 --> 00:30:16.680
+que es un poco superflua.
+
+285
+00:30:16.880 --> 00:30:20.680
+Entonces, realmente no nos afecta demasiado a un metro de trabajo con esos datos.
+
+286
+00:30:22.160 --> 00:30:24.880
+Algunas otras preguntas que quieren hacer en vivo o algo,
+
+287
+00:30:28.000 --> 00:30:30.200
+antes de que empezamos a revestemos a las lámines,
+
+288
+00:30:30.480 --> 00:30:32.720
+esto fue como una pequeña recapitulación de esto.
+
+289
+00:30:36.760 --> 00:30:38.880
+No hay, bien, tú lo vamos a pasar entonces,
+
+290
+00:30:39.080 --> 00:30:42.360
+siguen ahí porque, díame a alguien levanta la mano o aplauda,
+
+291
+00:30:42.560 --> 00:30:46.080
+no hagan ruido, porque luego me desprojito y no me entero,
+
+292
+00:30:46.280 --> 00:30:47.840
+que siguen ahí o no siguen ahí.
+
+293
+00:30:48.040 --> 00:30:49.320
+Allá en andan, perfecto.
+
+294
+00:30:51.160 --> 00:30:53.960
+Vamos a conectarnos a las lámines.
+
+295
+00:30:54.160 --> 00:31:00.880
+Entonces, esa es la sesión 8 y vamos a hacer técnicas en la prática
+
+296
+00:31:01.560 --> 00:31:07.960
+de PCA, perimitamente entito.
+
+297
+00:31:11.800 --> 00:31:14.800
+La generación es que vamos a hablar de la variante explicada,
+
+298
+00:31:15.000 --> 00:31:19.320
+que se refieren con la explicada, el gráfico de sedimentación y la elección
+
+299
+00:31:19.520 --> 00:31:22.520
+de componentes, como les hicimos cuantos componentes o qué componentes vamos a dar.
+
+300
+00:31:23.560 --> 00:31:27.440
+Vamos a hablar un poquito de interpretación de cargas y viplos.
+
+301
+00:31:27.880 --> 00:31:33.040
+Vamos a hablar un poco de PCA con un kernel para estructuras no lineares,
+
+302
+00:31:33.560 --> 00:31:36.640
+un PCA incremental y arretrizado para datos grandes,
+
+303
+00:31:36.840 --> 00:31:41.320
+donde tenemos muchos datos y en el laboratorio vamos a trabajar
+
+304
+00:31:42.000 --> 00:31:47.520
+PCA con el Sikeyland utilizando información de dígitos.
+
+305
+00:31:50.840 --> 00:31:52.760
+Entonces, vamos a comenzar con esto.
+
+306
+00:31:53.560 --> 00:31:56.200
+Primero viene el caso de variantes explicadas.
+
+307
+00:31:56.320 --> 00:31:57.840
+¿Cuántas componentes bastan?
+
+308
+00:31:58.040 --> 00:32:03.240
+En este caso tenemos un problema, que es el problema de un lado de datos
+
+309
+00:32:03.440 --> 00:32:08.600
+de números que la gente escribía a mano,
+
+310
+00:32:08.800 --> 00:32:11.760
+y es decir, quería hacer un sistema de reconocimiento de dígitos.
+
+311
+00:32:11.960 --> 00:32:18.280
+Quanto dígitos existen o cómo pueden representar esos dígitos
+
+312
+00:32:18.480 --> 00:32:21.680
+y te sugieren agrar más datos donde la gente escribía dígitos a mano
+
+313
+00:32:21.880 --> 00:32:23.880
+y luego perturbaban de clasificados de una manera.
+
+314
+00:32:24.160 --> 00:32:27.440
+Entonces, la base de datos con esa de 1797 dígitos
+
+315
+00:32:27.640 --> 00:32:32.520
+escrito a mano y que fueron digitalizados en una resolución de 8 por 8.
+
+316
+00:32:32.720 --> 00:32:36.920
+Significa que cada dígito o cada dato en nuestra base de datos
+
+317
+00:32:37.120 --> 00:32:39.040
+es de 64 tíxeles.
+
+318
+00:32:40.040 --> 00:32:43.640
+Los píxeles son un tiempo en valor entre 0,255,
+
+319
+00:32:43.840 --> 00:32:46.640
+entonces eso es lo que nosamos convitar.
+
+320
+00:32:49.960 --> 00:32:53.040
+Lo interesante de esto es que cuando nosotros hacemos PCA
+
+321
+00:32:53.200 --> 00:32:59.320
+sobre esta base de datos con dos componentes conservamos el 29%
+
+322
+00:32:59.520 --> 00:33:00.840
+de la variance.
+
+323
+00:33:01.040 --> 00:33:04.080
+En este caso, los dígitos que podemos reconstruir
+
+324
+00:33:04.280 --> 00:33:07.680
+con únicamente esos dos componentes apenas se reconocen.
+
+325
+00:33:07.880 --> 00:33:10.960
+Con 10 dígitos con 10 componentes,
+
+326
+00:33:11.160 --> 00:33:16.600
+se reconoce 74% de la variance y con 29 componentes
+
+327
+00:33:16.800 --> 00:33:20.720
+se reconocen más de lo 25 por 100 de la variance.
+
+328
+00:33:20.880 --> 00:33:25.280
+Y la reconstrucción es casi indicíngible del original.
+
+329
+00:33:25.480 --> 00:33:28.640
+Entonces, si se fijan, 64 píxeles
+
+330
+00:33:28.840 --> 00:33:34.000
+es la variación que son los píxeles que tenemos en nuestros datos
+
+331
+00:33:34.200 --> 00:33:38.040
+y con menos de la mitad de esos píxeles,
+
+332
+00:33:38.240 --> 00:33:43.400
+nosotros podemos con menos de la mitad de esos píxeles,
+
+333
+00:33:43.600 --> 00:33:49.380
+nosotros podríamos representar los mismos datos sin pérdidos.
+
+334
+00:33:49.540 --> 00:33:52.260
+Podríamos ver incluso que eso pudiera funcionar como una técnica
+
+335
+00:33:52.460 --> 00:33:54.620
+para comprimir datos y cierto nuevo.
+
+336
+00:33:54.820 --> 00:33:58.740
+Podemos en vez de requerir 64 píxeles para representar cada dato.
+
+337
+00:33:58.940 --> 00:34:02.300
+Si calculamos la matriz de covarianza y decimos que esta matriz de covarianza
+
+338
+00:34:02.500 --> 00:34:07.060
+representa todos esos números
+
+339
+00:34:07.260 --> 00:34:09.980
+con menos de la mitad que sería 29,
+
+340
+00:34:10.180 --> 00:34:13.860
+le faltan dos para llegar a 32, que es que es la mitad del 64.
+
+341
+00:34:14.060 --> 00:34:16.780
+No a tres para llegar a 32, perdonya, a ser estar.
+
+342
+00:34:16.860 --> 00:34:20.260
+Con tres, le faltan tres píxeles más para llegar a 32.
+
+343
+00:34:20.460 --> 00:34:26.260
+Podríamos representar, reconstruir los datos con el 95% de similitud
+
+344
+00:34:26.460 --> 00:34:31.820
+y la reconstrucción original casi no se distingue.
+
+345
+00:34:32.020 --> 00:34:35.940
+La variación con 29 se mantiene similar hasta...
+
+346
+00:34:36.140 --> 00:34:39.100
+O sea, con el 99 componentes
+
+347
+00:34:40.100 --> 00:34:43.460
+conificamos en el 25% de la reconstrucción.
+
+348
+00:34:43.580 --> 00:34:47.500
+En ese sentido, a la pregunta que hacía este Andrés hace un momento,
+
+349
+00:34:47.700 --> 00:34:52.860
+era que si se pere información, si, en este caso, se puede ir sin perejiformación,
+
+350
+00:34:53.060 --> 00:34:58.660
+pero esa información, lo que nos permite ser, es información que no es tan relevante.
+
+351
+00:34:58.860 --> 00:35:01.220
+En este caso, podamos quitar la mitad de los pizzeres,
+
+352
+00:35:01.420 --> 00:35:03.420
+quitar la mitad de los datos,
+
+353
+00:35:03.620 --> 00:35:07.220
+los valores que almacenamos y con menos de la mitad de los valores,
+
+354
+00:35:07.420 --> 00:35:12.700
+podemos representar como se dice los datos.
+
+355
+00:35:12.820 --> 00:35:16.260
+Una cosa que quizás valga la pena pensar en esto es que,
+
+356
+00:35:16.460 --> 00:35:19.460
+bueno, contemos 64 píxeles,
+
+357
+00:35:19.660 --> 00:35:27.060
+eso nos puede representar cualquier patrón que quepa en una área de 8 por 8.
+
+358
+00:35:27.260 --> 00:35:28.580
+¿Por qué es que podamos comprimirlo?
+
+359
+00:35:28.780 --> 00:35:32.860
+Porque al definir un conjunto de 1797 dígitos
+
+360
+00:35:33.060 --> 00:35:39.500
+estamos haciendo una versión muy pequeña de todos los...
+
+361
+00:35:39.700 --> 00:35:43.540
+de todos los como se dice, de todos los dígitos que podríamos escribir
+
+362
+00:35:43.620 --> 00:35:48.160
+con 64 píxeles.
+
+363
+00:35:48.360 --> 00:35:54.280
+Con 64 píxeles tendríamos 2 a las 64 valores,
+
+364
+00:35:54.480 --> 00:35:57.800
+que es básicamente el mismo número de palabras que tienen acuputador actualmente,
+
+365
+00:35:58.000 --> 00:36:01.440
+pero eso es una cantidad astronómica de combinaciones.
+
+366
+00:36:01.640 --> 00:36:03.040
+Si nosotros quisieramos,
+
+367
+00:36:03.240 --> 00:36:08.000
+simplemente el número de combinaciones que podríamos encontrar con 64 píxeles,
+
+368
+00:36:08.200 --> 00:36:12.000
+cada píxel almacen un valor entre ser y de 155,
+
+369
+00:36:12.120 --> 00:36:18.360
+entonces es una cantidad astronómica el número de cuadros de 8 por 8,
+
+370
+00:36:18.560 --> 00:36:24.120
+donde cada elemento de cuadrado de 8 por 8 tiene un valor entre ser y de 255,
+
+371
+00:36:24.320 --> 00:36:28.720
+es una cantidad brutalmente grande.
+
+372
+00:36:28.920 --> 00:36:33.720
+Y entonces, cuando nosotros tenemos una base de datos de 1797 dígitos,
+
+373
+00:36:33.920 --> 00:36:40.920
+es una pedacito muy pequeño de todos los pociles patrones que podamos meter ahí.
+
+374
+00:36:41.080 --> 00:36:45.680
+Entonces, es normal que podamos eliminar gran parte de mi información,
+
+375
+00:36:45.880 --> 00:36:52.320
+porque estamos mapeando patrones que están definidos en una,
+
+376
+00:36:52.520 --> 00:37:01.320
+ocupan un fragmento único, muy pequeño, de ese espacio de valores gigantesco.
+
+377
+00:37:01.520 --> 00:37:05.840
+Entonces, la pregunta viene...
+
+378
+00:37:06.040 --> 00:37:09.040
+Bueno, aquí en la lámina no es decidido, lo ven,
+
+379
+00:37:09.040 --> 00:37:14.520
+aquí tenemos los dígitos originales, tenemos el 0, el 4 y el 7,
+
+380
+00:37:14.720 --> 00:37:19.760
+y aquí vemos cómo se reconstruyen con K igual a 2, con K igual a 5,
+
+381
+00:37:19.960 --> 00:37:21.960
+con K igual a 10, cada columna es una,
+
+382
+00:37:22.160 --> 00:37:26.080
+como la reconstrucción que haremos con el número de componentes diferentes,
+
+383
+00:37:26.280 --> 00:37:32.890
+y con K igual a 29, pues nos da esto que es más o menos civil a la esto.
+
+384
+00:37:33.090 --> 00:37:36.690
+Entonces, la pregunta es, ¿cuál es el cómo podemos elegir el criterio para elegir el caja?
+
+385
+00:37:36.690 --> 00:37:41.250
+La parte importante que tenemos central, ¿cómo elegimos este valor de caja?
+
+386
+00:37:41.450 --> 00:37:44.730
+¿Qué significan esas componentes?
+
+387
+00:37:44.930 --> 00:37:48.090
+¿Y qué pasa si los datos no son iníales o son muy grandes?
+
+388
+00:37:48.290 --> 00:37:51.500
+¿Qué es el caso que nosotros vamos a hacer?
+
+389
+00:37:51.700 --> 00:37:53.340
+Con ejemplores,
+
+390
+00:37:53.540 --> 00:37:59.060
+contemos la varianza, con el calculamos los ejemplores de la materia de covarianza,
+
+391
+00:37:59.260 --> 00:38:01.380
+tenemos la 1, así hasta la 1,
+
+392
+00:38:01.580 --> 00:38:04.660
+acordemos los ejemplores, como mencioné hace un momento,
+
+393
+00:38:04.780 --> 00:38:06.020
+representaban la varianza,
+
+394
+00:38:06.540 --> 00:38:08.980
+tenemos un ejemplor mayor,
+
+395
+00:38:09.340 --> 00:38:14.300
+hasta un ejemplor de que es el último, que tendrían que es menor que todo.
+
+396
+00:38:14.500 --> 00:38:18.100
+Si agarramos los ejemplores y los ordenamos de esta manera,
+
+397
+00:38:19.460 --> 00:38:23.660
+podemos encontrar que es la proporción de cada componente.
+
+398
+00:38:23.860 --> 00:38:27.020
+Esto es, decimos, la componente j,
+
+399
+00:38:27.220 --> 00:38:31.060
+tenemos de componentes diferentes desde 1 hasta A,
+
+400
+00:38:31.100 --> 00:38:35.180
+y el componente j va a ser igual a su lambda
+
+401
+00:38:35.380 --> 00:38:38.860
+entre la sumatoria de todas las lambas.
+
+402
+00:38:39.060 --> 00:38:41.980
+Eso que va a ser que la sumatoria de todos estos componentes
+
+403
+00:38:42.180 --> 00:38:44.060
+eventualmente sea igual a 1.
+
+404
+00:38:44.260 --> 00:38:47.140
+Vamos a hacer un ejemplo para que les crees esto claro.
+
+405
+00:38:47.340 --> 00:38:50.500
+Cuando tenemos un conjunto de valores,
+
+406
+00:38:51.500 --> 00:38:54.420
+por ejemplo tenemos un conjunto de valores
+
+407
+00:38:54.740 --> 00:38:56.580
+y nos deteneros, por ejemplo,
+
+408
+00:38:56.780 --> 00:39:05.140
+7, 2, 9, 4, 1, 6.
+
+409
+00:39:05.340 --> 00:39:09.740
+Decimos, cuál es de esos valores es el más importante.
+
+410
+00:39:09.940 --> 00:39:12.900
+Una cosa que nosotros podremos hacer sería simplemente
+
+411
+00:39:13.100 --> 00:39:14.900
+sumar todos sus valores.
+
+412
+00:39:15.100 --> 00:39:18.060
+Y estos valores cuantos nos dan en la suma,
+
+413
+00:39:18.260 --> 00:39:23.140
+nos da 7 más 2 más 9, 9 más 9, 9 más 9, 8, 18, 18 más 4, 22,
+
+414
+00:39:23.260 --> 00:39:27.460
+22 más 6 más 8, 28 y nos da 29.
+
+415
+00:39:27.660 --> 00:39:32.220
+29 no me gusta, vamos a decir, 29,
+
+416
+00:39:32.420 --> 00:39:48.260
+nos falta 1, vamos a hacer que este sea 29 más 12.
+
+417
+00:39:48.460 --> 00:39:50.460
+Ahora sí,
+
+418
+00:39:50.660 --> 00:39:54.660
+12 más 6 son 18, 18 más 4, 22
+
+419
+00:39:54.860 --> 00:39:58.500
+y aquí tenemos 7 más 12, 19 más 9 son 18.
+
+420
+00:39:58.700 --> 00:40:00.860
+Esto nos va a dar 40, ¿no?
+
+421
+00:40:00.980 --> 00:40:04.460
+De sus tres son 18 y esos de aquí son
+
+422
+00:40:05.660 --> 00:40:08.860
+22 y 18 más 22 nos va a dar 40.
+
+423
+00:40:09.060 --> 00:40:10.700
+Esto es una teoría más 40.
+
+424
+00:40:10.900 --> 00:40:12.460
+La pregunta es,
+
+425
+00:40:12.660 --> 00:40:15.500
+imagínamos, ¿no es que esta es lambda 1,
+
+426
+00:40:15.700 --> 00:40:17.100
+este es lambda 2,
+
+427
+00:40:17.300 --> 00:40:20.940
+así pasa lambda 1, 2, 3, 4, 5, 6,
+
+428
+00:40:21.140 --> 00:40:21.940
+lambda 6.
+
+429
+00:40:22.140 --> 00:40:24.180
+Lo que nos está diciendo es que tanto peso
+
+430
+00:40:24.380 --> 00:40:27.620
+tienen cada uno de sus valores con respecto a todo esto.
+
+431
+00:40:27.700 --> 00:40:29.940
+Socorro, acordémonos que la lambda ahorita
+
+432
+00:40:30.140 --> 00:40:32.820
+era no correspondía a la variancia.
+
+433
+00:40:33.020 --> 00:40:35.020
+Entonces lo que estamos haciendo es que estamos,
+
+434
+00:40:35.220 --> 00:40:37.820
+lo que queremos crear es un ínice para cada uno.
+
+435
+00:40:38.020 --> 00:40:39.020
+Entonces, bueno,
+
+436
+00:40:39.220 --> 00:40:44.220
+el peso del primero sería 7 entre la sumatoria de todos que es 40,
+
+437
+00:40:44.420 --> 00:40:47.420
+7, 40 es el peso que le daríamos al primero,
+
+438
+00:40:47.620 --> 00:40:50.340
+2, 40 sería el que le daríamos al segundo,
+
+439
+00:40:50.540 --> 00:40:54.260
+9, 40 sería el que le daríamos al tercero,
+
+440
+00:40:54.460 --> 00:40:57.380
+4, 40, le daríamos al segundo
+
+441
+00:40:57.380 --> 00:41:03.140
+y 12, 40 es el que le daríamos al quinto
+
+442
+00:41:03.340 --> 00:41:07.540
+y le daríamos por último 6, 40, salut.
+
+443
+00:41:07.740 --> 00:41:12.140
+Entonces, ellas son valores que ya forman una porción.
+
+444
+00:41:12.340 --> 00:41:16.940
+Estos, todos sus valores tienen un valor entre 0 y 1.
+
+445
+00:41:17.140 --> 00:41:18.260
+Si multiplicáramos,
+
+446
+00:41:18.460 --> 00:41:20.220
+se soldamos todos esos valores,
+
+447
+00:41:20.420 --> 00:41:22.540
+hacemos la sumatoria de todos esos valores,
+
+448
+00:41:22.740 --> 00:41:27.560
+lo que vamos a obtener es el valor de 1.
+
+449
+00:41:27.760 --> 00:41:29.480
+Y si lo multiplicamos por 100,
+
+450
+00:41:29.680 --> 00:41:31.240
+lo que nos va a dar cada uno de sus valores
+
+451
+00:41:31.240 --> 00:41:38.280
+es el porcentaje de que es tan importante cada uno de sus valores.
+
+452
+00:41:38.480 --> 00:41:45.330
+Y eso es lo que estamos haciendo aquí.
+
+453
+00:41:45.530 --> 00:41:48.530
+Queremos decir la proporción del componente.
+
+454
+00:41:48.730 --> 00:41:50.810
+Y aquí decimos esta roda de k,
+
+455
+00:41:51.010 --> 00:41:58.460
+que sería, bueno, el roda de k va a ser igual a 1.
+
+456
+00:41:58.660 --> 00:42:01.500
+Aquí esa ajuta de k no sé qué la poseí,
+
+457
+00:42:01.700 --> 00:42:04.380
+pero básicamente lo que es que la sumatoria de todo esto
+
+458
+00:42:04.460 --> 00:42:06.540
+va a ser igual a 1,
+
+459
+00:42:06.740 --> 00:42:10.780
+menos jota de k entre la trasa de s.
+
+460
+00:42:19.620 --> 00:42:21.940
+OK, es que aquí estamos haciendo la sub,
+
+461
+00:42:22.140 --> 00:42:26.540
+cuando lo hacemos para con respecto a k, el k de cimo elemento,
+
+462
+00:42:26.740 --> 00:42:30.100
+esto es básicamente los valores de j de k
+
+463
+00:42:30.300 --> 00:42:33.180
+que tendríamos para cada una de esas cosas.
+
+464
+00:42:33.380 --> 00:42:35.380
+Lo importante es que cuando lo hacemos con todos,
+
+465
+00:42:35.580 --> 00:42:38.780
+si sumamos esto para todos los valores de nos debe dar 1
+
+466
+00:42:38.980 --> 00:42:41.500
+y si se haremos esto para no tener todos los valores
+
+467
+00:42:41.580 --> 00:42:43.180
+sino únicamente k.
+
+468
+00:42:43.380 --> 00:42:46.140
+Si es que no es la jota que va a ser la subatoria de bajo,
+
+469
+00:42:46.340 --> 00:42:49.900
+va desde 1 hasta de y es desde j hasta k.
+
+470
+00:42:50.100 --> 00:42:52.220
+Esto lo podemos calcular como 1,
+
+471
+00:42:52.420 --> 00:42:54.780
+menos la sumatoria de las j,
+
+472
+00:42:54.980 --> 00:42:59.460
+se cuantas j de k tenemos aquí entre la trasa de s.
+
+473
+00:42:59.660 --> 00:43:01.500
+Ro de k es la varianza acumulada,
+
+474
+00:43:01.700 --> 00:43:05.260
+1 menos pk es el error de reconstrucción relativo
+
+475
+00:43:05.460 --> 00:43:08.020
+y hay una en Sakillden,
+
+476
+00:43:08.020 --> 00:43:10.740
+conocemos la método de pca,
+
+477
+00:43:10.940 --> 00:43:13.740
+encontramos este explain variance ratio,
+
+478
+00:43:13.940 --> 00:43:21.550
+que es la que se llama la representación de estos datos.
+
+479
+00:43:21.750 --> 00:43:27.790
+Vamos a verlo rápidamente en la lamina del curso de la semana anterior
+
+480
+00:43:27.990 --> 00:43:34.110
+que tenemos ahí el notebook asociado,
+
+481
+00:43:34.310 --> 00:43:35.710
+permita también un segundo,
+
+482
+00:43:59.620 --> 00:44:14.060
+nos da un sal a la sesión 7,
+
+483
+00:44:14.260 --> 00:44:21.300
+si vamos a lo último que es el pca
+
+484
+00:44:21.300 --> 00:44:38.060
+y aquí lo que viene es este último caso,
+
+485
+00:44:38.260 --> 00:44:45.770
+que es la varianza explicada,
+
+486
+00:44:45.970 --> 00:44:51.690
+que es explain variance ratio,
+
+487
+00:44:51.890 --> 00:45:13.310
+que es lo que estábamos mostrando aquí en el último ejemplo.
+
+488
+00:45:13.510 --> 00:45:17.710
+Entonces, esto lo que nos está diciendo,
+
+489
+00:45:17.910 --> 00:45:20.590
+esto de aquí es el porcentaje de cómo se asocian,
+
+490
+00:45:20.790 --> 00:45:23.110
+por ejemplo, el primero, el que es más importante,
+
+491
+00:45:23.110 --> 00:45:28.110
+tiene punto 332 y así sucesivamente.
+
+492
+00:45:28.310 --> 00:45:32.070
+Si nosotros hicieramos la sumatoria de todos estos valores,
+
+493
+00:45:35.280 --> 00:45:37.920
+ponemos aquí en ep.tum,
+
+494
+00:45:38.120 --> 00:45:49.830
+y nos tiene la suma de todos estos valores,
+
+495
+00:45:50.030 --> 00:45:51.630
+lo que comprendríamos,
+
+496
+00:45:51.830 --> 00:45:54.230
+me equivoqué en algo,
+
+497
+00:45:54.430 --> 00:46:03.300
+a la vez que tengo un doble para empezar,
+
+498
+00:46:06.740 --> 00:46:13.560
+permiten de menos segundos,
+
+499
+00:46:13.560 --> 00:46:17.960
+la sumatoria de todos esos nos dio punto 99,
+
+500
+00:46:18.160 --> 00:46:21.560
+y eso es porque le puse round 3 y se lo dejarás en el round
+
+501
+00:46:21.760 --> 00:46:25.160
+no sin primiría el valor de 1.
+
+502
+00:46:25.360 --> 00:46:27.560
+Entonces, esto nos referimos con esto.
+
+503
+00:46:27.760 --> 00:46:30.360
+Como se dice,
+
+504
+00:46:30.560 --> 00:46:33.760
+el explain variance ratio
+
+505
+00:46:33.960 --> 00:46:36.360
+es básicamente la información de las varianzas
+
+506
+00:46:36.560 --> 00:46:38.560
+ya ponderada en términos
+
+507
+00:46:38.760 --> 00:46:40.960
+de qué tan importante es con respecto a ellas.
+
+508
+00:46:41.160 --> 00:46:42.960
+Entonces, lo importante es que estos valores
+
+509
+00:46:43.160 --> 00:46:45.360
+nos podemos usar como un peso de decir
+
+510
+00:46:45.560 --> 00:46:49.160
+qué tan importante es esta dimensión,
+
+511
+00:46:49.360 --> 00:46:50.360
+nos dice,
+
+512
+00:46:50.560 --> 00:46:54.760
+cuánta variación carga y esta dimensión con respecto a las demás.
+
+513
+00:46:54.960 --> 00:46:56.560
+Entonces, esta car podemos decir que esta,
+
+514
+00:46:56.760 --> 00:46:58.560
+la primera dimensión,
+
+515
+00:46:58.760 --> 00:47:02.760
+la primera, la dimensión asociada a este valor
+
+516
+00:47:02.960 --> 00:47:06.360
+carga con el 36.2 por ciento de los datos.
+
+517
+00:47:06.560 --> 00:47:10.360
+La siguiente carga con el 19.2 por ciento de los datos,
+
+518
+00:47:10.360 --> 00:47:13.560
+la tercera carga del 11.1 por ciento de los datos
+
+519
+00:47:13.760 --> 00:47:17.360
+y para eso nos sirve la suma acumulada de esta cantidad.
+
+520
+00:47:17.560 --> 00:47:23.160
+Nosotros hacemos la suma acumulada de sus datos que tenemos aquí.
+
+521
+00:47:23.360 --> 00:47:29.130
+No solo si no la suma acumulada,
+
+522
+00:47:29.330 --> 00:47:32.330
+esto es como sumo, qué es lo que hace?
+
+523
+00:47:32.530 --> 00:47:34.730
+Lo que hace es que du, primero nos muestra el primero,
+
+524
+00:47:34.930 --> 00:47:36.530
+el segundo la suma de los primeros dos,
+
+525
+00:47:36.730 --> 00:47:38.730
+el tercer es la primera de los primeros tres y eso es
+
+526
+00:47:38.930 --> 00:47:40.530
+sucesivamente.
+
+527
+00:47:40.730 --> 00:47:43.130
+Esto lo podemos interpretar como que
+
+528
+00:47:43.130 --> 00:47:45.930
+la primera dimensión, la más importante,
+
+529
+00:47:46.130 --> 00:47:50.730
+abarca el 36 por ciento de la variación que hay en los datos.
+
+530
+00:47:50.930 --> 00:47:52.730
+Si contomamos las dos juntas,
+
+531
+00:47:52.930 --> 00:47:58.770
+nos va a abarcar el 55 por ciento de la variación que hay en los datos.
+
+532
+00:47:58.970 --> 00:48:00.570
+Si agarramos las tres primeras,
+
+533
+00:48:00.770 --> 00:48:03.170
+nos acargan el 66 por ciento de la variación,
+
+534
+00:48:03.370 --> 00:48:08.170
+si agarramos las cuatro primeras hasta el 73 y así sucesivamente.
+
+535
+00:48:08.370 --> 00:48:10.570
+Se fijan cuando llegamos a 90 por ciento,
+
+536
+00:48:10.570 --> 00:48:13.370
+cuando tenemos,
+
+537
+00:48:13.570 --> 00:48:16.570
+¿cuántos son los ocho con ocho dimensiones?
+
+538
+00:48:16.770 --> 00:48:24.460
+Tenemos a representar a 90 por ciento de la variación que tenemos en los datos.
+
+539
+00:48:24.660 --> 00:48:27.260
+Y entonces la pregunta es cuál es el valor de qué voy a usar.
+
+540
+00:48:27.460 --> 00:48:30.260
+Voy a tomar nada más una, dos, tres, cuatro.
+
+541
+00:48:30.460 --> 00:48:32.860
+Vienen casos que quisieramos tener un límite.
+
+542
+00:48:33.060 --> 00:48:36.660
+Bueno, yo quiero tener hasta el 95 por ciento de la variación
+
+543
+00:48:36.860 --> 00:48:41.060
+representada, tendría que utilizar hasta esta ca,
+
+544
+00:48:41.060 --> 00:48:44.060
+una ca igual a este suelta 13,
+
+545
+00:48:44.260 --> 00:48:47.260
+esto va a ser igual a 9, no?
+
+546
+00:48:47.460 --> 00:48:50.060
+9, 10, 11, 12, no, 10.
+
+547
+00:48:50.260 --> 00:48:54.660
+Estaríamos a las 10 primeras dimensiones para calcular al menos en los
+
+548
+00:48:54.860 --> 00:48:56.460
+95 por ciento de los datos.
+
+549
+00:48:56.660 --> 00:49:00.260
+O podemos agarrar a 9 si quisieramos casi el lo de
+
+550
+00:49:00.460 --> 00:49:02.260
+95 por ciento de los datos.
+
+551
+00:49:02.460 --> 00:49:04.060
+No sé si queda claro esto.
+
+552
+00:49:10.950 --> 00:49:12.350
+Una duda profe.
+
+553
+00:49:12.550 --> 00:49:13.350
+Sí.
+
+554
+00:49:13.350 --> 00:49:17.150
+El la suma acumulada siempre va de mayor a menor,
+
+555
+00:49:17.350 --> 00:49:18.150
+siempre.
+
+556
+00:49:18.350 --> 00:49:21.750
+Sí, generalmente, las funciones de envencador y la a cheque está ahí.
+
+557
+00:49:21.950 --> 00:49:27.750
+Nos regresa siempre en los genvecores asociados de mayor a menor.
+
+558
+00:49:27.950 --> 00:49:34.350
+Entonces de el y p sea, el p sea, la función, la la clase p sea o los objetos
+
+559
+00:49:34.550 --> 00:49:38.550
+p sea de un pie, a perdón mi equivocera pantalla.
+
+560
+00:49:38.550 --> 00:49:46.150
+Los objetos en un pie de p sea no me acuerdas exactamente.
+
+561
+00:49:46.350 --> 00:49:51.550
+Pero puedes ver los valores que te van en los que ponemos aquí,
+
+562
+00:49:51.750 --> 00:50:03.100
+el p sea aquí nos dice,
+
+563
+00:50:03.300 --> 00:50:07.700
+hay no te lo muestra aquí con no podemos verlo todo porque no es un
+
+564
+00:50:07.900 --> 00:50:09.300
+garantía tan iterativo eso como no.
+
+565
+00:50:09.300 --> 00:50:15.900
+Ah, no sé, parece que sí está pero las tributos que nos deja son aquí
+
+566
+00:50:16.100 --> 00:50:26.920
+están.
+
+567
+00:50:27.120 --> 00:50:41.870
+Estas son los métodos que tiene la clase.
+
+568
+00:50:42.070 --> 00:50:44.870
+No parece aquí, pero bueno, los puedo averiguar después,
+
+569
+00:50:45.070 --> 00:50:48.070
+pero así no se es explícito con otras partes,
+
+570
+00:50:48.270 --> 00:50:50.670
+pero.
+
+571
+00:50:50.870 --> 00:50:55.070
+Lo que sí hacemos es de que las variados que se que se almacen a
+
+572
+00:50:55.270 --> 00:50:59.070
+los pueden tu pregunta si se regresan en orden y si para se consideran en
+
+573
+00:50:59.070 --> 00:51:03.670
+orden o en ese caso consideramos al primero a la más importante y y
+
+574
+00:51:03.870 --> 00:51:07.900
+posteriormente a las menos menos importante.
+
+575
+00:51:08.100 --> 00:51:09.500
+No sé, gracias.
+
+576
+00:51:09.700 --> 00:51:18.100
+OK, en caso, a bien, si le ponemos p sea y le ponemos en components igual a
+
+577
+00:51:18.300 --> 00:51:22.900
+ser punto 95, es una forma alternativa de llamar algo y se conserva
+
+578
+00:51:23.100 --> 00:51:26.500
+los componentes de traes para el 95 por ciento de la varianza.
+
+579
+00:51:26.700 --> 00:51:29.700
+Vamos a probar esto se quiere.
+
+580
+00:51:29.900 --> 00:51:32.700
+Lo podemos, oye, alguien iba a decir algo.
+
+581
+00:51:32.700 --> 00:51:37.500
+Yo profe una pregunta ahí, cuando hablamos de.
+
+582
+00:51:37.700 --> 00:51:45.100
+Hubrilo de la varianza de de los datos se habla sobre la varianza de una
+
+583
+00:51:45.300 --> 00:51:50.700
+variable de nuestro dataset o de de nuestras componentes ahí no estoy alcanzando
+
+584
+00:51:50.900 --> 00:51:52.100
+a entender.
+
+585
+00:51:52.300 --> 00:51:53.900
+O sea,
+
+586
+00:51:54.100 --> 00:51:59.100
+cuando hablamos de de la conteno en los datos de conjunto de datos,
+
+587
+00:51:59.100 --> 00:52:02.300
+utilizamos p sea, lo que hace p sea que consprio la matriz de
+
+588
+00:52:02.500 --> 00:52:06.500
+cobalianza y se habrá ahí que alcula los ejembectores y
+
+589
+00:52:06.700 --> 00:52:07.500
+en valores, ¿no?
+
+590
+00:52:07.700 --> 00:52:10.500
+Entonces, si tenemos cinturudatos, son de de dimensiones,
+
+591
+00:52:10.700 --> 00:52:15.700
+vamos a calcular una matriz de de una matriz de de una matriz de
+
+592
+00:52:15.900 --> 00:52:20.700
+de ejembectores que va a ser de de por de y una y de ejemplores
+
+593
+00:52:20.900 --> 00:52:21.900
+diferentes.
+
+594
+00:52:22.100 --> 00:52:25.300
+Entonces, con baramos de los componentes, nos estamos refiriendo a
+
+595
+00:52:25.300 --> 00:52:28.500
+los a los ejes nuevos donde estamos proyectando los datos.
+
+596
+00:52:28.700 --> 00:52:32.700
+Por ejemplo, en el caso que estábamos viendo hace ratito acá.
+
+597
+00:52:33.700 --> 00:52:36.700
+En ese caso teníamos una matriz que tiene dos dimensiones,
+
+598
+00:52:36.900 --> 00:52:38.500
+entonces tendríamos dos componentes.
+
+599
+00:52:38.700 --> 00:52:42.700
+Cuando calculamos los ejembectores de la matriz de cobalianza de
+
+600
+00:52:42.900 --> 00:52:47.500
+sus datos, nos dola dos dos dos de ejemectores que van a ser
+
+601
+00:52:47.700 --> 00:52:51.700
+ese ejembecto y que nos da un poco de la forma de que se
+
+602
+00:52:51.700 --> 00:52:55.500
+hacía los los ejemplores que van a ser ese ejembecto y este
+
+603
+00:52:55.700 --> 00:52:56.500
+otro ejembecto.
+
+604
+00:52:56.700 --> 00:53:00.300
+Cada uno de esos ejembectores lo que estamos de denominando
+
+605
+00:53:00.500 --> 00:53:02.900
+como componentes.
+
+606
+00:53:03.100 --> 00:53:05.900
+Y decimos principales, anágenes de componentes principales,
+
+607
+00:53:06.100 --> 00:53:09.300
+porque los ordenamos en función de la varianza que representa
+
+608
+00:53:09.500 --> 00:53:13.700
+cada uno, usualmente el primero, el primer ejembector,
+
+609
+00:53:13.900 --> 00:53:16.500
+es el que corresponde la lambda más grandes, eso es la varianza
+
+610
+00:53:16.700 --> 00:53:17.500
+más grandes.
+
+611
+00:53:17.500 --> 00:53:21.900
+Al segundo ejembector le corresponde la siguiente más grande
+
+612
+00:53:22.100 --> 00:53:22.900
+y así sucediendo.
+
+613
+00:53:23.100 --> 00:53:25.100
+Entonces, cuando referimos a componentes,
+
+614
+00:53:25.300 --> 00:53:28.100
+nos referimos al espacio donde estamos,
+
+615
+00:53:28.300 --> 00:53:32.100
+donde movimos los datos para que pudiéramos eliminar dimensiones.
+
+616
+00:53:32.300 --> 00:53:34.700
+No sé si queda claro.
+
+617
+00:53:34.900 --> 00:53:37.500
+Sí, sí, esa parte se me queda claro.
+
+618
+00:53:37.700 --> 00:53:40.300
+La parte que creo que todavía no hago el macho es
+
+619
+00:53:40.500 --> 00:53:44.900
+esa varianza sale de la información que tenemos de el dataset
+
+620
+00:53:45.100 --> 00:53:46.300
+o esa varianza.
+
+621
+00:53:46.300 --> 00:53:49.700
+Sí, esa varianza, esa varianza que sobre la cual calcó la
+
+622
+00:53:49.900 --> 00:53:52.900
+mostrado esto, sale de la otra suerte, que había una formula
+
+623
+00:53:53.100 --> 00:53:56.500
+que era esta matriz de covarianza,
+
+624
+00:53:56.700 --> 00:54:04.100
+igual a uno entre N minus 1 por X menos X barra
+
+625
+00:54:04.300 --> 00:54:08.500
+por X menos X barra
+
+626
+00:54:08.700 --> 00:54:09.900
+transpuesta.
+
+627
+00:54:10.100 --> 00:54:13.100
+Cada indicado en esa llena la sumatoria, perdón,
+
+628
+00:54:13.300 --> 00:54:14.500
+por la sumatoria, esto.
+
+629
+00:54:14.500 --> 00:54:17.500
+Entonces, cada una de estas sumatoria,
+
+630
+00:54:17.700 --> 00:54:21.900
+que va desde Y igual a 1 hasta N,
+
+631
+00:54:22.100 --> 00:54:24.500
+cada uno de estos elementos viene de los datos.
+
+632
+00:54:24.700 --> 00:54:27.500
+La X barra es el vector o promedio de nuestros datos
+
+633
+00:54:27.700 --> 00:54:31.900
+y esto sería cada una de esas de aquí es una X y
+
+634
+00:54:32.100 --> 00:54:34.100
+que es cada uno de los datos.
+
+635
+00:54:34.300 --> 00:54:37.900
+Entonces, esa varianza la calculamos a partir de los datos.
+
+636
+00:54:38.100 --> 00:54:40.900
+Lo bonito en cierto modo de TCA, TCA,
+
+637
+00:54:40.900 --> 00:54:43.100
+así como está, sólo requiere tres cosas.
+
+638
+00:54:43.300 --> 00:54:47.300
+Tenemos un conjunto de datos, calculamos un promedio
+
+639
+00:54:47.500 --> 00:54:50.100
+después que calculamos la matriz de covarianza
+
+640
+00:54:50.300 --> 00:54:53.300
+y lo calculamos sus ejemectores propios y valoros propios.
+
+641
+00:54:53.500 --> 00:54:57.500
+Sus ejemectores e ejem valores, que eso invoca a una función.
+
+642
+00:54:57.700 --> 00:54:59.500
+No tenemos que implementar lo amamos y lo que lleve funciones
+
+643
+00:54:59.700 --> 00:55:02.900
+que lo hacen y nos quedamos regresas a un conjunto de
+
+644
+00:55:03.100 --> 00:55:05.800
+pequeñectores que básicamente en lo que los opciones es
+
+645
+00:55:06.000 --> 00:55:08.700
+conjunto de ejemectores es un nuevo marco de referencia,
+
+646
+00:55:08.700 --> 00:55:11.700
+un nuevo conjunto de componentes sobre el cual podemos proyectar
+
+647
+00:55:11.900 --> 00:55:15.500
+los datos para proyectar los datos es como le decía,
+
+648
+00:55:15.700 --> 00:55:18.100
+o sea, no lo hacemos nosotros lo hace TCA,
+
+649
+00:55:18.300 --> 00:55:21.300
+pero lo que hacemos es multiplicar esa matriz
+
+650
+00:55:21.500 --> 00:55:23.700
+y la disformación por nuestros datos y lo que hace es que
+
+651
+00:55:23.900 --> 00:55:26.600
+los mueve a las nuevos marcos de referencia donde podemos
+
+652
+00:55:26.800 --> 00:55:27.800
+trabajas.
+
+653
+00:55:28.000 --> 00:55:30.680
+No sé si quedó clara.
+
+654
+00:55:30.880 --> 00:55:33.080
+Sí, sí, sí, propie ahí, por ejemplo,
+
+655
+00:55:33.280 --> 00:55:38.280
+podríamos tener una variable categórica ordenada,
+
+656
+00:55:38.280 --> 00:55:43.680
+o sea, de alumnos de primero, segundo, que se ha dado y
+
+657
+00:55:43.880 --> 00:55:48.880
+podríamos decir que esa componente de grado tiene poca
+
+658
+00:55:49.080 --> 00:55:49.680
+variancia, ¿no?
+
+659
+00:55:49.880 --> 00:55:53.280
+Porque son es ordenada o no sé,
+
+660
+00:55:53.480 --> 00:55:54.480
+¿me lo estoy imaginando?
+
+661
+00:55:54.680 --> 00:55:56.680
+No, sólo hay tres valores posibles.
+
+662
+00:55:56.880 --> 00:55:57.680
+Exacto.
+
+663
+00:55:57.880 --> 00:56:01.880
+Entonces, esa, tal vez en nuestro análisis pudiera ser descartada,
+
+664
+00:56:02.080 --> 00:56:02.880
+¿no?
+
+665
+00:56:03.080 --> 00:56:06.480
+Sí, sí, hay otras variantes que son que tienen mayor variación.
+
+666
+00:56:06.480 --> 00:56:09.480
+Entonces, quizás, si esa variancia la podremos estudiar
+
+667
+00:56:09.680 --> 00:56:11.680
+muy datos, que tuvieron, por ejemplo, son alumnos,
+
+668
+00:56:11.880 --> 00:56:15.880
+entonces tienes registrado, no sé, calificación de tal
+
+669
+00:56:16.080 --> 00:56:20.080
+materia, calificación de tal materia, su altura, su peso,
+
+670
+00:56:20.280 --> 00:56:26.080
+su, como se dice, su edad y eso cada una cantidad de tiene
+
+671
+00:56:26.280 --> 00:56:27.280
+variaciones diferentes.
+
+672
+00:56:27.480 --> 00:56:30.480
+En este caso, si va en primero, segundo, tercer grado,
+
+673
+00:56:30.680 --> 00:56:33.680
+dentro de va a ser una materia, va a ser una variable que
+
+674
+00:56:33.680 --> 00:56:36.680
+está en un corrocinada con la edad, va a ser que todos los
+
+675
+00:56:36.880 --> 00:56:39.680
+deprimedos son niños que están entre, bueno, siempre son
+
+676
+00:56:39.880 --> 00:56:44.680
+yo, ni dos secundarias entre 11 y 13 años, los de segundo
+
+677
+00:56:44.880 --> 00:56:47.680
+van a estar entre 12 y 14 años, el tercero van a estar
+
+678
+00:56:47.880 --> 00:56:51.880
+entre 14 y 16 años.
+
+679
+00:56:52.080 --> 00:56:55.680
+Entonces, si la variación es menor y quizás posiblemente
+
+680
+00:56:55.880 --> 00:56:58.680
+llevo sus relaciones entre ellas y una no se refleje tanto,
+
+681
+00:56:58.880 --> 00:57:02.480
+pero sí, eso nos referimos básicamente.
+
+682
+00:57:02.480 --> 00:57:04.280
+Y de acuerdo gracias por la.
+
+683
+00:57:04.480 --> 00:57:05.880
+Ok, perfecto.
+
+684
+00:57:06.080 --> 00:57:08.880
+Entonces seguimos, pero fue buena pregunta, esa es creo que
+
+685
+00:57:09.080 --> 00:57:13.680
+espero que saben qué no conecte mi computadora a la luz y se
+
+686
+00:57:13.880 --> 00:57:17.080
+me está acabando, la va a tener un segundo.
+
+687
+00:57:17.280 --> 00:57:19.280
+Intrañente.
+
+688
+00:57:19.480 --> 00:57:27.910
+Cinco segundos porque tengo que encarnadora más y ahora sí,
+
+689
+00:57:28.110 --> 00:57:33.110
+aquí estamos ya con conectado al recorrido.
+
+690
+00:57:33.110 --> 00:57:37.110
+Bien, entonces seguimos con esto, entonces le decía pc
+
+691
+00:57:37.310 --> 00:57:40.310
+component, si le ponemos n componentes igual a algo, esto va
+
+692
+00:57:40.510 --> 00:57:43.510
+a calcular únicamente los componentes requeridos para el
+
+693
+00:57:43.710 --> 00:57:45.510
+95 por ciento de los datos, ¿no?
+
+694
+00:57:45.710 --> 00:57:47.710
+Y lo que quería hacer era que lo probamos acá, podemos
+
+695
+00:57:47.910 --> 00:57:54.710
+ponerle aquí pca y le ponemos n, n y un bajo component a
+
+696
+00:57:54.910 --> 00:58:02.710
+que hice n y un bajo component igual
+
+697
+00:58:04.490 --> 00:58:34.200
+a 0.95, pero que esto, por alguna razón,
+
+698
+00:58:34.400 --> 00:58:35.400
+está funcionando.
+
+699
+00:58:35.600 --> 00:58:41.760
+Están.
+
+700
+00:58:41.960 --> 00:58:45.360
+Y entonces, si están ahorita nada más nos muestra,
+
+701
+00:58:45.560 --> 00:58:48.360
+al momento de decir que no muestra la suma de esplace para
+
+702
+00:58:48.560 --> 00:58:53.160
+el ratio, sólo nos considera uno, dos, tres, cuatro,
+
+703
+00:58:53.360 --> 00:58:57.360
+cinco, seis, siete, ocho, nueve, diez,
+
+704
+00:58:57.560 --> 00:59:02.560
+11, nos considera únicamente 11, 11, como se llama,
+
+705
+00:59:02.760 --> 00:59:06.360
+11, no, nos considero uno, dos, tres, cuatro, cinco,
+
+706
+00:59:06.560 --> 00:59:09.360
+seis, siete, ocho, nueve, diez, que era que le decía hace
+
+707
+00:59:09.560 --> 00:59:12.160
+rato que nos podía regresar eso.
+
+708
+00:59:12.360 --> 00:59:14.360
+No, eso es un solo un shortcode, como si bueno, quiero que
+
+709
+00:59:14.560 --> 00:59:18.360
+me dejes no los no, no todos los dimensiones, sino únicamente
+
+710
+00:59:18.560 --> 00:59:22.560
+que ellos que sean se requieran para representar el 95 por
+
+711
+00:59:22.760 --> 00:59:23.360
+ciento de la variación.
+
+712
+00:59:23.560 --> 00:59:30.270
+Si le vio a una fuerte aquí, 50, nos marcaría que para 50
+
+713
+00:59:30.270 --> 00:59:34.070
+por ciento sólo requerimos dos componentes.
+
+714
+00:59:34.270 --> 00:59:39.270
+En este caso aquí es los funciones, no funcionan bien,
+
+715
+00:59:39.470 --> 00:59:42.270
+porque no está cercando contra,
+
+716
+00:59:44.870 --> 00:59:47.470
+les está comparando con cosas que tienen,
+
+717
+00:59:47.670 --> 00:59:50.670
+las sumes tienen que ser las dimensiones completas y por
+
+718
+00:59:50.870 --> 00:59:52.870
+eso no funciona, pero bueno, eso es básicamente sólo una
+
+719
+00:59:53.070 --> 00:59:56.270
+forma un shortcode que podemos hacer para trabajar con eso,
+
+720
+00:59:56.470 --> 00:59:57.070
+no?
+
+721
+00:59:57.070 --> 00:59:59.870
+Si lo ponemos así es con todas las dimensiones.
+
+722
+01:00:01.070 --> 01:00:17.080
+regresamos a nuestros domínos, entonces con esos los criterios que podemos usar para elegir el valor de cal.
+
+723
+01:00:17.080 --> 01:00:26.320
+Podemos utilizar el umbral de la variance, decimos que tenemos que elegir una varianza que sea la menor ca,
+
+724
+01:00:26.320 --> 01:00:32.040
+tal que la sumatoria acumulada sea mayor que el 80, 90 o un umbral que nosotros definamos.
+
+725
+01:00:32.040 --> 01:00:35.920
+Nosotros decimos que quiero que esta rode caque es la variable acumulada,
+
+726
+01:00:35.920 --> 01:00:40.920
+la varianza acumulada sea mayor igual que un cierto porcentaje de estos otros.
+
+727
+01:00:40.920 --> 01:00:45.920
+En este caso el umbral puede ser a victorias, nosotros lo podemos definir como que ramos y ya están.
+
+728
+01:00:45.920 --> 01:00:51.920
+La método del codo es donde el gráfico de sedimentación se aplana.
+
+729
+01:00:51.920 --> 01:00:54.920
+¿Qué significa que se gráfico de sedimentación?
+
+730
+01:00:54.920 --> 01:00:58.920
+El gráfico de sedimentación es básicamente esto.
+
+731
+01:00:58.920 --> 01:01:12.920
+Aquí lo que estamos gráficando es los ejemplores sin como se llama sin que haya ningún tipo de normalización como la que hicimos el cerrato para sacar sin peso de cada ejemplor,
+
+732
+01:01:12.920 --> 01:01:16.920
+sino que estamos gráficando los ejemplores de mayor a menor.
+
+733
+01:01:16.920 --> 01:01:25.920
+Entonces cuando deja de crecer esta cuando deja de crecer los ejemplores, ¿no?
+
+734
+01:01:25.920 --> 01:01:32.920
+Esto de crece la varianza del primer elemento del primer componente que correspondería a este que estamos viendo aquí.
+
+735
+01:01:32.920 --> 01:01:40.980
+Es grande, muy tan divertido.
+
+736
+01:01:40.980 --> 01:01:48.690
+Esta varianza que tenemos aquí es la corusión del primer componente,
+
+737
+01:01:48.690 --> 01:01:58.690
+y se fijan cuando manos acercamos, acercan la diferencia vertical entre cada vez es menor.
+
+738
+01:01:58.690 --> 01:02:01.690
+Entonces una forma de decir, ¿dónde es el codito de esta gráfica?
+
+739
+01:02:01.690 --> 01:02:06.690
+Entonces en el caso del codito sería este valor de cuatro aproximadamente, ¿no?
+
+740
+01:02:06.690 --> 01:02:11.690
+¿O tres? ¿Qué sería lo que nosotros pensaríamos que es esto?
+
+741
+01:02:11.690 --> 01:02:18.690
+Entonces eso es la gráfica de segmentación, que es una gráfica de que nos dice básicamente esto.
+
+742
+01:02:18.690 --> 01:02:20.690
+Este van levantar manos a dar activa.
+
+743
+01:02:20.690 --> 01:02:27.690
+Prof. Ahí en ocho no podría considerarse el codo, ahí donde lo menciono, ¿por qué es donde más suave empieza a bajar?
+
+744
+01:02:27.690 --> 01:02:33.690
+No, porque como que ya la diferencia entre el anterior y este, si podrás decir que es un codo, pero si es bueno,
+
+745
+01:02:33.690 --> 01:02:40.690
+no es este codo, la diferencia entre este y este o la diferencia entre este y este, pues es más importante esta.
+
+746
+01:02:40.690 --> 01:02:46.690
+Si es un poco, como te imaginas, si es el codo, como creemos que la variación de aquí acá hay un cambio importante,
+
+747
+01:02:46.690 --> 01:02:54.690
+de aquí acá hay un cambio menor y es como que los datos se empiezan a planar más.
+
+748
+01:02:54.690 --> 01:02:58.690
+Sí, podría haber que haya un codito aquí, pero sería con el brazo más estilado.
+
+749
+01:02:59.690 --> 01:03:06.690
+Tratificaron, ajustaron un brazo a esto, y vas a ver que el codo cabe mejor a este dato que a este dato.
+
+750
+01:03:06.690 --> 01:03:11.690
+Te fijas, está, bueno yo lo veo más como un codo, es cosa de visualizar.
+
+751
+01:03:11.690 --> 01:03:20.190
+Es una definición un poco, como se dice, un poco, son esas tipo de cosas, los disconos como urísticas.
+
+752
+01:03:21.190 --> 01:03:29.190
+Es una regla definida, es donde tú veas que hay un codo por ahí puede ser una cosa que es una buen valor donde te detengas.
+
+753
+01:03:29.190 --> 01:03:39.190
+No es una técnica definida y bueno, hay un poquito de la experiencia que tienen uno para analizar esas cosas y las cosas, pero sí el codo sería aquí no ya.
+
+754
+01:03:39.190 --> 01:03:48.190
+Tenemos otra cosa que es el valor Kaiser, que lo que se trata de conservar es que la landa jota sea mayor que uno.
+
+755
+01:03:48.190 --> 01:03:51.190
+Para esto, tenemos que trabajar solo con datos estandalizados.
+
+756
+01:03:51.190 --> 01:04:05.570
+En este caso, el valor de este del ejemplo, la landa de uno es aquí, y entonces aquí si nos quedaría que componente 8, será que nosotros tendríamos que ocupar.
+
+757
+01:04:09.130 --> 01:04:17.220
+Aquí en el...
+
+758
+01:04:20.220 --> 01:04:24.220
+Y por último nos dice análisis paralelo.
+
+759
+01:04:24.220 --> 01:04:39.220
+Este método es un poco raro porque lo que se tiene que hacer es que tenemos que trabajar, dap salitorios del mismo tamaño y conservar las landas mayores que proban a los datos alitores.
+
+760
+01:04:39.220 --> 01:04:49.220
+¿Qué significa esto? Conceder, agarramos nuestro sistema, calculamos las gem valores de los gem vectores y lo generamos datos, aleatorios y los proyectamos en nuestro sistema.
+
+761
+01:04:49.220 --> 01:04:58.220
+Y a partir de la información de esas proyecciones, nosotros este son una simulación, nosotros terminamos cuáles de landa jota.
+
+762
+01:04:59.220 --> 01:05:05.220
+O una opción última es acordar la ca de acuerdo a la tarea.
+
+763
+01:05:05.220 --> 01:05:19.220
+Y esto es básicamente bueno, este proceso de pca lo estamos haciendo para hacer algo, entonces significa bueno eso para lo que necesitamos espesiar, reducir las dinacionalidades, pues vamos a ajustar la inclusión de la tarea.
+
+764
+01:05:19.220 --> 01:05:24.220
+¿Qué significa eso? Imagines que queremos ser pca para pacificar los bilgis.
+
+765
+01:05:24.220 --> 01:05:43.220
+Entonces lo que podemos hacer es decir bueno, vamos a ser pca con una ca cualquiera y después de ficar pca con las dimensiones que nos queden, vamos a calcular, hacer un método de caméreas o de gmm para encontrar cuáles son los cúmulos de esos bilgis.
+
+766
+01:05:43.220 --> 01:06:00.220
+Entonces podríamos correr todo a esos programas y ver bueno con cae con la cae cca mediotanto, con esta cae 3 mediotanto, con cae 4 mediotanto y variar los valores de cae en función de la tarea final que era la clasificación.
+
+767
+01:06:01.220 --> 01:06:15.220
+Entonces podemos hacerlo en un proyecto de definir la tarea, en función de una reconstrucción tolerable que también podemos recuperar los datos originales o evaluando al desempeño de notaria pc.
+
+768
+01:06:22.490 --> 01:06:39.490
+Entonces esos son los criterios que hacemos con el ejemplo de wine, gm valores nos da 4.73, los 5.1 son las gm valores que nosotros tenemos, y en base eso definimos que son 3, los que están aquí.
+
+769
+01:06:40.490 --> 01:06:57.490
+En cae cca que la proporcion de cae cca es que conservar todos los andas, la anda hajo que sean mayores que uno, en este caso los datos con cae cca no son los datos aleatorios, los datos con cae cc que son mayores que uno, van a ser también esos 3.
+
+770
+01:06:57.490 --> 01:07:20.490
+Entonces para gm valores y cae se nos va a dar de observar de uno, en la análisis paralelo nos dio también son 3 componentes y el codo después de la tercera, un brazo 80, el codo, en vez todo el codo también nos da que después de la tercera ocurre el codo.
+
+771
+01:07:21.490 --> 01:07:43.490
+Una en términos del umbral, si nosotros graficaramos la proporción de la variancia, que es la variancia despicada que vemos mis suantes, la sumatoria de todos estas nos van a dar igual a 1, que definimos el 80%.8 nos da una cae igual a 5 y si queremos una cae igual a 9, requerimos 8 componentes.
+
+772
+01:07:43.490 --> 01:08:08.150
+Entonces esas son varias formas de diginir la cae, podemos en base a esa gráfica desde la alimentación encontrar un valor de cao bien utilizando la variancia despicada, que es básicamente agarrar los gm valores y ponderarlos de esa manera que suma a toda esta comerción nos da igual a 1 y compararlos contra el cierto valor.8.9 y lo que nosotros obtenemos.
+
+773
+01:08:08.150 --> 01:08:24.170
+¿Qué criterio usar? ¿Cuál de esos nos sirven para visualizar? Para visualizar cae igual a 2 o 3 es sufic, porque sólo podemos graficar cosas en 2 o 3 dimensiones, sea cual sea la variancia despicada.
+
+774
+01:08:24.170 --> 01:08:34.170
+En que hay que reportarla con 2 o 3 en wine podemos encontrar 5% de los datos o de los diguitos 29.9.
+
+775
+01:08:34.170 --> 01:08:49.170
+Cuando el número de dimensiones no es muy grande como en el caso de wine que tenemos 13 dimensiones, quizás podemos visualizar gráficas triginacionales y podríamos sacar una gráfica de los componentes principales, por ejemplo,
+
+776
+01:08:49.170 --> 01:09:01.170
+podemos graficar a 3, pero nos queremos quedar con trenos bastaria que se has con esto, pero quizás quisieramos ir, bueno, hay 8 componentes que podríamos hacerlo.
+
+777
+01:09:02.170 --> 01:09:11.170
+Entonces una forma alternativa de gráficarlo es hacer varias gráficas con todas las combinaciones que tenemos de nuestros datos.
+
+778
+01:09:12.170 --> 01:09:28.120
+Y esto que no nos seguimos con esto, a que si tenemos, por ejemplo, si tenemos que podemos graficar a mismo tiempo, una cosa de 3 dimensiones, y que tenemos 1 a 2,
+
+779
+01:09:28.120 --> 01:09:51.120
+y luego podemos hacer 0,1,3, y 0,1,4, y 0,1,5, y así sucesivamente.
+
+780
+01:09:51.120 --> 01:10:19.720
+Con k igual a 8, eso si no me equivoco nos va a dar el número de combinaciones que podríamos encontrar de 8 en 3, no me puedo poner la fórmula de esto, si no me equivoco era 8 factorial entre 3 factorial por 5 factorial, y esto nos quedaba 8 entre 5 factorial no se iba a quedar, no no puede ser, ¿no?
+
+781
+01:10:24.430 --> 01:10:39.430
+Creo que sí, de 8 de 3 en 3, bueno, no importa, pero nos va a dar un número de combinaciones posibles que nosotros podemos encontrar, y de número de combinaciones pequeña podemos visualizar todas las dimensiones a su cierto límite y podemos dar una sonidera de cómo están los datos.
+
+782
+01:10:39.430 --> 01:11:14.830
+Podemos para describir la estructura, es cuántas dimensiones reales hay, el análisis del code y análisis para leerlo, os ha que criteriosar para elegir un momento de acá, para describir la estructura, el code y el análisis para leerlo, eso básicamente se fijan cuando nosotros probamos esto anteriormente, el code y el code y eso nos dieron valores que eran más grandes, el code y esto nos da madrores de 80 o 90,
+
+783
+01:11:15.830 --> 01:11:32.210
+y esto es lo que estoy haciendo, que básicamente consideran más cosas, son cuantas dimensiones reales hay, esto nos sirve mucho para hacer esto, ¿no? Ahora como comprimir o como procedimiento, podemos usar el lumbo de varianza o el error de construcción para hacer.
+
+784
+01:11:32.210 --> 01:11:44.210
+Los criterios no tienen que coincidir, si queremos visualizar, te les nos van a servir, o sea, dependiendo cada una de estas cosas es importante tomar en cuanto a los años, o sea, dependiendo cada una de estas cosas que podemos elegir, una caiga a la 3,
+
+785
+01:11:44.210 --> 01:11:53.210
+si queremos escribir la estructura, es cuantas dimensiones reales hay, o si queremos comprimir o comprojamiento, pues utilizamos el lumbo de la varianza que acerte el elemento.
+
+786
+01:11:53.210 --> 01:12:08.660
+¿Cómo interpretamos todo esto? Una forma de interpretar esto es que la componente K es una combinación lineal de variables, ¿no?
+
+787
+01:12:08.660 --> 01:12:27.660
+Habíamos quedado que una componente K, decimos que si tenemos un dato x que está formado por x1, x2, x3, xd, el punto al que se mapa sería una combinación inial de variables, ¿qué es lo que les explique hace un momento en la cláfica?
+
+788
+01:12:28.660 --> 01:12:48.060
+En este caso, yo le llaman si tenemos un espacio de 3 dimensiones y tenemos x, y z, y tenemos un conjunto de puntos en este espacio 3-dimensional, que vamos a llamar x,
+
+789
+01:12:48.060 --> 01:13:04.060
+entonces tenemos que x, es el conjunto de puntos que nosotros tenemos aquí, y habéis quedado que esto los xx de y, y va a estar formado por una componente x y una componente y y una...
+
+790
+01:13:04.060 --> 01:13:24.060
+Vamos a ponerle más fácil para que se masclaro x1 de y x2 de y x3 de y, esa es una forma notación general que nosotros tendríamos, esa x1 x2 x3 sea el primer componente, segunda componente sea componente, ¿no?
+
+791
+01:13:24.060 --> 01:13:38.060
+Para no usar x, z para que no se nos hagan volas las, ¿cómo se dice? Con tenamos muchas dimensiones, no tenemos tantas letras para ponerlas, entonces simplemente ponemos la dimension, no la dimension 2 y la dimension 3d.
+
+792
+01:13:39.060 --> 01:13:56.060
+Entonces nosotros habíamos quedado que esto lo podíamos escribir, como que la coordenada xy, la podíamos escribir como x, en este caso sería x1 de y por el vector 1, 0, 0,
+
+793
+01:13:57.060 --> 01:14:13.060
+más el vector x2 de y por el vector 0, 0, 0, más el componente y el vector aquí, no es el componente x3 y por el vector 0, 0, 0, 0.
+
+794
+01:14:14.060 --> 01:14:43.730
+Cuando nosotros encontramos los gemectores y gem valores, básicamente lo que encontramos es que estos puntos xy se van a convertir en variables que vamos a llamar zy, y cada una de esas z y va a ser compuesta por una z1 y una z2 y una z3 y, ¿donde podemos escribirlo como z?
+
+795
+01:14:43.730 --> 01:15:20.470
+La z1 y por el eje vector 1, más z2, perdón el eje vector 1, más z2 y por el eje vector 2, más z3 y por el eje vector 2,
+
+796
+01:15:52.360 --> 01:16:01.410
+y que ellos van a hacer estos gemectores que nosotros calculamos, ¿no? ¿sí que en acá lo es a parte de la fórmula que fue lo que realizamos a z2?
+
+797
+01:16:02.410 --> 01:16:15.410
+Lo que nos ha iniciado es la componente en el nuevo espacio que llamamos aquí z acá, va a estar compuesta por la sumatoria de los gemectores multiplicados por los términos de la matrix x.
+
+798
+01:16:20.380 --> 01:16:26.380
+Detra jk son los pesos, las entradas de los gemectores, componentes y cada gemector tiene normal.
+
+799
+01:16:28.660 --> 01:16:38.660
+Aquí más bien, no aquí, creo que confundir la fórmula, aquí nos referimos al gemector k y 2 se refiere a la dimensión que le corresponde,
+
+800
+01:16:38.660 --> 01:16:54.050
+esta fórmula no es exactamente igual como se lo explique, sino que sería diferente, de gran empezar como se lo explico para ir y lo lo voy a hacer en algo de las quisas.
+
+801
+01:16:55.050 --> 01:17:03.460
+Es una forma de escribir un gemector, pero otra forma de hacerlo es...
+
+802
+01:17:04.460 --> 01:17:31.060
+En ese caso estos son vectores, con yo los de aquí y estos son escadales, estos son vectores y esos de aquí son valores cadáres.
+
+803
+01:17:31.060 --> 01:17:46.160
+Se han números, esta es una fórmula, la podemos escribir de una manera diferente en el...
+
+804
+01:17:48.160 --> 01:18:07.140
+Podemos ser de una manera diferente, podríamos decirte esta, esta z y lo podemos combinar en lugar de hacer eso sería como el gemector y el...
+
+805
+01:18:07.140 --> 01:18:41.910
+Y es como el componente 1 de el gemector k, componente 1 del gemector k, multiplicado por x1, que sería componente 1 de los datos.
+
+806
+01:18:42.910 --> 01:19:13.100
+Más el componente 2 del gemector k por x2, más el componente 3 del gemector k por x3, más hasta el componente de el gemector k por xx.
+
+807
+01:19:17.230 --> 01:19:28.230
+Esto viene, esta forma que estamos haciendo aquí, es que esto es cada uno de los términos del gemector k, su cada uno de los valores del gemector k, lo podemos expresar de...
+
+808
+01:19:29.230 --> 01:19:49.450
+Una manera diferente, que significa eso, que es el valor de z, a final de cuentas, contenamos la matriz de gemectores, tenemos aquí el gemector 1, el gemector 2, el gemector 3, hacia hasta el gemector de.
+
+809
+01:19:51.760 --> 01:20:19.420
+Y cuando hacemos la transformación, es que multiplicamos esto por el vector x, la forma transfuesta de esta ecuación es que tenemos los gemectores v1, v2, v3, es 1, no aquí, así hasta vd.
+
+810
+01:20:19.420 --> 01:20:25.420
+También es uno material, tenemos que ahora es ordenada, interminos de reglones y la multiplicamos también por x.
+
+811
+01:20:25.420 --> 01:20:39.420
+Y en este caso, lo que estamos haciendo, al multiplicar esto es que estamos haciendo, cada uno de los términos del primer término se va a multiplicar por esos fuertes vector, punto con esto, que es básicamente lo mismo que tenemos aquí.
+
+812
+01:20:42.690 --> 01:21:10.690
+Todo esto viene de la interpretación de que significa esa matriz de gemectores, cuando nosotros tenemos esta matriz de gemectores, es la matriz de la forma entre el espacio x y la espacio z, como estamos tomando aquí, esta matriz de gemectores, lo podemos ver como la proyección de los elementos x en el espacio z, o si la transponemos, la podemos ver como la inversa de esta matriz, no trasponerla, si no, la inversa de esta matriz, lo podemos ver como la...
+
+813
+01:21:10.690 --> 01:21:22.690
+lo podemos ver como la proyección de los vectores del otro espacio del vector de esta es z a la x, entonces por eso salió unita un poquito de la confusión de las fórmulas, sólo quería que quedara más o no me se soclara.
+
+814
+01:21:24.690 --> 01:21:41.610
+Dentro regresamos acá, básicamente dicen los componentes K es una combinación inial de variables, aquí nos referimos a los componentes de un solo ejemector, será componente de 1, p2, p3, todos son de K
+
+815
+01:21:41.610 --> 01:21:58.610
+y eso nos da una cantidad que llevamos a llamar z acá, vejo acá, son los pesos son las entradas de los ejemectores, los componentes, K de gemector tiene norma 1, las cargas o loadings, las caras los pesos con el edición de estándar del componente.
+
+816
+01:21:59.610 --> 01:22:12.610
+Aquí nos estamos diciendo que el iníésimo componente del vector K multiplicado por la raíz del lambda K, por el que el lambda K son las varianzas, entonces la raíz del lambda K es la desnación estándar.
+
+817
+01:22:12.610 --> 01:22:40.770
+Aquí está la desnación estándar y si lo que estamos haciendo es que tenemos este vector K lo multiplicamos por la varianza y lo dividimos entre ese j, eso en este caso si j fue igual a 1, y lo que tenemos aquí es, nos da esta variable que se llama el j, esta l es la carga, l en inglés viene del log, pero se le ponemos el j,
+
+818
+01:22:40.770 --> 01:22:49.770
+que la unoración que se utiliza, entonces esta carga es una correlación entre la variable y la componente en el espacio menos 1, 1.
+
+819
+01:22:49.770 --> 01:22:57.770
+Lo que ya habíamos graficado, les ha sido anterior, una graficado en el día de valor de 1 y 1, pero aquí es básicamente la forma en secalcula.
+
+820
+01:22:57.770 --> 01:23:17.770
+Hay otra cosa que podemos carcular, es la comunidad, es que es la somatoria de en términos de cadenas, de los componentes que ya hemos elegido, de las cargas al cuadrado, y eso lo conocemos como la comunidad de J, la fracción de la varianza XJ que le tienen los componentes conservadas.
+
+821
+01:23:18.770 --> 01:23:37.770
+¿Qué? En el caso, en el caso del ejemplo del wine, lo que hacíamos era que se pueden carcular las cargas, el eje J1 y el eje J2, a cada uno de las variables asociadas que nosotros teníamos aquí.
+
+822
+01:23:40.080 --> 01:23:51.080
+Básicamente aquí lo que estamos diciendo, esto es la carga que corresponde a la componente 1 y la carga, o sea, es la carga que corresponde a la componente 1, es la carga que componen el elemento 2,
+
+823
+01:23:51.080 --> 01:23:58.080
+básicamente aquí lo que tenemos son 13 elementos, son las 13 variables de entrada que nosotros tenemos aquí.
+
+824
+01:23:59.080 --> 01:24:10.080
+Y aquí lo que tenemos es la carga asociada al, al, al, hay, perdón, es la carga que nosotros hemos asociada al eje M1 y la carga asociada al eje M2.
+
+825
+01:24:11.080 --> 01:24:21.080
+Entonces vemos aquí que por ejemplo la variables de flabonoides tiene un valor alto, todos los valores van a en términos 1 y 1, significa que está muy correlacionada con el eje 1,
+
+826
+01:24:21.080 --> 01:24:28.080
+significa que los de esta cantidad de flabonoides vive cerca, pues importante para el eje 1.
+
+827
+01:24:28.080 --> 01:24:40.080
+Los fenóles totales también tiene la carga importante en el J2, es que tiene la carga importante en este de acá, el alcohol tiene la carga importante en el eje M2,
+
+828
+01:24:40.080 --> 01:24:44.080
+así como la intensidad de color también tiene la carga importante en el eje M2.
+
+829
+01:24:45.080 --> 01:24:58.320
+Comunente 2, la comunidad básicamente el plano de los componentes retiene el 85% de la variables de flabonoides, pero solo el 25% de la ceniza.
+
+830
+01:24:58.320 --> 01:25:08.320
+Lo que está diciendo aquí es cuánto de la variables de esta representada en este caso particular, se representa en el primer componente en los primeros dos componentes,
+
+831
+01:25:09.320 --> 01:25:20.320
+aquí no dicen de la ceniza, solo el 25% de la de la de la de la de la de la de la informacion original se almacena en este dato de aquí, y de hecho solo todavía vive en el eje 2.
+
+832
+01:25:21.320 --> 01:25:31.320
+Entonces esta este diagrama de esta habla que tenemos aquí, esto vemos decir, acuerdense que cada uno de estas variables que teníamos aquí son variables que eran producto de una medición física,
+
+833
+01:25:32.320 --> 01:25:45.320
+habíamos tomado nuestros datos del vino y habíamos hecho una medición de esos datos del vino, cada una de esas mediciones era una cantidad que obtuvimos y que podíamos entrequear como estos son los flabonoides,
+
+834
+01:25:45.320 --> 01:25:55.320
+este es la cantidad de fenótesos tales, este es la cantidad o de 2, 80 o de 3, 15 que no me acuerdo que era, pero cada uno de ellas tienen son cantidades reales.
+
+835
+01:25:55.320 --> 01:26:07.320
+Cuando nosotros hacemos el análisis de PCA, estamos mapeando a estas cantidades a unos componentes que no tienen una realidad, no podemos te quitarles esos son los flabonoides o estas otras cosas,
+
+836
+01:26:07.320 --> 01:26:16.320
+sino que son componentes a extractos que no son útiles para la deucilidad de medicina a la vida, para que no podemos añadirle una asociación a una variable en particular,
+
+837
+01:26:16.320 --> 01:26:36.320
+esto habla nos permite en cierto modo darle una asociación a esos valores, podemos decir que los flabonoides y el componente 1 están muy correlacionados, igual que los señales otales y esta otra o de 2, 2, 80 entre 2 o de 3, 15 están muy correlacionados y eso es una cosa que nos puede dar una informacion
+
+838
+01:26:36.320 --> 01:26:55.320
+acerca de que hay cada componente, porque los componentes no podemos saber qué significa cada una de estas cosas, el signo es igual, a cual es variable entre menos 1 y 1, el valor positivo indica que está muy correlacionado, el valor negativo indica que hay una correlacion negativa,
+
+839
+01:26:55.320 --> 01:27:10.210
+que significa que cuando un valor aumenta el otro disminuye y así, eso es utilizando únicamente los componentes, podimos saber el hecho de los componentes, pero aquí lo hacen con 2 componentes únicamente, como graficamos esto,
+
+840
+01:27:10.210 --> 01:27:19.210
+se utiliza esta grafica que se conoce como el bloco, en la sola grafica se muestran las asociaciones y las variables que nosotros tenemos,
+
+841
+01:27:19.210 --> 01:27:29.210
+en este caso los puntos que tenemos son los puntos utilizando únicamente los 2 componentes, que encontramos de los únicamente los 2 componentes,
+
+842
+01:27:29.210 --> 01:27:41.210
+en este caso cada uno de estos puntos tiene un color asociado, como se dice, tiene un componente asociado al cultivar, o sea la variedad de vino,
+
+843
+01:27:41.210 --> 01:27:51.210
+que estamos analizando, que era lo que queríamos traizar, y lo que podemos ver aquí es con estas fechitas, es que podemos,
+
+844
+01:27:51.210 --> 01:27:58.210
+la fecha representa la carga, la amavitud de la fecha representa que tan importante es la, la como se llama el valor que tenemos,
+
+845
+01:27:58.210 --> 01:28:05.210
+de la correlacion con el eje x y con el eje y, que tenemos el eje x, es el que hemos lo corresponde al primer componente,
+
+846
+01:28:05.210 --> 01:28:18.210
+y aquí cada uno de esos cantidades que nosotros teníamos, que era 0.92 menos 0.1, nos salía a la más flabonoides,
+
+847
+01:28:18.210 --> 01:28:25.210
+que si fijan está un poquito abajo de la línea horizontal, tenemos los fenóles o tales, los fenóles o tomales,
+
+848
+01:28:25.210 --> 01:28:35.210
+tiene a punto 86 y punto 1, que nos da este que tenemos acá, es un poquito más corto que este, pero está sobre el eje x y así socialmente,
+
+849
+01:28:35.210 --> 01:28:42.210
+entonces podemos aquí ver, comparar cada una de estas fechitas con el eje x o con el eje y, o podemos compararlos entre sí,
+
+850
+01:28:42.210 --> 01:28:51.210
+podemos ver que las proantiones y los fenóles son casi iguales, hay una alta correlacion entre estas dos variables y el eje x,
+
+851
+01:28:51.210 --> 01:28:59.210
+o podemos encontrar que algunos son completamente están al 90 grados, como los fenóles o tales y la intensidad de color,
+
+852
+01:28:59.210 --> 01:29:07.210
+son dos variables que están al 90 grados, eso que estén al 90 grados, básicamente nos está diciendo que la correlacion es básicamente 0.
+
+853
+01:29:07.210 --> 01:29:14.210
+En este caso la correlacion que tenemos en el cual era, bueno, no lo podemos ver aquí, es más fácil verlo allá,
+
+854
+01:29:14.210 --> 01:29:22.210
+la licenciación de color es esta contra los fenóles o tales que se fijan casi la misma variable para el versidad,
+
+855
+01:29:22.210 --> 01:29:29.210
+también vamos este para acá y este para acá y son casi el mismo variable pero con inversión,
+
+856
+01:29:29.210 --> 01:29:38.210
+entonces podemos decir que es en ese caso que hay un poco correlacion, ¿cuáles todo esto tomando cuando lo vemos únicamente en las dos dimensiones?
+
+857
+01:29:38.210 --> 01:29:49.220
+Y básicamente esto es una forma que nos puede permitir para eso, la anticorrelacion que cuando uno crece y otro de crece,
+
+858
+01:29:49.220 --> 01:29:58.220
+podemos ver lo que se flago no idees y los fenóles no flago realizados, están casi en 80 grados que se significa que cuando uno crece,
+
+859
+01:29:58.220 --> 01:30:00.220
+el otro de crece,
+
+860
+01:30:00.000 --> 01:30:01.560
+y así socialmente, no?
+
+861
+01:30:01.560 --> 01:30:04.000
+Bueno, tiene más peso de este que con respecto a otra.
+
+862
+01:30:04.000 --> 01:30:07.380
+Entonces, esto es una buena forma que es una cláisia que nos
+
+863
+01:30:07.380 --> 01:30:10.920
+sirve un poco para analizar esos resultados o los datos
+
+864
+01:30:10.920 --> 01:30:15.360
+que tenemos en un número de inmisiones menores.
+
+865
+01:30:15.360 --> 01:30:19.320
+En este caso, es con únicamente dos inmisiones.
+
+866
+01:30:19.320 --> 01:30:21.660
+Que lo que podemos leer de esa figura es que el cultivar
+
+867
+01:30:21.660 --> 01:30:26.200
+0, que es el de color azul, tiene mucha progina,
+
+868
+01:30:26.200 --> 01:30:30.180
+tiene alcohol y flavonoides, el cultivar 2, que se esté
+
+869
+01:30:30.180 --> 01:30:38.520
+acá, tiene un color intenso, porque todo lo está por acá.
+
+870
+01:30:38.520 --> 01:30:44.200
+Bueno, en teseidad de color el número 2, cultivar 2 al cultivar 2.
+
+871
+01:30:44.200 --> 01:30:46.240
+Esa es el que está al conteno en teseidad del color,
+
+872
+01:30:46.240 --> 01:30:50.200
+porque es el que está más cercano a él.
+
+873
+01:30:50.200 --> 01:30:52.120
+Tiene asilo malico y pocos flavonoides,
+
+874
+01:30:52.120 --> 01:30:54.160
+tiene asemático y tiene pocos flavonoides.
+
+875
+01:30:54.160 --> 01:30:57.680
+Y el cultivar 1, que es el naranja que está aquí abajo,
+
+876
+01:30:57.680 --> 01:31:03.200
+tiene pobo color, tiene poco alcohol y tiene poca progina.
+
+877
+01:31:03.200 --> 01:31:05.520
+Y coincide con el perfil que vimos en la sesión.
+
+878
+01:31:05.520 --> 01:31:09.390
+Es que vimos encontrar.
+
+879
+01:31:09.390 --> 01:31:10.830
+Como lejos el hipólogo, como le decían,
+
+880
+01:31:10.830 --> 01:31:13.510
+los sábamos dentro de las flechas, se refiere a correlación.
+
+881
+01:31:13.510 --> 01:31:15.510
+El producto del punto de las flechas se aproxima
+
+882
+01:31:15.510 --> 01:31:17.390
+en la correlación entre las variables.
+
+883
+01:31:17.390 --> 01:31:20.910
+Esto es el cual es el producto, la correlación entre las variables.
+
+884
+01:31:20.910 --> 01:31:24.750
+Es esto que básicamente es la correlación.
+
+885
+01:31:24.750 --> 01:31:26.910
+No podemos describir de esta manera,
+
+886
+01:31:26.910 --> 01:31:29.270
+como el ejejota 1 contra el eje 1,
+
+887
+01:31:29.270 --> 01:31:34.550
+son dos variables diferentes, el ejejotado contra el eje 2.
+
+888
+01:31:34.550 --> 01:31:38.390
+Acuérdense que cuando hablábamos del producto punto de las flechas,
+
+889
+01:31:38.390 --> 01:31:40.230
+lo que hacemos, el producto punto de la proyección
+
+890
+01:31:40.230 --> 01:31:42.110
+de una flecha sobre otra flecha.
+
+891
+01:31:42.110 --> 01:31:45.350
+Entonces, si las flechas se aproximan entre sí,
+
+892
+01:31:45.350 --> 01:31:47.510
+significa que su correlación es alta.
+
+893
+01:31:47.510 --> 01:31:50.870
+Cuando las flechas están a 90 grados o 260 grados,
+
+894
+01:31:50.870 --> 01:31:53.710
+un múltiplo de 90 grados, cualquier múltiplo de 90 grados,
+
+895
+01:31:53.710 --> 01:31:55.070
+significa que época correlación,
+
+896
+01:31:55.070 --> 01:31:58.750
+porque la proyección de una flecha sobre la otra es básicamente 0.
+
+897
+01:31:58.750 --> 01:32:01.830
+Y cuando una flecha que en una dirección opuesta a la otra,
+
+898
+01:32:01.830 --> 01:32:03.550
+decimos que están anticorrelacionadas.
+
+899
+01:32:03.550 --> 01:32:07.030
+Y si no, la correlación es más negativa.
+
+900
+01:32:07.030 --> 01:32:09.310
+En este caso, en los flamenotes fenótesis,
+
+901
+01:32:09.310 --> 01:32:10.190
+son casi paralelas.
+
+902
+01:32:13.190 --> 01:32:15.950
+Y los flamenotes intensivos de color son casi perpendiculares
+
+903
+01:32:15.950 --> 01:32:21.970
+que lo que ya hemos comentado, que la correlación es negativa.
+
+904
+01:32:21.970 --> 01:32:23.690
+La proyección de un punto sobre una flecha
+
+905
+01:32:23.690 --> 01:32:24.850
+es el valor de la variabilidad.
+
+906
+01:32:24.850 --> 01:32:27.130
+Los vinos hacia donde punta la flecha están por encima
+
+907
+01:32:27.130 --> 01:32:31.260
+de la media de esta variabilidad.
+
+908
+01:32:31.260 --> 01:32:33.020
+Aquí nos referimos con esto.
+
+909
+01:32:33.020 --> 01:32:34.500
+El punto sería un valor de esto.
+
+910
+01:32:34.500 --> 01:32:37.180
+Y entonces podemos decir, bueno, este dato,
+
+911
+01:32:37.180 --> 01:32:39.020
+esta midición que tenemos aquí,
+
+912
+01:32:39.020 --> 01:32:40.340
+como es relacionada con la proyección,
+
+913
+01:32:40.340 --> 01:32:42.540
+pues la podemos proyectar, la que significa esto,
+
+914
+01:32:42.540 --> 01:32:45.460
+sumir como si este fuera de este punto fuera un vector,
+
+915
+01:32:45.460 --> 01:32:47.460
+que usamos proyectando su gala proyección,
+
+916
+01:32:47.460 --> 01:32:52.300
+es básicamente encontrar el punto donde sobre este eje,
+
+917
+01:32:52.300 --> 01:32:58.020
+tal que la línea que de una de acá a este punto con el eje de la proyección
+
+918
+01:32:58.020 --> 01:33:01.260
+es de 90 grados, es la proyección que nosotros tenemos.
+
+919
+01:33:01.260 --> 01:33:04.180
+Y entonces la reacción de un punto sobre una flecha
+
+920
+01:33:04.180 --> 01:33:07.300
+nos da el valor de la variabilidad.
+
+921
+01:33:07.300 --> 01:33:10.420
+Y aquí nos dice básicamente, bueno, la proyección es el eje de la proyección,
+
+922
+01:33:10.420 --> 01:33:15.340
+podemos decir, bueno, la componente que es de la proyección es este, ¿no?
+
+923
+01:33:15.340 --> 01:33:19.420
+Y las flechas cortas, básicamente no vale lloradas,
+
+924
+01:33:19.420 --> 01:33:23.900
+porque no contribuye mucho a la variabilidad.
+
+925
+01:33:23.900 --> 01:33:26.700
+No contribuye mucho a la variabilidad con el número de,
+
+926
+01:33:26.700 --> 01:33:29.180
+como se llama, en este caso estamos iniciando dos componentes,
+
+927
+01:33:29.180 --> 01:33:31.100
+puede ser que con más componentes,
+
+928
+01:33:31.100 --> 01:33:35.780
+o en otro caso, sí tengan mayor importancia por en este caso.
+
+929
+01:33:35.780 --> 01:33:40.580
+Como les decimos, el viploc solo mueste 55% de la variabilidad en este caso,
+
+930
+01:33:40.580 --> 01:33:42.460
+lo que no está en el plano no se ve,
+
+931
+01:33:42.460 --> 01:33:44.220
+por eso les decía que la ceniza aquí,
+
+932
+01:33:44.220 --> 01:33:46.020
+lo podemos ignorar aquí,
+
+933
+01:33:46.020 --> 01:33:47.500
+pero posiblemente hay otro plano,
+
+934
+01:33:47.500 --> 01:33:51.020
+otro par de coordenadas donde si podríamos utilizar.
+
+935
+01:33:51.020 --> 01:33:53.740
+Una solución para eso para evitar caer en eso,
+
+936
+01:33:53.740 --> 01:33:55.100
+es hacer varios viproches.
+
+937
+01:33:55.100 --> 01:33:57.380
+Si tenemos que hay cinco,
+
+938
+01:33:57.380 --> 01:33:59.180
+el viploc solo trabaja con pares,
+
+939
+01:33:59.180 --> 01:34:01.500
+con pares de componentes,
+
+940
+01:34:01.500 --> 01:34:06.260
+podemos tener cinco componentes, podemos sacar todas las combinaciones
+
+941
+01:34:06.260 --> 01:34:08.460
+con los cinco posibles pares que teniendo.
+
+942
+01:34:08.460 --> 01:34:13.740
+No sería con 0 y 1, 0, 2, 0, 3, 0, 4, 1, 2, 1, 3, 0, 4,
+
+943
+01:34:13.740 --> 01:34:16.980
+pues 3, 2, 4 y 3, 4,
+
+944
+01:34:16.980 --> 01:34:18.900
+no hay falta tanto a los de cinco, pero bueno,
+
+945
+01:34:18.900 --> 01:34:21.620
+subieron a las cuatro, se le dije que bueno le dije.
+
+946
+01:34:21.620 --> 01:34:24.860
+Y por lo tanto, las componentes hay una cosa importante,
+
+947
+01:34:24.860 --> 01:34:26.860
+es que maximizan la variabilidad,
+
+948
+01:34:26.860 --> 01:34:28.500
+no la interpretabilidad,
+
+949
+01:34:28.500 --> 01:34:31.580
+que tenga un nombre, es una suerte, no es una garantía.
+
+950
+01:34:31.580 --> 01:34:33.180
+A que nos referimos con esto,
+
+951
+01:34:33.180 --> 01:34:35.380
+es que hacemos maximizando variabilidad.
+
+952
+01:34:35.380 --> 01:34:37.580
+Y la variabilidad es que tanto varía,
+
+953
+01:34:37.580 --> 01:34:39.140
+que tanto varía una variable,
+
+954
+01:34:39.140 --> 01:34:44.140
+que ven conjunto de datos que tenemos.
+
+955
+01:34:44.140 --> 01:34:48.740
+Y esa variabilidad no significa que los tengamos en interpretarlo de alguna manera
+
+956
+01:34:48.740 --> 01:34:49.820
+o de otra,
+
+957
+01:34:49.820 --> 01:34:52.820
+podríamos ser que sea una variable que estamos viviendo,
+
+958
+01:34:52.820 --> 01:34:54.060
+que tiene una gran variación,
+
+959
+01:34:54.060 --> 01:34:57.340
+porque es una cantidad que oscila,
+
+960
+01:34:57.340 --> 01:34:58.100
+de alguna manera,
+
+961
+01:34:58.100 --> 01:34:58.740
+o otra vez,
+
+962
+01:34:58.740 --> 01:34:59.300
+no se no cumce,
+
+963
+01:34:59.300 --> 01:35:01.580
+no me lo denle a una cantidad que puedo cilar,
+
+964
+01:35:01.580 --> 01:35:05.260
+esa variación no nos da una información,
+
+965
+01:35:05.260 --> 01:35:07.420
+si la analizamos,
+
+966
+01:35:07.420 --> 01:35:10.100
+si no utilizamos el tiempo para considerar,
+
+967
+01:35:10.100 --> 01:35:12.940
+pero si tomamos varias instancias y las no estrellamos,
+
+968
+01:35:12.940 --> 01:35:14.460
+y tenemos una cosa que varía,
+
+969
+01:35:14.460 --> 01:35:18.060
+no puede hacernos una cantidad que puede ser,
+
+970
+01:35:18.060 --> 01:35:20.020
+que la temperatura del ambiente,
+
+971
+01:35:20.020 --> 01:35:21.460
+si se usan en varias mediciones,
+
+972
+01:35:21.460 --> 01:35:23.620
+lo corromusaron mucho tiempo,
+
+973
+01:35:23.620 --> 01:35:26.740
+esas mediciones se van a repetir y van a dar una gran variación,
+
+974
+01:35:26.740 --> 01:35:27.460
+porque,
+
+975
+01:35:27.460 --> 01:35:31.580
+normalmente varía la temperatura en un cierto ramo determinado.
+
+976
+01:35:31.580 --> 01:35:32.820
+Es un idea que se me ocurre ahorita,
+
+977
+01:35:32.820 --> 01:35:34.660
+pero eso nos referimos un poco,
+
+978
+01:35:34.660 --> 01:35:36.860
+la variabilidad es una cantidad importante,
+
+979
+01:35:36.860 --> 01:35:40.060
+y nos da una información de dónde están los datos,
+
+980
+01:35:40.060 --> 01:35:42.460
+y qué tan fácil podemos recuperarlos,
+
+981
+01:35:42.460 --> 01:35:46.580
+pero no significa que sea una cosa que podemos interpretar,
+
+982
+01:35:46.580 --> 01:35:49.020
+que algo tiene mucha varianza sea algo,
+
+983
+01:35:49.020 --> 01:35:54.260
+el principal componente no significa que lo podamos,
+
+984
+01:35:54.260 --> 01:35:55.860
+como se dice,
+
+985
+01:35:55.860 --> 01:36:03.580
+interpretar de alguna u otra manera.
+
+986
+01:36:03.580 --> 01:36:15.030
+¿Has aquí alguna pregunta?
+
+987
+01:36:15.030 --> 01:36:17.430
+No, para todo bien.
+
+988
+01:36:17.430 --> 01:36:21.230
+Bien, el tema que sigue es epsea con que han el estructurado
+
+989
+01:36:21.230 --> 01:36:21.950
+en líneas,
+
+990
+01:36:21.950 --> 01:36:23.390
+a este análisis,
+
+991
+01:36:23.390 --> 01:36:25.150
+¿no ha preguntado a Andrés adelante?
+
+992
+01:36:25.150 --> 01:36:28.900
+¿Qué prójede,
+
+993
+01:36:28.900 --> 01:36:32.340
+cuando todos variables están muy corre relacionadas,
+
+994
+01:36:32.780 --> 01:36:36.020
+no sería mejor quitar una desde el principio?
+
+995
+01:36:40.370 --> 01:36:43.090
+No, no sea porque realmente,
+
+996
+01:36:43.090 --> 01:36:44.610
+si están muy correlacionadas,
+
+997
+01:36:44.610 --> 01:36:46.770
+podríamos quitarlas del principio,
+
+998
+01:36:46.770 --> 01:36:48.050
+depende de qué es lo que quieras,
+
+999
+01:36:48.050 --> 01:36:49.330
+qué es, qué es, qué es, qué es, qué es, qué es, qué es,
+
+1000
+01:36:49.330 --> 01:36:51.890
+cómo, usando una regla generada que te sirva para eso,
+
+1001
+01:36:51.890 --> 01:36:53.130
+pues de la vez ya, ya,
+
+1002
+01:36:53.130 --> 01:36:54.770
+allá de la análisis,
+
+1003
+01:36:54.770 --> 01:36:57.250
+se dovran estar muy correlacionadas,
+
+1004
+01:36:58.770 --> 01:37:01.010
+lo pasa es que hay una cosa importante
+
+1005
+01:37:01.010 --> 01:37:02.650
+y que debemos sumar en cuenta.
+
+1006
+01:37:02.690 --> 01:37:04.010
+La correlacion es una cantidad,
+
+1007
+01:37:04.010 --> 01:37:05.770
+es una cosa importante,
+
+1008
+01:37:05.770 --> 01:37:07.250
+que debemos considerar,
+
+1009
+01:37:07.250 --> 01:37:10.450
+pero no significa que, que requiere,
+
+1010
+01:37:10.450 --> 01:37:14.330
+que sea que podamos simplemente ignorarla o no ignorarla.
+
+1011
+01:37:14.330 --> 01:37:15.530
+Un ejemplo que siempre uso,
+
+1012
+01:37:15.530 --> 01:37:16.090
+con lo explico,
+
+1013
+01:37:16.090 --> 01:37:17.290
+esto de la correlación,
+
+1014
+01:37:17.290 --> 01:37:20.170
+que es la gente que hace ciencia,
+
+1015
+01:37:20.170 --> 01:37:21.930
+que es lo que hace en un científico,
+
+1016
+01:37:21.930 --> 01:37:22.610
+científico,
+
+1017
+01:37:22.610 --> 01:37:25.700
+observa un fenómeno
+
+1018
+01:37:25.700 --> 01:37:28.140
+en términos de lo que él conoce,
+
+1019
+01:37:28.140 --> 01:37:29.340
+plantea un hipótesis,
+
+1020
+01:37:29.340 --> 01:37:32.780
+que le escriba por qué o cómo ocurra ese fenómeno,
+
+1021
+01:37:32.780 --> 01:37:34.220
+y luego trata de probar a ese hipótesis,
+
+1022
+01:37:34.220 --> 01:37:36.620
+trata de probar de que ese hipótesis
+
+1023
+01:37:36.620 --> 01:37:38.420
+sea verdadera.
+
+1024
+01:37:38.420 --> 01:37:40.620
+Una forma muy común que hacen los científicos,
+
+1025
+01:37:40.620 --> 01:37:44.420
+es tratar de encontrar correlación entre cosas,
+
+1026
+01:37:44.420 --> 01:37:46.580
+si hay una correlación entre,
+
+1027
+01:37:46.580 --> 01:37:48.740
+entre el,
+
+1028
+01:37:48.740 --> 01:37:49.860
+el cuánto tiempo,
+
+1029
+01:37:49.860 --> 01:37:51.660
+cuánto tiempo dura el día, por ejemplo,
+
+1030
+01:37:51.660 --> 01:37:54.100
+y la temperatura ha promido del ambiente,
+
+1031
+01:37:54.100 --> 01:37:56.540
+pues hay una correlación muy alta.
+
+1032
+01:37:56.540 --> 01:37:59.140
+Y podríamos decir que hay una causalidad,
+
+1033
+01:37:59.140 --> 01:38:00.060
+porque,
+
+1034
+01:38:00.060 --> 01:38:01.740
+porque,
+
+1035
+01:38:01.740 --> 01:38:06.300
+el cuánto tiempo nos cae el sol sobre los proficeros de la tierra,
+
+1036
+01:38:06.300 --> 01:38:07.420
+tiene una correlación que,
+
+1037
+01:38:07.420 --> 01:38:09.700
+cuánto tiempo nos caliente el sol,
+
+1038
+01:38:09.700 --> 01:38:11.300
+y eso tiene una influencia
+
+1039
+01:38:11.300 --> 01:38:13.220
+en la temperatura del ambiente, ¿no?
+
+1040
+01:38:13.220 --> 01:38:14.380
+Entonces el invierno,
+
+1041
+01:38:14.380 --> 01:38:15.260
+cuando el sol,
+
+1042
+01:38:15.260 --> 01:38:16.860
+las noches son más cortas,
+
+1043
+01:38:16.860 --> 01:38:18.700
+porque el sol tiene este inclinado,
+
+1044
+01:38:18.700 --> 01:38:19.900
+y nos pega el sol,
+
+1045
+01:38:19.900 --> 01:38:22.740
+menos de manera más olíquia,
+
+1046
+01:38:22.740 --> 01:38:25.140
+los días son más cortos,
+
+1047
+01:38:25.140 --> 01:38:26.380
+y hay más fríos.
+
+1048
+01:38:26.380 --> 01:38:29.860
+Entonces, es una correlación,
+
+1049
+01:38:29.860 --> 01:38:31.580
+el que no se dice,
+
+1050
+01:38:31.580 --> 01:38:32.860
+cuánto dura el día,
+
+1051
+01:38:32.860 --> 01:38:34.900
+y qué te recuerda que temperatura ha promido del ambiente,
+
+1052
+01:38:34.900 --> 01:38:36.460
+podemos caer una correlación entre ellas,
+
+1053
+01:38:36.460 --> 01:38:37.740
+cuando más dura el día,
+
+1054
+01:38:37.740 --> 01:38:38.860
+más calor hace,
+
+1055
+01:38:38.860 --> 01:38:40.380
+cuando menos dura el día,
+
+1056
+01:38:40.380 --> 01:38:41.460
+menos calor hace.
+
+1057
+01:38:41.460 --> 01:38:43.100
+Claro que hay otras variables que influyen,
+
+1058
+01:38:43.100 --> 01:38:45.860
+como la presionanmocerica,
+
+1059
+01:38:45.860 --> 01:38:47.460
+mil cosas, ¿no?
+
+1060
+01:38:47.460 --> 01:38:48.460
+O el que se está en un lado,
+
+1061
+01:38:48.460 --> 01:38:49.460
+en un lado,
+
+1062
+01:38:49.460 --> 01:38:50.860
+pero básicamente podemos secotrar
+
+1063
+01:38:50.860 --> 01:38:51.700
+que hay una correlación
+
+1064
+01:38:51.700 --> 01:38:53.060
+en esas dos cosas,
+
+1065
+01:38:53.060 --> 01:38:54.260
+y en ese caso se puede,
+
+1066
+01:38:54.260 --> 01:38:55.460
+lo que te va a hacer es científico,
+
+1067
+01:38:55.460 --> 01:38:57.580
+no es únicamente demostrar la correlación,
+
+1068
+01:38:57.580 --> 01:39:00.140
+sino que hay una causalidad,
+
+1069
+01:39:00.140 --> 01:39:01.260
+que una
+
+1070
+01:39:02.100 --> 01:39:03.100
+que una variable
+
+1071
+01:39:03.100 --> 01:39:04.260
+cambia
+
+1072
+01:39:04.260 --> 01:39:06.620
+y otra variable,
+
+1073
+01:39:06.620 --> 01:39:08.980
+ese cambio de una variable afecte a la otra,
+
+1074
+01:39:08.980 --> 01:39:12.620
+hay una causa que correlación.
+
+1075
+01:39:13.620 --> 01:39:15.180
+El ejemplo que yo digo,
+
+1076
+01:39:15.180 --> 01:39:18.540
+hay veces que las variables se están correlacionadas
+
+1077
+01:39:18.540 --> 01:39:20.860
+y no tienen ninguna,
+
+1078
+01:39:20.860 --> 01:39:22.900
+como se dice, relación entre sí,
+
+1079
+01:39:22.900 --> 01:39:24.820
+por ejemplo,
+
+1080
+01:39:24.820 --> 01:39:28.260
+mi edad y el peso de la presión de la gasolina.
+
+1081
+01:39:28.260 --> 01:39:29.940
+Entonces, de que yo nací
+
+1082
+01:39:29.940 --> 01:39:31.420
+hasta el momento,
+
+1083
+01:39:31.420 --> 01:39:34.300
+la gasolina ha ido subiendo de presión
+
+1084
+01:39:34.300 --> 01:39:38.380
+y mi edad ha ido creciendo de manera igual.
+
+1085
+01:39:38.380 --> 01:39:40.700
+Si tratamos de encontrar una correlación
+
+1086
+01:39:40.700 --> 01:39:42.140
+entre mi edad
+
+1087
+01:39:42.140 --> 01:39:44.700
+y el precio de la gasolina,
+
+1088
+01:39:44.700 --> 01:39:47.740
+veríamos tan muy correlacionadas.
+
+1089
+01:39:47.740 --> 01:39:48.860
+Entonces, alguien,
+
+1090
+01:39:48.860 --> 01:39:50.260
+algún loco se le podría pensar,
+
+1091
+01:39:50.260 --> 01:39:51.540
+de decir,
+
+1092
+01:39:51.540 --> 01:39:54.700
+es que hay una correlación entre edad de arturo
+
+1093
+01:39:54.700 --> 01:39:56.500
+con el precio de la gasolina.
+
+1094
+01:39:56.580 --> 01:39:58.740
+Si queremos que deje de sumir la gasolina,
+
+1095
+01:39:58.740 --> 01:40:01.780
+tenemos que dejar que da siga creciendo.
+
+1096
+01:40:01.780 --> 01:40:03.980
+Entonces, fue en tomar decisiones drásticas
+
+1097
+01:40:03.980 --> 01:40:06.380
+que no podemos,
+
+1098
+01:40:06.380 --> 01:40:07.100
+que no podemos,
+
+1099
+01:40:07.100 --> 01:40:08.740
+como se dice,
+
+1100
+01:40:08.740 --> 01:40:10.100
+que no podemos corregir,
+
+1101
+01:40:10.100 --> 01:40:11.420
+como que queda llenatar
+
+1102
+01:40:11.420 --> 01:40:12.980
+para que no suele presionar gasolina.
+
+1103
+01:40:12.980 --> 01:40:17.660
+En ese caso, son dos variables que cambian,
+
+1104
+01:40:17.660 --> 01:40:22.740
+pero no están correlacionadas.
+
+1105
+01:40:22.740 --> 01:40:25.140
+Si fijo el que causa el problema de los,
+
+1106
+01:40:25.140 --> 01:40:26.140
+no son los gasolina,
+
+1107
+01:40:26.140 --> 01:40:28.300
+soninadas o yo el culpable.
+
+1108
+01:40:28.300 --> 01:40:30.220
+No, les caso no hay ninguna causa,
+
+1109
+01:40:30.220 --> 01:40:32.660
+entonces, las dos variables tienen sucede
+
+1110
+01:40:32.660 --> 01:40:34.300
+que están correlacionadas,
+
+1111
+01:40:34.300 --> 01:40:38.780
+pero son importantes.
+
+1112
+01:40:38.780 --> 01:40:40.340
+Entonces, en ese sentido,
+
+1113
+01:40:40.340 --> 01:40:43.220
+no es bueno andar eliminando variables
+
+1114
+01:40:43.220 --> 01:40:44.580
+que lo que pregunta que se iban.
+
+1115
+01:40:44.580 --> 01:40:45.260
+No es bueno,
+
+1116
+01:40:45.260 --> 01:40:47.060
+si sabemos que hay correlación
+
+1117
+01:40:47.060 --> 01:40:48.460
+es no es bueno andar terminando
+
+1118
+01:40:48.460 --> 01:40:49.620
+porque lo mejor hay correlación,
+
+1119
+01:40:49.620 --> 01:40:51.460
+pero son independientes entre sí
+
+1120
+01:40:51.460 --> 01:40:53.140
+y cada una
+
+1121
+01:40:53.140 --> 01:40:54.420
+hay correlación entre dos variables,
+
+1122
+01:40:54.420 --> 01:40:55.900
+pero puede que hay una tercera,
+
+1123
+01:40:55.900 --> 01:40:57.860
+con la primera tercera,
+
+1124
+01:40:57.860 --> 01:41:00.740
+con la tercera y la otra,
+
+1125
+01:41:00.740 --> 01:41:01.660
+que también está correlacionada,
+
+1126
+01:41:01.660 --> 01:41:02.700
+con la relación,
+
+1127
+01:41:02.700 --> 01:41:04.140
+con otra séquima,
+
+1128
+01:41:04.140 --> 01:41:05.460
+en varias diferentes,
+
+1129
+01:41:05.460 --> 01:41:07.340
+entonces, perdiríamos información
+
+1130
+01:41:07.340 --> 01:41:08.820
+si las eliminamos.
+
+1131
+01:41:08.820 --> 01:41:10.580
+No, hay que hacer eso en la que es completo
+
+1132
+01:41:10.580 --> 01:41:12.100
+y después tomar decisiones
+
+1133
+01:41:12.100 --> 01:41:14.300
+acerca de qué variables los quitamos.
+
+1134
+01:41:14.300 --> 01:41:15.060
+Ahora, generalmente,
+
+1135
+01:41:15.060 --> 01:41:17.060
+cuando quitamos variables,
+
+1136
+01:41:17.060 --> 01:41:19.380
+cuando somos PCA en esta situación particular,
+
+1137
+01:41:19.380 --> 01:41:22.780
+no estamos quitando una variable de los fenoles
+
+1138
+01:41:22.780 --> 01:41:24.700
+o una variable que nosotros vemos,
+
+1139
+01:41:24.700 --> 01:41:25.980
+sino que estamos quitando variables
+
+1140
+01:41:25.980 --> 01:41:28.580
+esas fractas en el espacio o fracto
+
+1141
+01:41:28.580 --> 01:41:29.860
+que no suele esa PCA,
+
+1142
+01:41:29.860 --> 01:41:31.700
+es espacio rotado,
+
+1143
+01:41:31.700 --> 01:41:34.380
+ahí donde estamos eliminando las variables.
+
+1144
+01:41:34.380 --> 01:41:36.060
+Pero no estamos en...
+
+1145
+01:41:36.060 --> 01:41:36.900
+Y es difícil decir,
+
+1146
+01:41:36.900 --> 01:41:38.100
+voy a eliminar esta con esta
+
+1147
+01:41:38.100 --> 01:41:41.740
+porque sólo si suban la regla principal
+
+1148
+01:41:41.740 --> 01:41:43.140
+es en términos de que tanto contribuyen
+
+1149
+01:41:43.140 --> 01:41:47.430
+a la variación del otro.
+
+1150
+01:41:47.430 --> 01:41:48.510
+Sí que lo claro,
+
+1151
+01:41:48.510 --> 01:41:49.550
+si lo suelen tu pregunta,
+
+1152
+01:41:49.550 --> 01:41:52.390
+Andrés.
+
+1153
+01:41:52.390 --> 01:41:53.310
+El profes,
+
+1154
+01:41:53.310 --> 01:41:54.670
+entonces, ahí, por ejemplo,
+
+1155
+01:41:55.630 --> 01:41:57.790
+exactamente yo me imaginaba
+
+1156
+01:41:57.790 --> 01:42:00.150
+que como esas...
+
+1157
+01:42:00.150 --> 01:42:02.870
+Esas vectores iban a estar muy cerca,
+
+1158
+01:42:02.870 --> 01:42:03.990
+se pudieron eliminar,
+
+1159
+01:42:03.990 --> 01:42:05.470
+pero no en realidad es de realidad,
+
+1160
+01:42:05.470 --> 01:42:06.950
+no por lo que comentó, no.
+
+1161
+01:42:06.950 --> 01:42:08.150
+Sí, esa pregunta.
+
+1162
+01:42:08.150 --> 01:42:09.150
+Sí, sí, sí.
+
+1163
+01:42:09.150 --> 01:42:10.630
+Tiene que tener correlación con los variables diferentes
+
+1164
+01:42:10.630 --> 01:42:12.910
+y que contribuyen a la que sea de los datos
+
+1165
+01:42:12.910 --> 01:42:15.350
+y entonces no se ponen eliminadas.
+
+1166
+01:42:15.350 --> 01:42:17.070
+Pero, generalmente, cuando le contes,
+
+1167
+01:42:17.070 --> 01:42:19.030
+cuando hacemos la eliminación de variables,
+
+1168
+01:42:19.030 --> 01:42:20.870
+lo hacemos en dimensiones más PCA
+
+1169
+01:42:20.870 --> 01:42:23.590
+con precea que son las fractas, ¿no?
+
+1170
+01:42:23.630 --> 01:42:26.150
+Ahora, puede ser que no tengan un montón de datos
+
+1171
+01:42:26.150 --> 01:42:27.830
+y son expertos en el tema,
+
+1172
+01:42:27.830 --> 01:42:29.430
+si puedan decir ustedes,
+
+1173
+01:42:29.430 --> 01:42:31.670
+¿está variable o está otra variable?
+
+1174
+01:42:31.670 --> 01:42:33.990
+Son irrelevantes por su experiencia, ¿no?
+
+1175
+01:42:33.990 --> 01:42:34.710
+Y entonces,
+
+1176
+01:42:34.710 --> 01:42:37.710
+esto puede ser una forma de eliminar información, ¿no?
+
+1177
+01:42:37.710 --> 01:42:40.550
+O tiene una base de datos que está llena de huecos
+
+1178
+01:42:40.550 --> 01:42:42.750
+y ve que una variable...
+
+1179
+01:42:42.750 --> 01:42:44.390
+La cantidad de información que tiene
+
+1180
+01:42:44.390 --> 01:42:46.150
+acerca de una variable es muy pobre,
+
+1181
+01:42:46.150 --> 01:42:49.150
+y realmente no van a poder hacer mucha información con esa,
+
+1182
+01:42:49.150 --> 01:42:49.870
+pues, en eliminar...
+
+1183
+01:42:49.870 --> 01:42:51.430
+Hay los criterios para eliminar datos,
+
+1184
+01:42:51.430 --> 01:42:53.190
+incluso antes de PCA, ¿no?
+
+1185
+01:42:53.190 --> 01:42:55.070
+Por la experiencia de las personas,
+
+1186
+01:42:55.070 --> 01:42:56.470
+por una otra cosa,
+
+1187
+01:42:56.470 --> 01:42:59.030
+pero eso tiene que ver contra cosa.
+
+1188
+01:42:59.030 --> 01:43:01.190
+¿Eso Rodrigo tiene una mamá levantada?
+
+1189
+01:43:01.190 --> 01:43:02.950
+¿Agana ante Rodrigo?
+
+1190
+01:43:02.950 --> 01:43:06.150
+Y es continuando en la misma línea de la pregunta del compañero.
+
+1191
+01:43:06.150 --> 01:43:09.150
+Yo creo que la pregunta se está intentando divinar su igual
+
+1192
+01:43:09.150 --> 01:43:13.030
+porque en la mate anterior en la preciación de supervisado,
+
+1193
+01:43:13.030 --> 01:43:15.870
+una de las técnicas para reducir el número de variables
+
+1194
+01:43:15.870 --> 01:43:18.750
+siempre a buscar cuáles eran las variables
+
+1195
+01:43:18.750 --> 01:43:22.590
+directamente relacionadas entre sí para eliminarlas.
+
+1196
+01:43:22.590 --> 01:43:24.630
+Cuando queramos predecir,
+
+1197
+01:43:24.630 --> 01:43:27.350
+¿no sé en qué ya se la diferencia en el caso
+
+1198
+01:43:27.350 --> 01:43:29.430
+no supervisado?
+
+1199
+01:43:29.430 --> 01:43:35.030
+¿Si la diferencia viene de ahí o simplemente son diferentes técnicas?
+
+1200
+01:43:35.030 --> 01:43:37.950
+Son diferentes técnicas, o sea, si tú podrías
+
+1201
+01:43:37.950 --> 01:43:42.830
+tener dos variables que están correlacionadas,
+
+1202
+01:43:42.830 --> 01:43:44.590
+podrías eliminarlas, ¿no?
+
+1203
+01:43:44.590 --> 01:43:48.630
+Pero como les decía, el objetivo de preciaje supervisado
+
+1204
+01:43:48.630 --> 01:43:51.270
+y no supervisado son diferentes.
+
+1205
+01:43:51.270 --> 01:43:53.990
+Muchos veces con la preciaje no supervisado
+
+1206
+01:43:53.990 --> 01:43:59.190
+queremos descubrir la estructura dentro de los datos.
+
+1207
+01:43:59.190 --> 01:44:01.910
+En la preciaje supervisado, tú tienes esa estructura
+
+1208
+01:44:01.910 --> 01:44:05.310
+porque te la dan en forma de que tú sabes cuál es la respuesta
+
+1209
+01:44:05.310 --> 01:44:07.950
+a cada uno de los datos o cómo se están relacionados
+
+1210
+01:44:07.950 --> 01:44:09.830
+crecificados a sus datos.
+
+1211
+01:44:09.830 --> 01:44:14.070
+En la preciaje no supervisado, no conoces cuál es esa estructura.
+
+1212
+01:44:14.070 --> 01:44:17.150
+Entonces, como que no es buena idea andar correlacion,
+
+1213
+01:44:17.150 --> 01:44:20.190
+eliminando datos, si no hasta después de que se le analices.
+
+1214
+01:44:20.270 --> 01:44:23.510
+El análisis se puede servir para eliminar, en este caso,
+
+1215
+01:44:23.510 --> 01:44:27.790
+pese a, podemos eliminar variables para,
+
+1216
+01:44:27.790 --> 01:44:31.590
+para cómo se dice, para eliminar algo, ¿no?
+
+1217
+01:44:31.590 --> 01:44:35.310
+Pero no es una reala general que podemos seguir aquí tampoco.
+
+1218
+01:44:35.310 --> 01:44:39.510
+O sea, hace dos variables que están correlacionadas.
+
+1219
+01:44:39.510 --> 01:44:42.430
+Yo no las dejaría, porque eliminaría,
+
+1220
+01:44:42.430 --> 01:44:45.230
+porque habré que ver cómo esas dos variables se correlacionan
+
+1221
+01:44:45.230 --> 01:44:46.670
+con otras.
+
+1222
+01:44:46.670 --> 01:44:49.830
+Entonces, posiblemente perdamos información
+
+1223
+01:44:49.830 --> 01:44:52.150
+si las eliminamos al principio.
+
+1224
+01:44:52.150 --> 01:44:56.710
+Entonces, desde el tú de vista de la óptica, digamos,
+
+1225
+01:44:56.710 --> 01:45:01.430
+de la preciaje supervisado, pues tú ya sabes cuál es tu variable
+
+1226
+01:45:01.430 --> 01:45:04.910
+objetivo, tú ya sabes que quieres minimizar el número de variables
+
+1227
+01:45:04.910 --> 01:45:07.150
+para hacerlo aún más y si es el más barato.
+
+1228
+01:45:07.150 --> 01:45:09.830
+Confinacionalmente, entonces hay las relajaciones correlacionadas
+
+1229
+01:45:09.830 --> 01:45:10.550
+y terminas.
+
+1230
+01:45:10.550 --> 01:45:13.870
+Pero en este caso, como no sabes exactamente qué es lo que quieres
+
+1231
+01:45:13.870 --> 01:45:16.150
+predecir, sino simplemente los quieres agrupar.
+
+1232
+01:45:16.150 --> 01:45:19.790
+Hay un riesgo a eliminarlas de que pueda tener información
+
+1233
+01:45:19.790 --> 01:45:24.350
+importante para que te permita parcer la tarde para clases.
+
+1234
+01:45:24.350 --> 01:45:25.790
+OK, muchas gracias.
+
+1235
+01:45:25.790 --> 01:45:28.820
+Muy bien.
+
+1236
+01:45:28.820 --> 01:45:34.350
+Algo una otra pregunta.
+
+1237
+01:45:34.350 --> 01:45:35.350
+No.
+
+1238
+01:45:35.350 --> 01:45:36.910
+No terminamos de ver el tema.
+
+1239
+01:45:36.910 --> 01:45:39.390
+Nos falta una última tema que era pesea con quernos
+
+1240
+01:45:39.390 --> 01:45:41.230
+de preciosecturas no limiales.
+
+1241
+01:45:41.230 --> 01:45:45.470
+Pero es el, yo creo que lo vemos mañana con más calma.
+
+1242
+01:45:45.470 --> 01:45:48.390
+Y pues dejamos hasta aquí la sesión el día de hoy.
+
+1243
+01:45:48.390 --> 01:45:53.900
+Y pues nos vemos mañana.
+
+1244
+01:45:53.900 --> 01:45:55.180
+Cuardo, gracias, propé.
+
+1245
+01:45:55.180 --> 01:45:56.420
+Gracias, por favor.
+
+1246
+01:45:56.420 --> 01:45:57.420
+Gracias, gracias.
+
+1247
+01:45:57.420 --> 01:45:58.860
+Gracias, gracias.
+
+1248
+01:45:58.860 --> 01:45:59.900
+Gracias, mañana.
+
+1249
+01:45:59.900 --> 01:46:02.660
+No, mañana que descanse en la salud.
+
+1250
+01:46:02.660 --> 01:46:05.700
+Puede tener la grabación aún.
+
+1251
+01:46:05.700 --> 01:46:07.180
+Está bien, aprofé.
+
+1252
+01:46:07.180 --> 01:46:08.180
+Soñana.
