@@ -11,3 +11,14 @@
 | 7 | PCA práctico | `laboratorio-pca-practico.ipynb` | [Guía](practica-07-pca-practico-y-kernel/guia-practica-07.md) |
 
 Todos los notebooks provienen del repositorio público de la materia y deben ejecutarse desde un kernel limpio antes de usarlos como referencia.
+
+## Sesiones 9 a 12: sólo enlaces oficiales
+
+Estos notebooks están publicados por el profesor, pero aún no se han copiado, editado ni resuelto aquí.
+
+| Sesión | Tema | Laboratorio oficial |
+| ---: | --- | --- |
+| 9 | MDS, Isomap y t-SNE | [Variedades](https://github.com/CursosFMAT/Aprendizaje_No_Supervisado/blob/main/Sesion_9/laboratorio_variedades.ipynb) |
+| 10 | PCA probabilístico, análisis factorial e ICA | [Variables latentes](https://github.com/CursosFMAT/Aprendizaje_No_Supervisado/blob/main/Sesion_10/laboratorio_variables_latentes.ipynb) |
+| 11 | Detección de anomalías | [Anomalías](https://github.com/CursosFMAT/Aprendizaje_No_Supervisado/blob/main/Sesion_11/laboratorio_anomalias.ipynb) |
+| 12 | Flujo integrador y sesgos | [Flujo integrador](https://github.com/CursosFMAT/Aprendizaje_No_Supervisado/blob/main/Sesion_12/laboratorio_flujo_integrador.ipynb) |

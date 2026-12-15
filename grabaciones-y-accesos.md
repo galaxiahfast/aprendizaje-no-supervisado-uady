@@ -11,9 +11,11 @@ Las grabaciones de **Aprendizaje No Supervisado no están alojadas en el reposit
 
 ## Copias descargadas y organizadas
 
-Ya están guardadas localmente las grabaciones de las **sesiones 1 a 8**, dentro de la carpeta correspondiente a cada clase en `unidades-materia`. Cada una contiene video, audio y chat; las primeras tres incluían subtítulos originales y para las sesiones 4 a 8 se generó una transcripción local.
+El repositorio original indica que se habían descargado las sesiones 1 a 8 en otro momento, pero esos medios estaban excluidos de GitHub y **no están en este clon**. Sí permanecen sus transcripciones y resúmenes.
 
-El [índice local](z-asistente/archivo-de-videos.md) muestra fechas, duración aproximada y carpeta. Los archivos multimedia y chats permanecen excluidos de GitHub.
+En esta copia se organizaron cuatro grabaciones nuevas: **sesión 10 (4 dic), sesión 11 (7 y 8 dic, dos encuentros) y sesión 12 (10 dic)**. Cada una tiene video, audio y chat local. Las de 4 y 7 de diciembre incluían subtítulos; para las de 8 y 10 se generó una transcripción local. **Falta la grabación de la sesión 9**, cuyo resumen se elaboró con la presentación oficial. Ningún medio privado se sube a GitHub.
+
+El [índice local](z-asistente/archivo-de-videos.md) muestra fechas, duración aproximada, carpeta y lo que todavía falta. Los archivos multimedia, chats y subtítulos nuevos permanecen excluidos de GitHub.
 
 ## Cómo localizarlas
 
@@ -24,6 +26,6 @@ El [índice local](z-asistente/archivo-de-videos.md) muestra fechas, duración a
 
 ## Lo que sí es público
 
-La [página oficial](https://cursosfmat.github.io/Aprendizaje_No_Supervisado/) contiene planeación, presentaciones, notebooks y el enunciado del Miniproyecto 1. El [repositorio oficial](https://github.com/CursosFMAT/Aprendizaje_No_Supervisado) contiene los archivos fuente correspondientes.
+La [página oficial](https://cursosfmat.github.io/Aprendizaje_No_Supervisado/) contiene planeación, presentaciones, notebooks y los enunciados de los miniproyectos 1 y 2. El [repositorio oficial](https://github.com/CursosFMAT/Aprendizaje_No_Supervisado) contiene los archivos fuente correspondientes.
 
 No se publican aquí enlaces privados, identificadores de reunión, contraseñas ni copias de las grabaciones.

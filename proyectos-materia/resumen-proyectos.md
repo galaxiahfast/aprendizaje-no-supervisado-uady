@@ -13,11 +13,13 @@
 ## Miniproyecto 2 — Reducción de dimensionalidad
 
 - Peso: **35 %**.
-- Entrega prevista al cierre de la sesión 10.
-- Estado: pendiente de publicación.
+- [Enunciado oficial: *eigenfaces* y GMM con rostros de Olivetti](https://github.com/CursosFMAT/Aprendizaje_No_Supervisado/blob/main/Miniproyecto_2/Miniproyecto2-Eigenfaces_GMM.pdf).
+- Entrega indicada en el enunciado: **martes 15 de diciembre de 2026**.
+- Estado en este repositorio: **enunciado identificado; aún no se ha creado ni resuelto un notebook**.
 
-## Miniproyecto 3 — Detección de anomalías
+## Examen teórico final
 
 - Peso: **35 %**.
-- Entrega prevista al cierre de la sesión 14.
-- Estado: pendiente de publicación.
+- Sustituyó al Miniproyecto 3 según la planeación actualizada el 14 de diciembre.
+- Temas: agrupamiento y reducción de dimensionalidad.
+- El PDF recibido por correo se conserva sólo en una carpeta local ignorada por Git. **No se ha resuelto ni publicado**.

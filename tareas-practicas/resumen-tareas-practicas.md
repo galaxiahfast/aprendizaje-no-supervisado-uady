@@ -1,6 +1,6 @@
 # Tareas y prácticas
 
-## Laboratorios descargados
+## Laboratorios
 
 [Abrir la lista compacta de notebooks](practicas-clase/lista-practicas.md).
 
@@ -14,14 +14,16 @@
 | 6 | PCA | [Abrir](practicas-clase/practica-06-pca/guia-practica-06.md) |
 | 7 | PCA práctico y kernel PCA | [Abrir](practicas-clase/practica-07-pca-practico-y-kernel/guia-practica-07.md) |
 
-Los notebooks son copias del material público del profesor. Antes de estudiar o entregar, conviene usar **Reiniciar y ejecutar todo** para comprobar que no dependen del estado previo del kernel.
+Los notebooks de las siete prácticas descargadas son copias del material público del profesor. Antes de estudiar o entregar, conviene usar **Reiniciar y ejecutar todo** para comprobar que no dependen del estado previo del kernel.
+
+Los laboratorios de las sesiones [9](https://github.com/CursosFMAT/Aprendizaje_No_Supervisado/blob/main/Sesion_9/laboratorio_variedades.ipynb), [10](https://github.com/CursosFMAT/Aprendizaje_No_Supervisado/blob/main/Sesion_10/laboratorio_variables_latentes.ipynb), [11](https://github.com/CursosFMAT/Aprendizaje_No_Supervisado/blob/main/Sesion_11/laboratorio_anomalias.ipynb) y [12](https://github.com/CursosFMAT/Aprendizaje_No_Supervisado/blob/main/Sesion_12/laboratorio_flujo_integrador.ipynb) ya están publicados por el profesor. Aquí sólo se enlazan: no se copiaron, editaron ni resolvieron notebooks nuevos.
 
 ## Entregables
 
 | Entregable | Estado |
 | --- | --- |
 | Miniproyecto 1 — Agrupamiento | Completado y ejecutado |
-| Miniproyecto 2 — Reducción de dimensionalidad | Pendiente de publicación |
-| Miniproyecto 3 — Detección de anomalías | Pendiente de publicación |
+| Miniproyecto 2 — Reducción de dimensionalidad | Enunciado publicado; solución aún no iniciada |
+| Examen teórico final | PDF recibido y guardado sólo localmente; sin resolver |
 
 Las soluciones personales se guardarán en subcarpetas separadas conforme se desarrollen.
