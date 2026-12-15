@@ -4,12 +4,14 @@
 *.mkv
 *.avi
 *.m4a
+*.vtt
 archivo-videos/
 grabaciones/
 z-chat-*.txt
 z-transcripcion-*.txt
 z-asistente/procesamiento-temporal/
 z-asistente/archivos-temporales/
+examen-final-privado/
 
 # Exportaciones de chats y datos privados.
 chat.txt
