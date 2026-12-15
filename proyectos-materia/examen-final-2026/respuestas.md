@@ -51,3 +51,13 @@ II.8. Para un punto, a es su distancia media a su propio grupo y b la menor dist
 II.9. Si Xc es la matriz centrada y Xc = U S Vᵀ, entonces C = XcᵀXc/(n−1) = V[S²/(n−1)]Vᵀ. Las columnas de V son las direcciones principales, sⱼ²/(n−1) son sus varianzas y U S da las coordenadas de las observaciones. La SVD obtiene todo esto sin construir una matriz de covarianza enorme. También evita multiplicar XcᵀXc de forma explícita, lo que puede aumentar los errores de redondeo.
 
 II.10. PCA probabilístico escribe x = μ + Wz + ε, con z normal estándar y ruido ε normal de covarianza σ²I: todas las variables tienen la misma varianza residual. Análisis factorial usa también factores latentes, pero permite una covarianza residual diagonal Ψ, distinta para cada variable. Frente al PCA clásico, ambos ofrecen una distribución explícita: se pueden estimar probabilidades, tratar incertidumbre y comparar modelos mediante verosimilitud.
+
+## Parte III. Desarrollo
+
+### III.1. Análisis de componentes principales
+
+III.1(a). Con datos centrados, sea C = XcᵀXc/(n−1). La varianza de la proyección sobre una dirección unitaria w es wᵀCw. Se maximiza esa cantidad con la restricción wᵀw = 1. El lagrangiano es ℒ(w, λ) = wᵀCw − λ(wᵀw − 1). Al derivar respecto de w: 2Cw − 2λw = 0, de donde Cw = λw. Las soluciones estacionarias son eigenvectores de C. Como wᵀCw = λ para un eigenvector unitario, se escoge el del mayor eigenvalor: es la dirección de mayor varianza.
+
+III.1(b). La reconstrucción ortogonal de una observación centrada es wwᵀx. El residuo x − wwᵀx es perpendicular a la proyección; por Pitágoras, ||x||² = ||wwᵀx||² + ||x − wwᵀx||². Al sumar sobre las observaciones, el error de reconstrucción es la variación total menos la variación conservada en w. Por ello maximizar wᵀCw minimiza el error cuadrático. Para q componentes ocurre lo mismo con la proyección sobre el subespacio que forman.
+
+III.1(c). Dos criterios son elegir el menor q que alcance un porcentaje fijado de varianza acumulada y buscar un codo en el gráfico de sedimentación. El porcentaje es fácil de aplicar, pero el umbral es una decisión arbitraria y puede conservar ruido. El codo muestra dónde disminuye la ganancia de cada componente, pero puede ser ambiguo o no aparecer. Estandarizaría antes de PCA si las variables tienen unidades o escalas muy distintas y quiero que ninguna domine sólo por su magnitud. Si todas comparten escala y sus diferencias de variación son relevantes, bastaría centrar.
