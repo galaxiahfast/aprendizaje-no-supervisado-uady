@@ -23,7 +23,7 @@ Los laboratorios de las sesiones [9](https://github.com/CursosFMAT/Aprendizaje_N
 | Entregable | Estado |
 | --- | --- |
 | Miniproyecto 1 — Agrupamiento | Completado y ejecutado |
-| Miniproyecto 2 — Reducción de dimensionalidad | Enunciado publicado; solución aún no iniciada |
-| Examen teórico final | PDF recibido y guardado sólo localmente; sin resolver |
+| Miniproyecto 2 — Reducción de dimensionalidad | Notebook preparado y ejecutado localmente; aún no publicado |
+| Examen teórico final | Enviado por correo; [copia final archivada](../proyectos-materia/examen-final-2026/README.md) |
 
-Las soluciones personales se guardarán en subcarpetas separadas conforme se desarrollen.
+Las soluciones personales se guardan en subcarpetas separadas.

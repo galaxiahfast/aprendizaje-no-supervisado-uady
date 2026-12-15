@@ -19,7 +19,8 @@ Repositorio personal para organizar apuntes, prácticas y proyectos de la materi
 - Siete laboratorios oficiales descargados con guía breve; los laboratorios de las sesiones 9 a 12 están enlazados, sin crear ni resolver notebooks nuevos.
 - **Miniproyecto 1** completado, ejecutado y revisado contra los criterios oficiales.
 - Grabaciones locales de las sesiones **10 (4 dic), 11 (7 y 8 dic) y 12 (10 dic)**. Falta la grabación de la sesión 9; las de las sesiones 1 a 8 tampoco están en este clon, aunque sí sus transcripciones.
-- **Miniproyecto 2** publicado y **examen teórico final** anunciado. No hay soluciones nuevas en este repositorio.
+- **Miniproyecto 2** preparado localmente; su notebook aún no está publicado en este repositorio.
+- **Examen teórico final** enviado por correo. Se archivaron el [PDF final y el Word editable](proyectos-materia/examen-final-2026/README.md).
 
 Empieza por el [resumen de unidades](unidades-materia/resumen-unidades.md) o por la [guía del Miniproyecto 1](proyectos-materia/miniproyecto-01-agrupamiento/resumen-miniproyecto-01.md).
 
@@ -28,4 +29,4 @@ Empieza por el [resumen de unidades](unidades-materia/resumen-unidades.md) o por
 - [Página del curso](https://cursosfmat.github.io/Aprendizaje_No_Supervisado/)
 - [Repositorio del profesor](https://github.com/CursosFMAT/Aprendizaje_No_Supervisado)
 
-Las grabaciones, los mensajes del grupo y el PDF del examen recibido por correo se conservan sólo en carpetas locales ignoradas por Git. Este espacio público contiene apuntes, referencias públicas y entregables propios ya existentes.
+Las grabaciones, los mensajes del grupo y el enunciado del examen recibido por correo se conservan sólo en carpetas locales ignoradas por Git. Este espacio público contiene apuntes, referencias públicas y entregables propios.

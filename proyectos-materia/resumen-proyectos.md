@@ -15,11 +15,13 @@
 - Peso: **35 %**.
 - [Enunciado oficial: *eigenfaces* y GMM con rostros de Olivetti](https://github.com/CursosFMAT/Aprendizaje_No_Supervisado/blob/main/Miniproyecto_2/Miniproyecto2-Eigenfaces_GMM.pdf).
 - Entrega indicada en el enunciado: **martes 15 de diciembre de 2026**.
-- Estado en este repositorio: **enunciado identificado; aún no se ha creado ni resuelto un notebook**.
+- Estado: **notebook preparado y ejecutado localmente; todavía no publicado en este repositorio**.
 
 ## Examen teórico final
 
 - Peso: **35 %**.
 - Sustituyó al Miniproyecto 3 según la planeación actualizada el 14 de diciembre.
 - Temas: agrupamiento y reducción de dimensionalidad.
-- El PDF recibido por correo se conserva sólo en una carpeta local ignorada por Git. **No se ha resuelto ni publicado**.
+- Estado: **enviado por correo el 15 de diciembre de 2026**, según confirmó el estudiante.
+- [PDF final, Word editable y transcripción de respuestas](examen-final-2026/README.md).
+- El enunciado recibido por correo permanece sólo en una carpeta local ignorada por Git.

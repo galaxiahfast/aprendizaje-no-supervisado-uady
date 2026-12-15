@@ -5,8 +5,8 @@
 - Inicio confirmado: **17 de noviembre de 2026**.
 - Última sesión publicada por el profesor: **sesión 12, flujo integrador y cierre**.
 - Las tres unidades están cubiertas en el material oficial.
-- Miniproyecto 1: trabajo existente, completado y ejecutado. Miniproyecto 2: enunciado publicado; aún no se creó una solución nueva.
-- Examen teórico final: PDF recibido y guardado sólo localmente; aún no se ha resuelto.
+- Miniproyecto 1: completado y ejecutado. Miniproyecto 2: notebook preparado localmente, todavía fuera de GitHub.
+- Examen teórico final: enviado por correo y archivado en [proyectos-materia](proyectos-materia/examen-final-2026/README.md).
 - Resúmenes y presentaciones locales: **sesiones 1 a 12**.
 - Grabaciones locales en este clon: **sesión 10, dos encuentros de la 11 y sesión 12**. Falta la grabación de la 9; las de la 1 a la 8 estaban excluidas del repositorio original y no llegaron con el clon.
 
@@ -22,7 +22,7 @@
 | --- | --- |
 | [unidades-materia](unidades-materia/resumen-unidades.md) | Temario y materiales organizados por unidad. |
 | [tareas-practicas](tareas-practicas/resumen-tareas-practicas.md) | Laboratorios, prácticas y entregables. |
-| [proyectos-materia](proyectos-materia/resumen-proyectos.md) | Estado de los tres miniproyectos. |
+| [proyectos-materia](proyectos-materia/resumen-proyectos.md) | Estado de los dos miniproyectos y del examen final. |
 | [programa y calendario](programa-y-calendario-aprendizaje-no-supervisado.md) | Las 12 sesiones y la evaluación vigente. |
 | [grabaciones y accesos](grabaciones-y-accesos.md) | Dónde se reciben las grabaciones. |
 
