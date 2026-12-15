@@ -13,3 +13,11 @@ I.2. Verdadero. Para vectores no nulos, multiplicar uno por una constante positi
 I.3. Falso. Cada paso de Lloyd deja igual o disminuye la inercia, pero el resultado puede ser un mínimo local; no se garantiza el global.
 
 I.4. Verdadero. Con covarianzas iguales de la forma σ²I, cuando σ² tiende a cero cada punto queda asignado casi por completo al centro más cercano, como en k-medias.
+
+I.5. Verdadero. Ward elige la fusión que produce el menor aumento de la suma de cuadrados dentro de los grupos.
+
+I.6. Falso. DBSCAN puede encontrar formas irregulares, pero un único valor de ε suele fallar cuando las densidades de los grupos son muy distintas.
+
+I.7. Verdadero. Se usan eigenvectores de los eigenvalores más pequeños del laplaciano; en la práctica se evita tomar sólo la solución trivial.
+
+I.8. Verdadero. Un ARI cercano a cero indica un acuerdo similar al esperado por azar respecto a la partición de referencia.
