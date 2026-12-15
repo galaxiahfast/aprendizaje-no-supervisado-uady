@@ -21,3 +21,11 @@ I.6. Falso. DBSCAN puede encontrar formas irregulares, pero un único valor de �
 I.7. Verdadero. Se usan eigenvectores de los eigenvalores más pequeños del laplaciano; en la práctica se evita tomar sólo la solución trivial.
 
 I.8. Verdadero. Un ARI cercano a cero indica un acuerdo similar al esperado por azar respecto a la partición de referencia.
+
+I.9. Falso. Estandarizar cambia las escalas de las variables. Eso modifica la matriz que analiza PCA y puede cambiar las direcciones.
+
+I.10. Falso. PCA con kernel usa productos internos calculados con el kernel. No hace falta construir explícitamente las coordenadas del espacio de características.
+
+I.11. Verdadero. Con distancias euclidianas, el MDS clásico recupera la configuración centrada de PCA, salvo rotaciones o reflexiones.
+
+I.12. Falso. En ICA estándar puede haber a lo sumo una fuente gaussiana si se quiere identificar las fuentes; varias admiten rotaciones indistinguibles.
