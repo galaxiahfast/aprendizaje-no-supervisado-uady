@@ -29,3 +29,11 @@ I.10. Falso. PCA con kernel usa productos internos calculados con el kernel. No 
 I.11. Verdadero. Con distancias euclidianas, el MDS clásico recupera la configuración centrada de PCA, salvo rotaciones o reflexiones.
 
 I.12. Falso. En ICA estándar puede haber a lo sumo una fuente gaussiana si se quiere identificar las fuentes; varias admiten rotaciones indistinguibles.
+
+## Parte II. Respuestas breves
+
+II.1. La maldición de la dimensionalidad aparece cuando el número de variables crece mucho frente al de observaciones. Los puntos quedan dispersos y las distancias entre vecinos se parecen cada vez más, por lo que cuesta definir qué es cercano. Además, estimar densidades o formas de grupos requiere más datos: un umbral o una covarianza ajustados con pocas observaciones pueden ser inestables.
+
+II.2. k-medias minimiza J = Σᵢ ||xᵢ − μc(i)||², la suma de distancias cuadradas de cada punto al centro asignado. En Lloyd, asignar cada punto al centro más cercano no aumenta J. Reemplazar cada centro por la media de sus puntos tampoco la aumenta. Se repiten los dos pasos hasta que la mejora es mínima. k-means++ favorece centros iniciales alejados de los ya elegidos; suele evitar malos comienzos, aunque no asegura el mínimo global.
+
+II.3. Enlace simple usa la menor distancia entre un punto de cada grupo. Un pequeño puente de puntos puede hacer que se unan grupos cuyas partes centrales están lejos. Enlace completo usa la mayor distancia entre pares y favorece grupos compactos. Enlace promedio usa la media de todas las distancias entre pares. Por eso suele evitar las cadenas largas del enlace simple sin exigir grupos tan compactos como el completo.
